@@ -1,0 +1,31 @@
+{
+  "name": "@pflanzen-nah/data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "types": "./src/index.ts",
+  "scripts": {
+    "ingest": "bun src/ingest.ts",
+    "enrich": "bun src/enrich.ts",
+    "seed": "bun src/seed.ts",
+    "export": "bun src/export.ts",
+    "validate": "bun src/validate.ts",
+    "refresh": "bun run ingest && bun run seed && bun run enrich && bun run export",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src"
+  },
+  "dependencies": {
+    "@pflanzen-nah/db": "workspace:*",
+    "@pflanzen-nah/shared": "workspace:*",
+    "drizzle-orm": "^0.45.4",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^5.9.3"
+  }
+}

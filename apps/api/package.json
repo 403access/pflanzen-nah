@@ -1,0 +1,21 @@
+{
+  "name": "@pflanzen-nah/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test src"
+  },
+  "dependencies": {
+    "@pflanzen-nah/db": "workspace:*",
+    "@pflanzen-nah/shared": "workspace:*",
+    "hono": "^4.13.23"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^5.9.3"
+  }
+}

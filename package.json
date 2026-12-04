@@ -1,0 +1,56 @@
+{
+  "name": "pflanzen-nah",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Quellenbasiertes Nachschlagewerk zu verschreibungspflichtigen und regulierten Pflanzen.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "setup": "bun run db:migrate && bun run data:seed && bun run data:export",
+    "dev": "bun run setup && concurrently -k -n api,web -c green,cyan \"bun run dev:api\" \"bun run dev:web\"",
+    "dev:web": "bun run --cwd apps/web dev",
+    "dev:api": "bun run --cwd apps/api dev",
+    "dev:docs": "bun run --cwd apps/docs start",
+    "db:generate": "bun run --cwd packages/db generate",
+    "db:migrate": "bun run --cwd packages/db migrate",
+    "db:reset": "bun run --cwd packages/db reset",
+    "data:ingest": "bun run --cwd packages/data ingest",
+    "data:enrich": "bun run --cwd packages/data enrich",
+    "data:seed": "bun run --cwd packages/data seed",
+    "data:export": "bun run --cwd packages/data export",
+    "data:validate": "bun run --cwd packages/data validate",
+    "data:refresh": "bun run data:ingest && bun run data:seed && bun run data:enrich && bun run data:export",
+    "typecheck": "bun run --cwd packages/shared typecheck && bun run --cwd packages/db typecheck && bun run --cwd packages/data typecheck && bun run --cwd apps/api typecheck && bun run --cwd apps/web typecheck && bun run --cwd apps/docs typecheck",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "test": "bun run test:shared && bun run test:data && bun run test:db && bun run test:api && bun run test:web && bun run test:e2e",
+    "test:shared": "bun test packages/shared/src",
+    "test:data": "bun test packages/data/src",
+    "test:db": "bun test packages/db/src",
+    "test:api": "bun test apps/api/src",
+    "test:web": "bun run --cwd apps/web test",
+    "test:e2e": "bun run --cwd apps/web test:e2e",
+    "test:e2e:ui": "bun run --cwd apps/web test:e2e:ui",
+    "build": "bun run build:data && bun run build:web && bun run build:docs",
+    "build:data": "bun run data:export",
+    "build:web": "bun run --cwd apps/web build",
+    "build:docs": "bun run --cwd apps/docs build",
+    "build:pages": "bun run scripts/build-pages.ts",
+    "preview": "bun run --cwd apps/web preview",
+    "check": "bun run lint && bun run typecheck && bun run test",
+    "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules apps/web/dist apps/docs/build apps/docs/.docusaurus data/*.db data/*.db-*"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.10",
+    "@types/bun": "^1.4.5",
+    "concurrently": "^10.1.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  },
+  "packageManager": "bun@1.4.4"
+}
