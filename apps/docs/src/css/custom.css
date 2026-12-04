@@ -1,0 +1,143 @@
+:root {
+  --ifm-color-primary: #1b4a35;
+  --ifm-color-primary-dark: #153d2b;
+  --ifm-color-primary-darker: #113322;
+  --ifm-color-primary-darkest: #0c2619;
+  --ifm-color-primary-light: #2b6449;
+  --ifm-color-primary-lighter: #3d7a5b;
+  --ifm-color-primary-lightest: #5b9a78;
+  --ifm-background-color: #f7f2e7;
+  --ifm-background-surface-color: #fffdf7;
+  --ifm-font-color-base: #13251b;
+  --ifm-font-color-secondary: #66766b;
+  --ifm-heading-font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --ifm-font-family-base: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --ifm-code-font-size: 92%;
+  --ifm-navbar-background-color: rgba(247, 242, 231, 0.92);
+  --ifm-navbar-shadow: 0 1px 0 rgba(19, 37, 27, 0.12);
+  --ifm-footer-background-color: #10241a;
+  --ifm-global-radius: 12px;
+  --ifm-toc-border-color: rgba(19, 37, 27, 0.14);
+  --docusaurus-highlighted-code-line-bg: rgba(201, 130, 47, 0.14);
+}
+
+[data-theme="dark"] {
+  --ifm-color-primary: #cfe0b4;
+  --ifm-color-primary-dark: #b8cf98;
+  --ifm-color-primary-darker: #a8c384;
+  --ifm-color-primary-darkest: #8ba866;
+  --ifm-color-primary-light: #dce8c8;
+  --ifm-color-primary-lighter: #e6efd7;
+  --ifm-color-primary-lightest: #f2f7e9;
+  --ifm-background-color: #0f2118;
+  --ifm-background-surface-color: #142b1f;
+  --ifm-font-color-base: #f2f0e5;
+  --ifm-font-color-secondary: #a8b5a8;
+  --ifm-navbar-background-color: rgba(15, 33, 24, 0.94);
+  --ifm-footer-background-color: #09160f;
+  --docusaurus-highlighted-code-line-bg: rgba(201, 130, 47, 0.2);
+}
+
+html {
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  background:
+    radial-gradient(900px 420px at 88% -8%, rgba(201, 130, 47, 0.08), transparent 60%),
+    radial-gradient(800px 420px at -10% 20%, rgba(91, 125, 93, 0.1), transparent 60%),
+    var(--ifm-background-color);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--ifm-heading-font-family);
+  letter-spacing: -0.03em;
+}
+
+.navbar {
+  backdrop-filter: blur(14px);
+}
+
+.navbar__title {
+  font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 620;
+  letter-spacing: -0.04em;
+}
+
+.navbar__logo img {
+  height: 32px;
+}
+
+.footer--dark {
+  --ifm-footer-link-hover-color: #dce7bd;
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  border-left: 2px solid var(--ifm-color-primary);
+}
+
+.theme-doc-markdown {
+  max-width: 820px;
+}
+
+.theme-doc-markdown h1 {
+  font-size: clamp(2.3rem, 4vw, 3.4rem);
+  line-height: 1;
+}
+
+.theme-doc-markdown h2 {
+  margin-top: 2.2rem;
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.theme-doc-markdown p,
+.theme-doc-markdown li {
+  line-height: 1.7;
+}
+
+.theme-doc-markdown blockquote {
+  border-left: 3px solid #c9822f;
+  background: rgba(201, 130, 47, 0.08);
+  border-radius: 0 10px 10px 0;
+  padding: 14px 18px;
+}
+
+.theme-doc-markdown table {
+  display: table;
+  width: 100%;
+}
+
+.theme-doc-markdown table th {
+  background: rgba(19, 37, 27, 0.06);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.theme-doc-markdown code {
+  border: 1px solid rgba(19, 37, 27, 0.12);
+}
+
+.theme-doc-sidebar-container {
+  border-right: 1px solid rgba(19, 37, 27, 0.1) !important;
+}
+
+.pagination-nav__link {
+  border-radius: 14px;
+}
+
+.table-of-contents__link--active {
+  font-weight: 650;
+  color: var(--ifm-color-primary);
+}
+
+@media (max-width: 996px) {
+  .navbar__title {
+    font-size: 1.2rem;
+  }
+}

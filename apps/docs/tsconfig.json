@@ -1,0 +1,10 @@
+{
+  "extends": "@docusaurus/tsconfig",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "types": ["@docusaurus/module-type-aliases", "node"],
+    "strict": true,
+    "noEmit": true
+  },
+  "include": ["docusaurus.config.ts", "sidebars.ts", "src/**/*"]
+}
