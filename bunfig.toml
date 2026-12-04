@@ -1,5 +1,4 @@
 [install]
-# Docusaurus relies on webpack's require.resolveWeak in its SSR bundle. Bun's
-# isolated linker stores packages under node_modules/.bun and breaks that
-# resolution in this workspace, so use a flat npm-style layout.
+# A flat npm-style layout maximizes compatibility with Docusaurus/webpack
+# tooling in this workspace.
 linker = "hoisted"
