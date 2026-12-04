@@ -1,0 +1,2847 @@
+[
+  {
+    "id": "gbif:aconitum-napellus",
+    "title": "GBIF – Aconitum napellus",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3033665",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:30.322Z",
+    "httpStatus": 200,
+    "contentHash": "dead4adcca563526f980329fd04721769f16ea9ba7514971541effbc4ad95893",
+    "charCount": 202,
+    "status": "read",
+    "mentions": [
+      "aconitum-napellus"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:atropa-belladonna",
+    "title": "GBIF – Atropa belladonna",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3802655",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:33.448Z",
+    "httpStatus": 200,
+    "contentHash": "85f74121b976d136db65b12752bb9b0564b56afd11d57e360f5078968dd6a29e",
+    "charCount": 197,
+    "status": "read",
+    "mentions": [
+      "atropa-belladonna"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:cannabis-sativa",
+    "title": "GBIF – Cannabis sativa",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5361880",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:55.594Z",
+    "httpStatus": 200,
+    "contentHash": "8e19febee69b0950e68d5a9b85ea9c5731ce53f9369a428963ea700c6512d349",
+    "charCount": 198,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:catha-edulis",
+    "title": "GBIF – Catha edulis",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/7979745",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:03:49.702Z",
+    "httpStatus": 200,
+    "contentHash": "2961761b3b814650660723e205792a26b0650b82de7986aa59087d2723462044",
+    "charCount": 198,
+    "status": "read",
+    "mentions": [
+      "catha-edulis"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:citrullus-colocynthis",
+    "title": "GBIF – Citrullus colocynthis",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2874622",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:50.419Z",
+    "httpStatus": 200,
+    "contentHash": "fc70558598af63e1f129e3a99919cbda156947d96c7dd50ab10e6106c37ea791",
+    "charCount": 217,
+    "status": "read",
+    "mentions": [
+      "citrullus-colocynthis"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:colchicum-autumnale",
+    "title": "GBIF – Colchicum autumnale",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2739622",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:36.586Z",
+    "httpStatus": 200,
+    "contentHash": "d27a00f37452cf890e51dbaf197af7bc013168b955a76f83fa1bbe6786dcede3",
+    "charCount": 204,
+    "status": "read",
+    "mentions": [
+      "colchicum-autumnale"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:conium-maculatum",
+    "title": "GBIF – Conium maculatum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3034807",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:40.484Z",
+    "httpStatus": 200,
+    "contentHash": "2368838909b0ccdaa18aad5fd488740021f399dfc6057c8ad898e57b325c420e",
+    "charCount": 194,
+    "status": "read",
+    "mentions": [
+      "conium-maculatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:convallaria-majalis",
+    "title": "GBIF – Convallaria majalis",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/7459480",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:43.079Z",
+    "httpStatus": 200,
+    "contentHash": "a79b5496f606784ab8f67d4de1212ccdd605faceec339cb7af92850c9f7c79c5",
+    "charCount": 206,
+    "status": "read",
+    "mentions": [
+      "convallaria-majalis"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:convolvulus-scammonia",
+    "title": "GBIF – Convolvulus scammonia",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2928397",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:52.107Z",
+    "httpStatus": 200,
+    "contentHash": "f5201da5b1bd1c20a499557440877519b024f10eecd1d378991ac54decd84d33",
+    "charCount": 210,
+    "status": "read",
+    "mentions": [
+      "convolvulus-scammonia"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:datura-stramonium",
+    "title": "GBIF – Datura stramonium",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2928751",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:42.923Z",
+    "httpStatus": 200,
+    "contentHash": "94c08ec16ae1459393b23b13f83c246327ad7c25c911d58b6114c576716df1d0",
+    "charCount": 197,
+    "status": "read",
+    "mentions": [
+      "datura-stramonium"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:digitalis-lanata",
+    "title": "GBIF – Digitalis lanata",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5414989",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:50.522Z",
+    "httpStatus": 200,
+    "contentHash": "de92a72b00f4fe98789ef988bc8f508cae9c97eee311bf85c5542c90338b7923",
+    "charCount": 206,
+    "status": "read",
+    "mentions": [
+      "digitalis-lanata"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:digitalis-purpurea",
+    "title": "GBIF – Digitalis purpurea",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5414995",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:46.542Z",
+    "httpStatus": 200,
+    "contentHash": "472931cec88f8e17c1e94b1f03206635b06dc3a8101cebf495046280cfbf8608",
+    "charCount": 205,
+    "status": "read",
+    "mentions": [
+      "digitalis-purpurea"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:drimia-maritima",
+    "title": "GBIF – Drimia maritima",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2776790",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:21.548Z",
+    "httpStatus": 200,
+    "contentHash": "6eb5cda75ade8ab8793979435a9c126ac41b5a7859c3765b96005621a06ca275",
+    "charCount": 206,
+    "status": "read",
+    "mentions": [
+      "drimia-maritima"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:echinopsis-pachanoi",
+    "title": "GBIF – Echinopsis pachanoi",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5622352",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:59:41.290Z",
+    "httpStatus": 200,
+    "contentHash": "7c1a893cd9fb4225b75118f20aec46a2c7dc10c51a3ba4ca9ac2aaa84b88a722",
+    "charCount": 242,
+    "status": "read",
+    "mentions": [
+      "echinopsis-pachanoi"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:ephedra-sinica",
+    "title": "GBIF – Ephedra sinica",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2653377",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:53.001Z",
+    "httpStatus": 200,
+    "contentHash": "908ae07b920f9e2ad80c1fe4abfcbecc5406571c7d02b97f55ad118678769762",
+    "charCount": 199,
+    "status": "read",
+    "mentions": [
+      "ephedra-sinica"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:erythroxylum-coca",
+    "title": "GBIF – Erythroxylum coca",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2873939",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:53.696Z",
+    "httpStatus": 200,
+    "contentHash": "c54177ade454c6e630e4797431090a4fa10d169f93f248345074f4c18ecc61e7",
+    "charCount": 210,
+    "status": "read",
+    "mentions": [
+      "erythroxylum-coca"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:hydrastis-canadensis",
+    "title": "GBIF – Hydrastis canadensis",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3033110",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:35.571Z",
+    "httpStatus": 200,
+    "contentHash": "545008f1275f4e61c60b7d36ffdde9bf07d17240092365548912f6434547705a",
+    "charCount": 206,
+    "status": "read",
+    "mentions": [
+      "hydrastis-canadensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:hyoscyamus-niger",
+    "title": "GBIF – Hyoscyamus niger",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2928978",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:56.149Z",
+    "httpStatus": 200,
+    "contentHash": "7baf58b62c7c5457dff8deff34efdf64b677d0397e292b68acd2d40c5b64563b",
+    "charCount": 200,
+    "status": "read",
+    "mentions": [
+      "hyoscyamus-niger"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:hypericum-perforatum",
+    "title": "GBIF – Hypericum perforatum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3189486",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:57:58.809Z",
+    "httpStatus": 200,
+    "contentHash": "9a6e319d5f1d9e63427b39592d3a0ccdcb3052a1e6a0a8fc96e86c569fe2cd80",
+    "charCount": 205,
+    "status": "read",
+    "mentions": [
+      "hypericum-perforatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:ipomoea-purga",
+    "title": "GBIF – Ipomoea purga",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2928628",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:45.334Z",
+    "httpStatus": 200,
+    "contentHash": "3a1f3271cbee1760c2e7af62101dd93dbe72d74075358ce0be05f431f9049745",
+    "charCount": 211,
+    "status": "read",
+    "mentions": [
+      "ipomoea-purga"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:lobelia-inflata",
+    "title": "GBIF – Lobelia inflata",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5408737",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:04.765Z",
+    "httpStatus": 200,
+    "contentHash": "e37afe996a8edadf85d28c99509429c80fd07b54541b800e69e96f48775b64c6",
+    "charCount": 199,
+    "status": "read",
+    "mentions": [
+      "lobelia-inflata"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:lophophora-williamsii",
+    "title": "GBIF – Lophophora williamsii",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5384220",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:59:39.041Z",
+    "httpStatus": 200,
+    "contentHash": "2677c5ce2a46b0b2d3a7f9d1f6bd59942d54ed295fbe59a791179416264479be",
+    "charCount": 232,
+    "status": "read",
+    "mentions": [
+      "lophophora-williamsii"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:mandragora-officinarum",
+    "title": "GBIF – Mandragora officinarum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5341748",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:07.572Z",
+    "httpStatus": 200,
+    "contentHash": "798315347d87c41e7cac26842b979931ae1d5794fc53b029551603ab4e29065d",
+    "charCount": 206,
+    "status": "read",
+    "mentions": [
+      "mandragora-officinarum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:papaver-somniferum",
+    "title": "GBIF – Papaver somniferum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2888439",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:51.831Z",
+    "httpStatus": 200,
+    "contentHash": "1a6160a789d65cdf62408b9756638a26d4a5b51ca4abbbcc19cbb9d3fb72be93",
+    "charCount": 201,
+    "status": "read",
+    "mentions": [
+      "papaver-somniferum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:physostigma-venenosum",
+    "title": "GBIF – Physostigma venenosum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2946860",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:37.541Z",
+    "httpStatus": 200,
+    "contentHash": "1f8fda4a22c28020c6cdcf70d91e83493a5dde9800dfd5781a8c4aa0a10016a5",
+    "charCount": 207,
+    "status": "read",
+    "mentions": [
+      "physostigma-venenosum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:piper-methysticum",
+    "title": "GBIF – Piper methysticum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/178926114",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:01.719Z",
+    "httpStatus": 200,
+    "contentHash": "0ac9c97038b853d03907071920a0fe355f527ca10cf50a1a1cb5504b1132827d",
+    "charCount": 196,
+    "status": "read",
+    "mentions": [
+      "piper-methysticum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:podophyllum-peltatum",
+    "title": "GBIF – Podophyllum peltatum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3033839",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:12.220Z",
+    "httpStatus": 200,
+    "contentHash": "508dba75453791ac5aa45ed2bd56fa3221988d2ec2e39b5816502b6c4917c4a6",
+    "charCount": 208,
+    "status": "read",
+    "mentions": [
+      "podophyllum-peltatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:psilocybe-cubensis",
+    "title": "GBIF – Psilocybe cubensis",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5242510",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:59:44.207Z",
+    "httpStatus": 200,
+    "contentHash": "be53ef0a1eaeabf162671ff4a25bbf56213838b8619c7b2d79aebf782bf9b2be",
+    "charCount": 219,
+    "status": "read",
+    "mentions": [
+      "psilocybe-cubensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:pulsatilla-vulgaris",
+    "title": "GBIF – Pulsatilla vulgaris",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3033621",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:15.302Z",
+    "httpStatus": 200,
+    "contentHash": "45299ea80786bdbb3ef64d4220639b2706a65d3ffe9c9655888f928473ad7656",
+    "charCount": 209,
+    "status": "read",
+    "mentions": [
+      "pulsatilla-vulgaris"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:rauvolfia-serpentina",
+    "title": "GBIF – Rauvolfia serpentina",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3169787",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:19.035Z",
+    "httpStatus": 200,
+    "contentHash": "53417eb7b1040b1789d0b7d387b850088b74b005fdc4741ef8ab0190319249e4",
+    "charCount": 221,
+    "status": "read",
+    "mentions": [
+      "rauvolfia-serpentina"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:salvia-divinorum",
+    "title": "GBIF – Salvia divinorum",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2927020",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:59:36.480Z",
+    "httpStatus": 200,
+    "contentHash": "e5bb2f4b9b38d78abd1ef2de34cf6c82281d9791de8ebd5f8c9ff83fb85ccf13",
+    "charCount": 208,
+    "status": "read",
+    "mentions": [
+      "salvia-divinorum"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:scopolia-carniolica",
+    "title": "GBIF – Scopolia carniolica",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5341850",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T07:58:24.347Z",
+    "httpStatus": 200,
+    "contentHash": "3728167738a0971ccd0ca70852c3e0536ec0d47856f79d629cdab18d00cea458",
+    "charCount": 204,
+    "status": "read",
+    "mentions": [
+      "scopolia-carniolica"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:strophanthus-kombe",
+    "title": "GBIF – Strophanthus kombe",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/3169614",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:44.255Z",
+    "httpStatus": 200,
+    "contentHash": "a5102bf0660728b80b1fe7d71d5dfff361704e29c9c2960bb47cfce6cb128bfc",
+    "charCount": 208,
+    "status": "read",
+    "mentions": [
+      "strophanthus-kombe"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:strychnos-nux-vomica",
+    "title": "GBIF – Strychnos nux-vomica",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/5414399",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:45.721Z",
+    "httpStatus": 200,
+    "contentHash": "4532e08f0292e3b79f5584a76a5bd586f722f278211a832badb43d1d141a80b8",
+    "charCount": 204,
+    "status": "read",
+    "mentions": [
+      "strychnos-nux-vomica"
+    ],
+    "error": null
+  },
+  {
+    "id": "gbif:veratrum-album",
+    "title": "GBIF – Veratrum album",
+    "publisher": "Global Biodiversity Information Facility",
+    "url": "https://www.gbif.org/species/2742119",
+    "kind": "botanical",
+    "authority": "GBIF",
+    "description": "Taxonomische Prüfung und Referenz für die wissenschaftliche Einordnung.",
+    "license": "CC BY 4.0 (GBIF-Daten)",
+    "retrievedAt": "2026-12-04T08:01:48.409Z",
+    "httpStatus": 200,
+    "contentHash": "9844266f4397e55ba450d6a8bd59bd6fd0d59486543fb73d3956514ba0c40e44",
+    "charCount": 199,
+    "status": "read",
+    "mentions": [
+      "veratrum-album"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:aconitum-napellus",
+    "title": "Plants For A Future – Aconitum napellus",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Aconitum+napellus",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:30.322Z",
+    "httpStatus": 200,
+    "contentHash": "5d954a9ac2f29a25ea21f8606ec8e5a51e60f727cedfa28990994dbf2327013e",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "aconitum-napellus"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:atropa-belladonna",
+    "title": "Plants For A Future – Atropa belladonna",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Atropa+belladonna",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:33.448Z",
+    "httpStatus": 200,
+    "contentHash": "29d2b868811b499edcb5bf714780075ef71e6c5888fd54ff153f0e7411effa73",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "atropa-belladonna"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:citrullus-colocynthis",
+    "title": "Plants For A Future – Citrullus colocynthis",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrullus+colocynthis",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T08:01:50.419Z",
+    "httpStatus": 200,
+    "contentHash": "1a685ddf310c7c1fc4c0face557e1529a8aab35ab0702f0df081f3c59235e148",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "citrullus-colocynthis"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:colchicum-autumnale",
+    "title": "Plants For A Future – Colchicum autumnale",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Colchicum+autumnale",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:36.586Z",
+    "httpStatus": 200,
+    "contentHash": "c66cbf3780e8b3a9f825c031c5f1f8597d69c70b2ab637c1099f971ba32f5515",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "colchicum-autumnale"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:conium-maculatum",
+    "title": "Plants For A Future – Conium maculatum",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Conium+maculatum",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:40.484Z",
+    "httpStatus": 200,
+    "contentHash": "8e8aa155710e5bccd1d4ed5730bdb2a0962f10c5c011fecdd1819f22d55f8d6c",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "conium-maculatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:convallaria-majalis",
+    "title": "Plants For A Future – Convallaria majalis",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Convallaria+majalis",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T08:01:43.079Z",
+    "httpStatus": 200,
+    "contentHash": "dbc18fafc606d7a0e6a72ba30c7ee5a35c5c6ec870349edac6effbc562fe69b0",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "convallaria-majalis"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:convolvulus-scammonia",
+    "title": "Plants For A Future – Convolvulus scammonia",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Convolvulus+scammonia",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T08:01:52.107Z",
+    "httpStatus": 200,
+    "contentHash": "fbce1e9f9379fd4d2846e9e93943d164f72cdee9f369ff9bd813d92c3b592400",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "convolvulus-scammonia"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:datura-stramonium",
+    "title": "Plants For A Future – Datura stramonium",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Datura+stramonium",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:42.923Z",
+    "httpStatus": 200,
+    "contentHash": "b62b7ae620361a15749005fa6dba0d38d25b980568f360e3b0ad9a20dde121dc",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "datura-stramonium"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:digitalis-lanata",
+    "title": "Plants For A Future – Digitalis lanata",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Digitalis+lanata",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:50.522Z",
+    "httpStatus": 200,
+    "contentHash": "767927aed711628a86d9b13992cd5ad28be1236b5ef46e704bba10d1102f406a",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "digitalis-lanata"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:digitalis-purpurea",
+    "title": "Plants For A Future – Digitalis purpurea",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Digitalis+purpurea",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:46.542Z",
+    "httpStatus": 200,
+    "contentHash": "040f08f987e54b74ff58ab81d2e888da15ea1f2e962cc2d59bae8f6c02fcc3b4",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "digitalis-purpurea"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:ephedra-sinica",
+    "title": "Plants For A Future – Ephedra sinica",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Ephedra+sinica",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:53.001Z",
+    "httpStatus": 200,
+    "contentHash": "bdd250a74a13b0b2c100efc75a759cb99211fa41061563e5f954966228bd5787",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "ephedra-sinica"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:hydrastis-canadensis",
+    "title": "Plants For A Future – Hydrastis canadensis",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Hydrastis+canadensis",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:35.571Z",
+    "httpStatus": 200,
+    "contentHash": "a2571eefb01a9300db881532b8efa2405480f0ecdff6878e4145239b915c906f",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "hydrastis-canadensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:hyoscyamus-niger",
+    "title": "Plants For A Future – Hyoscyamus niger",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Hyoscyamus+niger",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:56.149Z",
+    "httpStatus": 200,
+    "contentHash": "33984434217d5e85fa39c0c09789fef11aba2c0e61541199f6c9ef6b2ad3c977",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "hyoscyamus-niger"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:hypericum-perforatum",
+    "title": "Plants For A Future – Hypericum perforatum",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Hypericum+perforatum",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:57:58.809Z",
+    "httpStatus": 200,
+    "contentHash": "c195487c2fcc59f9ac3765fb0a143d3f2fcafa6cbe864f104a1df8e12bc02101",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "hypericum-perforatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:lobelia-inflata",
+    "title": "Plants For A Future – Lobelia inflata",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Lobelia+inflata",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:04.765Z",
+    "httpStatus": 200,
+    "contentHash": "2fca01889debd61dbb05663d88bf51be91ef440e86b09498806dadedfb560743",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "lobelia-inflata"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:mandragora-officinarum",
+    "title": "Plants For A Future – Mandragora officinarum",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Mandragora+officinarum",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:07.572Z",
+    "httpStatus": 200,
+    "contentHash": "2b03f7809bc97c2122db188a7640bef9d9579933fe8beff000a85a304d441be2",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "mandragora-officinarum"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:papaver-somniferum",
+    "title": "Plants For A Future – Papaver somniferum",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Papaver+somniferum",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:51.831Z",
+    "httpStatus": 200,
+    "contentHash": "382bc9989bc191a2d8932af374024aa4fb028061cb26c2065a60d19a20cd09ee",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "papaver-somniferum"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:podophyllum-peltatum",
+    "title": "Plants For A Future – Podophyllum peltatum",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Podophyllum+peltatum",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:12.220Z",
+    "httpStatus": 200,
+    "contentHash": "9c65cc0831b3145945e64230e0d56ed62b71720c2fa46f360462b48638a20700",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "podophyllum-peltatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:pulsatilla-vulgaris",
+    "title": "Plants For A Future – Pulsatilla vulgaris",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Pulsatilla+vulgaris",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:15.302Z",
+    "httpStatus": 200,
+    "contentHash": "342910f10bc93807b4ef30863732fe889b494fb56a9248a25fe2119af3df744f",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "pulsatilla-vulgaris"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:scopolia-carniolica",
+    "title": "Plants For A Future – Scopolia carniolica",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Scopolia+carniolica",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T07:58:24.347Z",
+    "httpStatus": 200,
+    "contentHash": "b9bf56743c5a112f6967ce691c93c378bf6a104920690b02dfe04f119df8b7fb",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "scopolia-carniolica"
+    ],
+    "error": null
+  },
+  {
+    "id": "pfaf:veratrum-album",
+    "title": "Plants For A Future – Veratrum album",
+    "publisher": "Plants For A Future",
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Veratrum+album",
+    "kind": "botanical",
+    "authority": "Plants For A Future",
+    "description": "Kultivierungsdaten, Winterhärte, Licht- und Bodenansprüche aus der PFAF-Datenbank.",
+    "license": "PFAF – Nutzung mit Quellenangabe",
+    "retrievedAt": "2026-12-04T08:01:48.409Z",
+    "httpStatus": 200,
+    "contentHash": "f6fcb2f2173be53a37fdf7f37440cf5371803b80afecd78520dc208d3c32ddc7",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "veratrum-album"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:aconitum-napellus",
+    "title": "Wikipedia (DE) – Aconitum napellus",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Blauer%20Eisenhut",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Aconitum napellus, Blauer Eisenhut.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:30.322Z",
+    "httpStatus": 200,
+    "contentHash": "a1931684edf1ab0b3926dfdc837326458bd55c2a648eba2056aeae971237089f",
+    "charCount": 129,
+    "status": "read",
+    "mentions": [
+      "aconitum-napellus"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:atropa-belladonna",
+    "title": "Wikipedia (DE) – Atropa belladonna",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Schwarze%20Tollkirsche",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Atropa belladonna, Schwarze Tollkirsche.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:33.448Z",
+    "httpStatus": 200,
+    "contentHash": "ce96f87e4e20257fc860a5a17c89d0316a4295cf272f21a619fec07585d76041",
+    "charCount": 836,
+    "status": "read",
+    "mentions": [
+      "atropa-belladonna"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:cannabis-sativa",
+    "title": "Wikipedia (DE) – Cannabis sativa",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Hanf%20(Art)",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Cannabis sativa, Gewöhnlicher Hanf.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:55.594Z",
+    "httpStatus": 200,
+    "contentHash": "c6e835cc6f46e85b188868857035fd2de4bd4563342c650180255e59e907f09a",
+    "charCount": 179,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:catha-edulis",
+    "title": "Wikipedia (DE) – Catha edulis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Kathstrauch",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Catha edulis, Kathstrauch.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:03:49.702Z",
+    "httpStatus": 200,
+    "contentHash": "c46383f9c6c504fda5352b97d0139d473e0098ccde3933898373877c39a04ea5",
+    "charCount": 305,
+    "status": "read",
+    "mentions": [
+      "catha-edulis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:citrullus-colocynthis",
+    "title": "Wikipedia (DE) – Citrullus colocynthis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Koloquinte",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Citrullus colocynthis, Koloquinte.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:50.419Z",
+    "httpStatus": 200,
+    "contentHash": "02f81f2c7ff11eff264258acb539c56ab990ecba4f92aeee48286412f1a46955",
+    "charCount": 235,
+    "status": "read",
+    "mentions": [
+      "citrullus-colocynthis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:colchicum-autumnale",
+    "title": "Wikipedia (DE) – Colchicum autumnale",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Herbstzeitlose",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Colchicum autumnale, Herbstzeitlose.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:36.586Z",
+    "httpStatus": 200,
+    "contentHash": "9bdb09c9b1d14903531a485e5223a4bf3cf1ab05bf31ad20c12c5e7bf5784331",
+    "charCount": 606,
+    "status": "read",
+    "mentions": [
+      "colchicum-autumnale"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:conium-maculatum",
+    "title": "Wikipedia (DE) – Conium maculatum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Gefleckter%20Schierling",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Conium maculatum, Gefleckter Schierling.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:40.484Z",
+    "httpStatus": 200,
+    "contentHash": "404d2f0ee1c9c3ad3ab446543008a22b81d8799ffe483a3a7a632be9c94d5f9f",
+    "charCount": 362,
+    "status": "read",
+    "mentions": [
+      "conium-maculatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:convallaria-majalis",
+    "title": "Wikipedia (DE) – Convallaria majalis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Maigl%C3%B6ckchen",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Convallaria majalis, Maiglöckchen.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:43.079Z",
+    "httpStatus": 200,
+    "contentHash": "09572c3f2555a6f118f4fb02f807b7a10046a78b608ce091142c24edfa32fdeb",
+    "charCount": 247,
+    "status": "read",
+    "mentions": [
+      "convallaria-majalis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:convolvulus-scammonia",
+    "title": "Wikipedia (DE) – Convolvulus scammonia",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Convolvulus%20scammonia",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Convolvulus scammonia, Scammonia.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:52.107Z",
+    "httpStatus": 200,
+    "contentHash": "5ee27135850571651646b020f393c371f79f3e4732f4a5dffb7188e32067b537",
+    "charCount": 135,
+    "status": "read",
+    "mentions": [
+      "convolvulus-scammonia"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:datura-stramonium",
+    "title": "Wikipedia (DE) – Datura stramonium",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Gemeiner%20Stechapfel",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Datura stramonium, Gemeiner Stechapfel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:42.923Z",
+    "httpStatus": 200,
+    "contentHash": "fbf6d4ab7b58beca45a4e0e37722af6881e17f3e8faf25827ce5d2d8db079e08",
+    "charCount": 178,
+    "status": "read",
+    "mentions": [
+      "datura-stramonium"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:digitalis-lanata",
+    "title": "Wikipedia (DE) – Digitalis lanata",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Wolliger%20Fingerhut",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Digitalis lanata, Wolliger Fingerhut.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:50.522Z",
+    "httpStatus": 200,
+    "contentHash": "ebc51fac77b689d34141b9c6379fc9d5db3f1af94feab763f498126a5970e6f4",
+    "charCount": 217,
+    "status": "read",
+    "mentions": [
+      "digitalis-lanata"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:digitalis-purpurea",
+    "title": "Wikipedia (DE) – Digitalis purpurea",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Roter%20Fingerhut",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Digitalis purpurea, Roter Fingerhut.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:46.542Z",
+    "httpStatus": 200,
+    "contentHash": "861716901820421db3c8c877c7cef508c519ad9289df885cc374ef07ceb94795",
+    "charCount": 400,
+    "status": "read",
+    "mentions": [
+      "digitalis-purpurea"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:drimia-maritima",
+    "title": "Wikipedia (DE) – Drimia maritima",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fe%20Meerzwiebel",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Drimia maritima, Weiße Meerzwiebel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:21.548Z",
+    "httpStatus": 200,
+    "contentHash": "b6dcefd95badafa58a001c003076cc2d6af1027d02906ac8224a0320aebd23b1",
+    "charCount": 219,
+    "status": "read",
+    "mentions": [
+      "drimia-maritima"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:echinopsis-pachanoi",
+    "title": "Wikipedia (DE) – Echinopsis pachanoi",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Trichocereus%20macrogonus%20var.%20pachanoi",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Echinopsis pachanoi, San-Pedro-Kaktus.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:41.290Z",
+    "httpStatus": 200,
+    "contentHash": "7c8b219cf7619af68c4470191f47e91731e321e90870dbaab53b75cc014c8a16",
+    "charCount": 507,
+    "status": "read",
+    "mentions": [
+      "echinopsis-pachanoi"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:erythroxylum-coca",
+    "title": "Wikipedia (DE) – Erythroxylum coca",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Cocastrauch",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Erythroxylum coca, Cocastrauch.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:53.696Z",
+    "httpStatus": 200,
+    "contentHash": "055a9992abce4415058b88e0ffb9db9c8ae989f6738a0749eaab9b6f32fee1af",
+    "charCount": 143,
+    "status": "read",
+    "mentions": [
+      "erythroxylum-coca"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:hydrastis-canadensis",
+    "title": "Wikipedia (DE) – Hydrastis canadensis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Kanadische%20Orangenwurzel",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Hydrastis canadensis, Kanadische Gelbwurzel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:35.571Z",
+    "httpStatus": 200,
+    "contentHash": "1ca6046c53480f498b88bcf628ea96aaef886ede99b41723a592def248194286",
+    "charCount": 233,
+    "status": "read",
+    "mentions": [
+      "hydrastis-canadensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:hyoscyamus-niger",
+    "title": "Wikipedia (DE) – Hyoscyamus niger",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Schwarzes%20Bilsenkraut",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Hyoscyamus niger, Schwarzes Bilsenkraut.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:56.149Z",
+    "httpStatus": 200,
+    "contentHash": "aaa7e988b6f5c649cda608c23dac5f7d2bbf165f955b78df84a9d3682bbfa6ed",
+    "charCount": 141,
+    "status": "read",
+    "mentions": [
+      "hyoscyamus-niger"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:hypericum-perforatum",
+    "title": "Wikipedia (DE) – Hypericum perforatum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Echtes%20Johanniskraut",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Hypericum perforatum, Echtes Johanniskraut.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:58.809Z",
+    "httpStatus": 200,
+    "contentHash": "a8b728109fe0750ebea7f47664bd49330f8986ae48a6b0433dcc259affa7a45f",
+    "charCount": 409,
+    "status": "read",
+    "mentions": [
+      "hypericum-perforatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:ipomoea-purga",
+    "title": "Wikipedia (DE) – Ipomoea purga",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Jalape",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Ipomoea purga, Jalape.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:45.334Z",
+    "httpStatus": 200,
+    "contentHash": "0747d5bde1be9f2f10d796ebd7d5e63a9df7d8677024728dba493204964410a3",
+    "charCount": 128,
+    "status": "read",
+    "mentions": [
+      "ipomoea-purga"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:lobelia-inflata",
+    "title": "Wikipedia (DE) – Lobelia inflata",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Indianertabak",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Lobelia inflata, Aufgeblasene Lobelie.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:04.765Z",
+    "httpStatus": 200,
+    "contentHash": "f95b2a61c9209c5d1054bc36a05337ecb7d33641a8c85908ae34729ccfced4e3",
+    "charCount": 293,
+    "status": "read",
+    "mentions": [
+      "lobelia-inflata"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:lophophora-williamsii",
+    "title": "Wikipedia (DE) – Lophophora williamsii",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Lophophora%20williamsii",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Lophophora williamsii, Peyote.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:39.041Z",
+    "httpStatus": 200,
+    "contentHash": "96319b4adbfac0848f444d113b0251b4ba5171810cd524797a129cc751d6524c",
+    "charCount": 117,
+    "status": "read",
+    "mentions": [
+      "lophophora-williamsii"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:mandragora-officinarum",
+    "title": "Wikipedia (DE) – Mandragora officinarum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Gemeine%20Alraune",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Mandragora officinarum, Gemeine Alraune.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:07.572Z",
+    "httpStatus": 200,
+    "contentHash": "f45bdd3b96979b30abb2a3d3de2451abc3c0ec9d74d623986348580b23ef9be4",
+    "charCount": 321,
+    "status": "read",
+    "mentions": [
+      "mandragora-officinarum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:papaver-somniferum",
+    "title": "Wikipedia (DE) – Papaver somniferum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Schlafmohn",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Papaver somniferum, Schlafmohn.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:51.831Z",
+    "httpStatus": 200,
+    "contentHash": "53c7e03a34fb7270344ad93369f1643a04962f642f55674c2f8bc90624a0984b",
+    "charCount": 701,
+    "status": "read",
+    "mentions": [
+      "papaver-somniferum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:physostigma-venenosum",
+    "title": "Wikipedia (DE) – Physostigma venenosum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Kalabarbohne",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Physostigma venenosum, Kalabarbohne.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:37.541Z",
+    "httpStatus": 200,
+    "contentHash": "d4965f8ea7af19c0362ad79eb394a7c0faa6dbee80c027152b53b79b8bf12d56",
+    "charCount": 204,
+    "status": "read",
+    "mentions": [
+      "physostigma-venenosum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:piper-methysticum",
+    "title": "Wikipedia (DE) – Piper methysticum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Kava",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Piper methysticum, Kava.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:01.719Z",
+    "httpStatus": 200,
+    "contentHash": "3ce72ce3260dd03e9e5bc7eefe9437fde992c5a8201fde0f5e997508e4cfdec4",
+    "charCount": 353,
+    "status": "read",
+    "mentions": [
+      "piper-methysticum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:podophyllum-peltatum",
+    "title": "Wikipedia (DE) – Podophyllum peltatum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Schildf%C3%B6rmiges%20Fu%C3%9Fblatt",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Podophyllum peltatum, Amerikanischer Maiapfel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:12.220Z",
+    "httpStatus": 200,
+    "contentHash": "d52be3f599ea7bbcfdd3a551332ce6ff60d65b5392045d68536156d683df6df8",
+    "charCount": 238,
+    "status": "read",
+    "mentions": [
+      "podophyllum-peltatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:psilocybe-cubensis",
+    "title": "Wikipedia (DE) – Psilocybe cubensis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Kubanischer%20Kahlkopf",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Psilocybe cubensis, Kubanischer Kahlkopf.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:44.207Z",
+    "httpStatus": 200,
+    "contentHash": "e23b22067d5e7ef3f6c36f6c32041bb52eaf65a50cfc396805d1214daf1e93e1",
+    "charCount": 267,
+    "status": "read",
+    "mentions": [
+      "psilocybe-cubensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:pulsatilla-vulgaris",
+    "title": "Wikipedia (DE) – Pulsatilla vulgaris",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliche%20Kuhschelle",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Pulsatilla vulgaris, Gewöhnliche Küchenschelle.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:15.302Z",
+    "httpStatus": 200,
+    "contentHash": "46f1037a2000cbb00c6d9fbf7d4cd05d0f6052dbac155256809a281aa5d42c9c",
+    "charCount": 188,
+    "status": "read",
+    "mentions": [
+      "pulsatilla-vulgaris"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:rauvolfia-serpentina",
+    "title": "Wikipedia (DE) – Rauvolfia serpentina",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Indische%20Schlangenwurzel",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Rauvolfia serpentina, Indische Schlangenwurzel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:19.035Z",
+    "httpStatus": 200,
+    "contentHash": "48630ca71191103dfc053dcc59f00a1a9a485647cd08ef3ae703f2206439011f",
+    "charCount": 447,
+    "status": "read",
+    "mentions": [
+      "rauvolfia-serpentina"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:salvia-divinorum",
+    "title": "Wikipedia (DE) – Salvia divinorum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Azteken-Salbei",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Salvia divinorum, Aztekensalbei.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:36.480Z",
+    "httpStatus": 200,
+    "contentHash": "880b078d180d9a01e6acb3ff0cf42e2b1f463de8ed237bac618ebc76cd055c4b",
+    "charCount": 243,
+    "status": "read",
+    "mentions": [
+      "salvia-divinorum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:scopolia-carniolica",
+    "title": "Wikipedia (DE) – Scopolia carniolica",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Krainer%20Tollkraut",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Scopolia carniolica, Krainer Tollkraut.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:24.347Z",
+    "httpStatus": 200,
+    "contentHash": "9e874d154b548b0af71d9441776e9b807c5a4f6c9480a580175a239ef3f70576",
+    "charCount": 213,
+    "status": "read",
+    "mentions": [
+      "scopolia-carniolica"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:strychnos-nux-vomica",
+    "title": "Wikipedia (DE) – Strychnos nux-vomica",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliche%20Brechnuss",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Strychnos nux-vomica, Gewöhnliche Brechnuss.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:45.721Z",
+    "httpStatus": 200,
+    "contentHash": "019970690b90ce5208082c165f944957eb7092591a32216b8872205554cb08ef",
+    "charCount": 215,
+    "status": "read",
+    "mentions": [
+      "strychnos-nux-vomica"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-de:veratrum-album",
+    "title": "Wikipedia (DE) – Veratrum album",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fer%20Germer",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Veratrum album, Weißer Germer.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:48.409Z",
+    "httpStatus": 200,
+    "contentHash": "ad56c4933a005d4295374549df18614b855b8b4761fc887b472bea6fdc091235",
+    "charCount": 183,
+    "status": "read",
+    "mentions": [
+      "veratrum-album"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:cannabis-sativa",
+    "title": "Wikipedia (EN) – Cannabis sativa",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Cannabis%20sativa",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Cannabis sativa, Gewöhnlicher Hanf.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:55.594Z",
+    "httpStatus": 200,
+    "contentHash": "b9ff02a96950de28071445bb778e4eca7f19a2ee39d5cfa044d1329ced9fd6ea",
+    "charCount": 472,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:catha-edulis",
+    "title": "Wikipedia (EN) – Catha edulis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Khat",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Catha edulis, Kathstrauch.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:03:49.702Z",
+    "httpStatus": 200,
+    "contentHash": "359e7d530214c97e58cee55e975c2bbd26070136a3ac9bc2999b3ccc3c080506",
+    "charCount": 396,
+    "status": "read",
+    "mentions": [
+      "catha-edulis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:drimia-maritima",
+    "title": "Wikipedia (EN) – Drimia maritima",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Drimia%20maritima",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Drimia maritima, Weiße Meerzwiebel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:21.548Z",
+    "httpStatus": 200,
+    "contentHash": "ff62b5250f083c8fcbec0eba1cf929df38a7f3201090927179ac92f78fe3c11f",
+    "charCount": 480,
+    "status": "read",
+    "mentions": [
+      "drimia-maritima"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:echinopsis-pachanoi",
+    "title": "Wikipedia (EN) – Echinopsis pachanoi",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Echinopsis%20pachanoi",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Echinopsis pachanoi, San-Pedro-Kaktus.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:41.290Z",
+    "httpStatus": 200,
+    "contentHash": "cb0b474f1886052b6ca5df105eae3be0d488697d4e7c600e0ca5d58628c596de",
+    "charCount": 680,
+    "status": "read",
+    "mentions": [
+      "echinopsis-pachanoi"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:ephedra-sinica",
+    "title": "Wikipedia (EN) – Ephedra sinica",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Ephedra%20sinica",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Ephedra sinica, Chinesisches Meerträubel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:57:53.001Z",
+    "httpStatus": 200,
+    "contentHash": "8cb03acb524c16a33dc1b263aeaa4a12d94d3f9492f33affbdbecead09ff949d",
+    "charCount": 215,
+    "status": "read",
+    "mentions": [
+      "ephedra-sinica"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:erythroxylum-coca",
+    "title": "Wikipedia (EN) – Erythroxylum coca",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Erythroxylum%20coca",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Erythroxylum coca, Cocastrauch.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:53.696Z",
+    "httpStatus": 200,
+    "contentHash": "0f83234e3c59466e330f478937c21dfaac632a030c8ad374b4ee5bf55c93d974",
+    "charCount": 129,
+    "status": "read",
+    "mentions": [
+      "erythroxylum-coca"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:ipomoea-purga",
+    "title": "Wikipedia (EN) – Ipomoea purga",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Ipomoea%20purga",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Ipomoea purga, Jalape.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:45.334Z",
+    "httpStatus": 200,
+    "contentHash": "de28731e353f5499fef4cdc833925f0a1101e6739d713cf45b606f5c2d16d620",
+    "charCount": 176,
+    "status": "read",
+    "mentions": [
+      "ipomoea-purga"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:lophophora-williamsii",
+    "title": "Wikipedia (EN) – Lophophora williamsii",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Peyote",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Lophophora williamsii, Peyote.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:39.041Z",
+    "httpStatus": 200,
+    "contentHash": "4a4ac0fbd540f16901b7cef613904e7fb2e6f666edaf041873c1b1854b8ebd05",
+    "charCount": 258,
+    "status": "read",
+    "mentions": [
+      "lophophora-williamsii"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:physostigma-venenosum",
+    "title": "Wikipedia (EN) – Physostigma venenosum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Physostigma%20venenosum",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Physostigma venenosum, Kalabarbohne.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:37.541Z",
+    "httpStatus": 200,
+    "contentHash": "5e9a8d92c73082c5891aa832f047324379b10797b1b528e72a196e210e5f7c9a",
+    "charCount": 380,
+    "status": "read",
+    "mentions": [
+      "physostigma-venenosum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:piper-methysticum",
+    "title": "Wikipedia (EN) – Piper methysticum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Kava",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Piper methysticum, Kava.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:01.719Z",
+    "httpStatus": 200,
+    "contentHash": "75701789e9cdf19a121f1b92bbfe0dca9ac224c20771bac26a78fd330b359813",
+    "charCount": 841,
+    "status": "read",
+    "mentions": [
+      "piper-methysticum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:psilocybe-cubensis",
+    "title": "Wikipedia (EN) – Psilocybe cubensis",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Psilocybe%20cubensis",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Psilocybe cubensis, Kubanischer Kahlkopf.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:44.207Z",
+    "httpStatus": 200,
+    "contentHash": "476b325480ef07d99700e6e3bef63a2da3497e47841fb1294e4f021902c31dcb",
+    "charCount": 429,
+    "status": "read",
+    "mentions": [
+      "psilocybe-cubensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:rauvolfia-serpentina",
+    "title": "Wikipedia (EN) – Rauvolfia serpentina",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Rauvolfia%20serpentina",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Rauvolfia serpentina, Indische Schlangenwurzel.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:58:19.035Z",
+    "httpStatus": 200,
+    "contentHash": "493842ffba140e35965e1d8f6e53e8237e421a447919deb1c386c46a865e4db4",
+    "charCount": 214,
+    "status": "read",
+    "mentions": [
+      "rauvolfia-serpentina"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:salvia-divinorum",
+    "title": "Wikipedia (EN) – Salvia divinorum",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Salvia%20divinorum",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Salvia divinorum, Aztekensalbei.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T07:59:36.480Z",
+    "httpStatus": 200,
+    "contentHash": "ec36110b15747005f9c15f3b49d1ab0aa5afcba2839a6bf66deeded0d92e04e2",
+    "charCount": 380,
+    "status": "read",
+    "mentions": [
+      "salvia-divinorum"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:strophanthus-kombe",
+    "title": "Wikipedia (EN) – Strophanthus kombe",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Strophanthus%20kombe",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Strophanthus kombe, Kombe.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:44.255Z",
+    "httpStatus": 200,
+    "contentHash": "efe5b503bd894b127d9151f12ae264d502dc27125f1aa3c8bfec3cb7ebf77353",
+    "charCount": 600,
+    "status": "read",
+    "mentions": [
+      "strophanthus-kombe"
+    ],
+    "error": null
+  },
+  {
+    "id": "wikipedia-en:strychnos-nux-vomica",
+    "title": "Wikipedia (EN) – Strychnos nux-vomica",
+    "publisher": "Wikimedia Foundation",
+    "url": "https://en.wikipedia.org/wiki/Strychnos%20nux-vomica",
+    "kind": "botanical",
+    "authority": "Wikipedia",
+    "description": "Enzyklopädischer Überblick zu Strychnos nux-vomica, Gewöhnliche Brechnuss.",
+    "license": "CC BY-SA – Autoren und Lizenz auf der Quellseite",
+    "retrievedAt": "2026-12-04T08:01:45.721Z",
+    "httpStatus": 200,
+    "contentHash": "c8ff51aec93d7d233c89e343dc615e1e39d99d14f09ce16006646d7bd7b5ec0d",
+    "charCount": 409,
+    "status": "read",
+    "mentions": [
+      "strychnos-nux-vomica"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:aconitum-napellus",
+    "title": "Wikimedia Commons – Aconitum napellus",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Bombox_sp._(bumblebee)_feeding_deep_within_aconitum_flower.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T07:57:30.322Z",
+    "httpStatus": 200,
+    "contentHash": "34007b54d9fa4e489570e415248e54f7ecdeabcc493940aac72aad89aa0a1d87",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "aconitum-napellus"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:atropa-belladonna",
+    "title": "Wikimedia Commons – Atropa belladonna",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Atropa_belladonna_L._longipedicellate_flower.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T07:57:33.448Z",
+    "httpStatus": 200,
+    "contentHash": "435f8b868c404f5590b4a1a3b201cda2318789a4ef2d2e2e4780a335e4dbaeca",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "atropa-belladonna"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:cannabis-sativa",
+    "title": "Wikimedia Commons – Cannabis sativa",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 3.0",
+    "retrievedAt": "2026-12-04T07:58:55.594Z",
+    "httpStatus": 200,
+    "contentHash": "49b12d657036b00896d3e2e92a56d0106c4a2c35d4d26450e1b22e31371e69a0",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:catha-edulis",
+    "title": "Wikimedia Commons – Catha edulis",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Catha_edulis_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T08:03:49.702Z",
+    "httpStatus": 200,
+    "contentHash": "1d6f684cff9aabe70ce7f4151e1905aa364ed36a083fa826324ba7ce3c670dba",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "catha-edulis"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:citrullus-colocynthis",
+    "title": "Wikimedia Commons – Citrullus colocynthis",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Citrullus_colocynthis_kz01.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T08:01:50.419Z",
+    "httpStatus": 200,
+    "contentHash": "994b1591d5db94eaf7d30f84c58d21fafeae7ceab136346d3aecc5155afb2186",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "citrullus-colocynthis"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:colchicum-autumnale",
+    "title": "Wikimedia Commons – Colchicum autumnale",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_(autumn_crocus,_meadow_saffron),_flowers_(SaatPilot).jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 4.0",
+    "retrievedAt": "2026-12-04T07:57:36.586Z",
+    "httpStatus": 200,
+    "contentHash": "4458623c97567b50e26597a2131e56d3a113ebe30f626ede91e034d3c9a5f17f",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "colchicum-autumnale"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:conium-maculatum",
+    "title": "Wikimedia Commons – Conium maculatum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Conium_maculatum_(poison_hemlock),_flowering_plant_(SaatPilot).jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 4.0",
+    "retrievedAt": "2026-12-04T07:58:40.484Z",
+    "httpStatus": 200,
+    "contentHash": "4c34c929b8256689cbbfef4b650e67bbea3cee19ed9628015c6c64108c40ac06",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "conium-maculatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:convallaria-majalis",
+    "title": "Wikimedia Commons – Convallaria majalis",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T08:01:43.079Z",
+    "httpStatus": 200,
+    "contentHash": "3924ace5a7d9271861489ff458fcac015f5a66b1b6b6d3cd5a1ea522893206c8",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "convallaria-majalis"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:convolvulus-scammonia",
+    "title": "Wikimedia Commons – Convolvulus scammonia",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Convolvulus_scammonia.JPG",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 3.0",
+    "retrievedAt": "2026-12-04T08:01:52.107Z",
+    "httpStatus": 200,
+    "contentHash": "c03b95dce438849b6fd91e70e489c4bd512a06962b39581a2e943e057609697a",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "convolvulus-scammonia"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:datura-stramonium",
+    "title": "Wikimedia Commons – Datura stramonium",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Datura_stramonium_mature_fruit.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T07:57:42.923Z",
+    "httpStatus": 200,
+    "contentHash": "1a7d88d2fe911535efa19c5d1dc17fe3be959dab436691c854c7240ad403c057",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "datura-stramonium"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:digitalis-lanata",
+    "title": "Wikimedia Commons – Digitalis lanata",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Digitalis_lanata_1.JPG",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 2.5",
+    "retrievedAt": "2026-12-04T07:57:50.522Z",
+    "httpStatus": 200,
+    "contentHash": "401e0ee554e4830f5d1c367b849f9474d17c77f0b9a6164dda03f7071fbbb812",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "digitalis-lanata"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:digitalis-purpurea",
+    "title": "Wikimedia Commons – Digitalis purpurea",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_01.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 3.0",
+    "retrievedAt": "2026-12-04T07:57:46.542Z",
+    "httpStatus": 200,
+    "contentHash": "0609fb546e8d7c155f2cb6853a83d1c3df633aa40abe4dee1a5b1565119107cc",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "digitalis-purpurea"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:drimia-maritima",
+    "title": "Wikimedia Commons – Drimia maritima",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Young_Drimia_maritima,_near_Ramon_crater,_Israel.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 3.0",
+    "retrievedAt": "2026-12-04T07:58:21.548Z",
+    "httpStatus": 200,
+    "contentHash": "a3a6f124c0e6eb20d23bf8a3c15b93e1801ef5fefad8f65ea502a622413de1ce",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "drimia-maritima"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:echinopsis-pachanoi",
+    "title": "Wikimedia Commons – Echinopsis pachanoi",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Flowering_San_Pedro_cactus.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 2.0",
+    "retrievedAt": "2026-12-04T07:59:41.290Z",
+    "httpStatus": 200,
+    "contentHash": "1f075219a640e658c08ad5d346bed036cda5cad14ef687ff67f2ff57bbbf567f",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "echinopsis-pachanoi"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:ephedra-sinica",
+    "title": "Wikimedia Commons – Ephedra sinica",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ephedra_sinica_alexlomas.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 2.0",
+    "retrievedAt": "2026-12-04T07:57:53.001Z",
+    "httpStatus": 200,
+    "contentHash": "5efc27066471b76fddd9a97c54a015414806398023f6d038869f846fcbdcff46",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "ephedra-sinica"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:erythroxylum-coca",
+    "title": "Wikimedia Commons – Erythroxylum coca",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Coca_(Erythroxylum_coca)_en_Meta_(Colombia)_2.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 4.0",
+    "retrievedAt": "2026-12-04T08:01:53.696Z",
+    "httpStatus": 200,
+    "contentHash": "fa1a5537109bd01a6ea2b6b90929436fcb9478b43026f44625bf98b67758e65e",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "erythroxylum-coca"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:hydrastis-canadensis",
+    "title": "Wikimedia Commons – Hydrastis canadensis",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goldenseal_plant_hydrastis_canadensis.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "Public domain",
+    "retrievedAt": "2026-12-04T07:58:35.571Z",
+    "httpStatus": 200,
+    "contentHash": "113b8b15bd2754f49e3adca8ef7df7643bed2aa86bf452b6ed9dc96ab7499d37",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "hydrastis-canadensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:hyoscyamus-niger",
+    "title": "Wikimedia Commons – Hyoscyamus niger",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_niger_flower.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC0",
+    "retrievedAt": "2026-12-04T07:57:56.149Z",
+    "httpStatus": 200,
+    "contentHash": "ec96f2a845bf5b962e4f39089c94399b703285d7501c80b0a4726e4e442e21f6",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "hyoscyamus-niger"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:hypericum-perforatum",
+    "title": "Wikimedia Commons – Hypericum perforatum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 4.0",
+    "retrievedAt": "2026-12-04T07:57:58.809Z",
+    "httpStatus": 200,
+    "contentHash": "397415a7029a39f7ba7b8f43a9997f70856693ee1323170e6247c60e2c12c123",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "hypericum-perforatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:ipomoea-purga",
+    "title": "Wikimedia Commons – Ipomoea purga",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ipomoea_purga_(as_Exogonium_purga)_Bot._Reg._33.49.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "Public domain",
+    "retrievedAt": "2026-12-04T07:58:45.334Z",
+    "httpStatus": 200,
+    "contentHash": "fc439f38bf79753bc022a9c9fb4345fee0e5fac8874b8e898710de7a04087e51",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "ipomoea-purga"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:lobelia-inflata",
+    "title": "Wikimedia Commons – Lobelia inflata",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Lobelia_inflata_flower_(14).jpeg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC0",
+    "retrievedAt": "2026-12-04T07:58:04.765Z",
+    "httpStatus": 200,
+    "contentHash": "63cfa9e568f2778101bec0b98235f587a0237515dcdf89c56462a0619a2778d0",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "lobelia-inflata"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:lophophora-williamsii",
+    "title": "Wikimedia Commons – Lophophora williamsii",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Lophophorawilliamsii.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 3.0",
+    "retrievedAt": "2026-12-04T07:59:39.041Z",
+    "httpStatus": 200,
+    "contentHash": "1f583b470b80221c6aeb3e3347535cbf5ca748126b389434165b07afe315e341",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "lophophora-williamsii"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:mandragora-officinarum",
+    "title": "Wikimedia Commons – Mandragora officinarum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Alraune-Kreta.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 2.0 de",
+    "retrievedAt": "2026-12-04T07:58:07.572Z",
+    "httpStatus": 200,
+    "contentHash": "a67f6cb476126515ceacdc8d9e1468a1ce3c12cc2d05a821e500d9fe5801dfe8",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "mandragora-officinarum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:papaver-somniferum",
+    "title": "Wikimedia Commons – Papaver somniferum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 2.0",
+    "retrievedAt": "2026-12-04T07:58:51.831Z",
+    "httpStatus": 200,
+    "contentHash": "2a7ccf33883ccfb48fb45f57413f06f77ba420ca8f57b2b7b42fb10d12096f8e",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "papaver-somniferum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:physostigma-venenosum",
+    "title": "Wikimedia Commons – Physostigma venenosum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_177)_(8231754827).jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "Public domain",
+    "retrievedAt": "2026-12-04T07:58:37.541Z",
+    "httpStatus": 200,
+    "contentHash": "f07ff55a1cbc109c5b0b30257148dc11dee0aee4ccee5f7cef458c8ca04d065c",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "physostigma-venenosum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:piper-methysticum",
+    "title": "Wikimedia Commons – Piper methysticum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Starr-090623-1658-Piper_methysticum-habit-Kaeleku-Maui_(24599457479).jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 3.0 us",
+    "retrievedAt": "2026-12-04T07:58:01.719Z",
+    "httpStatus": 200,
+    "contentHash": "d393e1f8d2558ba4f96bf4769934693b8ccc6b14c3087aa9dc0bfd3770aa360a",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "piper-methysticum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:podophyllum-peltatum",
+    "title": "Wikimedia Commons – Podophyllum peltatum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Mayapple_Podophylum_peltatum_Leaf_2150px.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "GFDL 1.2",
+    "retrievedAt": "2026-12-04T07:58:12.220Z",
+    "httpStatus": 200,
+    "contentHash": "f1581b464cdf8631e21634eff9580439f7dd7974ae77d7511eeb9e0192f0bc9d",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "podophyllum-peltatum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:psilocybe-cubensis",
+    "title": "Wikimedia Commons – Psilocybe cubensis",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Thai.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 2.0",
+    "retrievedAt": "2026-12-04T07:59:44.207Z",
+    "httpStatus": 200,
+    "contentHash": "1163978d2d4ca50a118b8a65d9f552ce1e9ec9970134f313b78a66756bc63ef4",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "psilocybe-cubensis"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:pulsatilla-vulgaris",
+    "title": "Wikimedia Commons – Pulsatilla vulgaris",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Pasque_Flower_(Pulsatilla_vulgaris)_(17022184800).jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 2.0",
+    "retrievedAt": "2026-12-04T07:58:15.302Z",
+    "httpStatus": 200,
+    "contentHash": "7e419b6d34736c9e6443a55a59160aa4833ab53c934673958c29cb29d78db085",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "pulsatilla-vulgaris"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:rauvolfia-serpentina",
+    "title": "Wikimedia Commons – Rauvolfia serpentina",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Rauvolfia_serpentina_flower.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 3.0",
+    "retrievedAt": "2026-12-04T07:58:19.035Z",
+    "httpStatus": 200,
+    "contentHash": "79737ac54322432189e07fdbf213062e10b690d02ace98d760bd3ed8a28bfc97",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "rauvolfia-serpentina"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:salvia-divinorum",
+    "title": "Wikimedia Commons – Salvia divinorum",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Salvia_divinorum_flower_1.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 4.0",
+    "retrievedAt": "2026-12-04T07:59:36.480Z",
+    "httpStatus": 200,
+    "contentHash": "2de80c8055eb6fab73dd80598d44914a8f4ab8c725ca759feb1e618cb58b572b",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "salvia-divinorum"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:scopolia-carniolica",
+    "title": "Wikimedia Commons – Scopolia carniolica",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Scopolia_carniolica_f._hladnikiana_young_flowering_shoots.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 4.0",
+    "retrievedAt": "2026-12-04T07:58:24.347Z",
+    "httpStatus": 200,
+    "contentHash": "663b54b648ccfa588b6682c00952243f93143dea0c8eac57c9431545c17ea5cd",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "scopolia-carniolica"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:strophanthus-kombe",
+    "title": "Wikimedia Commons – Strophanthus kombe",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Strophanthus_kombe00.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "Public domain",
+    "retrievedAt": "2026-12-04T08:01:44.255Z",
+    "httpStatus": 200,
+    "contentHash": "489e33e274642def6acbc56858e0f860fe6080607c2f6a636255aaf3093104f4",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "strophanthus-kombe"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:strychnos-nux-vomica",
+    "title": "Wikimedia Commons – Strychnos nux-vomica",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Strychnos_nux-vomica_(6941682288).jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY-SA 2.0",
+    "retrievedAt": "2026-12-04T08:01:45.721Z",
+    "httpStatus": 200,
+    "contentHash": "6c75653b0769ec990ccaed2a62fe485729ecbee02abc6c08800b32ef689d69db",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "strychnos-nux-vomica"
+    ],
+    "error": null
+  },
+  {
+    "id": "commons:veratrum-album",
+    "title": "Wikimedia Commons – Veratrum album",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Veratrum_album_RF.jpg",
+    "kind": "image",
+    "authority": "Wikimedia Commons",
+    "description": "Bildquelle mit Urheber, Lizenz und Dateiseite.",
+    "license": "CC BY 4.0",
+    "retrievedAt": "2026-12-04T08:01:48.409Z",
+    "httpStatus": 200,
+    "contentHash": "49a5e4bbddd6ac25104da2a82a643f2fc3578d869f4a572f5dbcba8c6202e7f3",
+    "charCount": null,
+    "status": "read",
+    "mentions": [
+      "veratrum-album"
+    ],
+    "error": null
+  },
+  {
+    "id": "amvv-anlage-1",
+    "title": "Anlage 1 AMVV – Stoffe und Zubereitungen nach § 1 Nr. 1",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/amvv/anlage_1.html",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Alphabetische Liste der Stoffe und Zubereitungen, deren Arzneimittel grundsätzlich verschreibungspflichtig sind. Enthält mehrere pflanzliche Drogen und Pflanzengattungen.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:04.435Z",
+    "httpStatus": 200,
+    "contentHash": "cb20bf43590e91ed0a72eaf5177853063699a3fd01852a02e3d31e3b8fcdd87e",
+    "charCount": 86262,
+    "status": "read",
+    "mentions": [
+      "aconitum-napellus",
+      "atropa-belladonna",
+      "citrullus-colocynthis",
+      "colchicum-autumnale",
+      "conium-maculatum",
+      "convallaria-majalis",
+      "convolvulus-scammonia",
+      "datura-stramonium",
+      "digitalis-lanata",
+      "digitalis-purpurea",
+      "drimia-maritima",
+      "ephedra-sinica",
+      "hydrastis-canadensis",
+      "hyoscyamus-niger",
+      "hypericum-perforatum",
+      "ipomoea-purga",
+      "lobelia-inflata",
+      "mandragora-officinarum",
+      "physostigma-venenosum",
+      "piper-methysticum",
+      "podophyllum-peltatum",
+      "pulsatilla-vulgaris",
+      "rauvolfia-serpentina",
+      "scopolia-carniolica",
+      "strophanthus-kombe",
+      "strychnos-nux-vomica",
+      "veratrum-album"
+    ],
+    "error": null
+  },
+  {
+    "id": "btmg-anlage-1",
+    "title": "Anlage I BtMG – nicht verkehrsfähige Betäubungsmittel",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/btmg_1981/anlage_i.html",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Betäubungsmittel, die nicht in den Verkehr gebracht werden dürfen. Enthält unter anderem Salvia divinorum, Mescalin, Psilocybin, Psilocin und Cathinon.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:04.781Z",
+    "httpStatus": 200,
+    "contentHash": "fbbc2bf142040bec83df542ea75b0214d1d93bc5a9c3c44e5b52bcb34da9e98a",
+    "charCount": 16125,
+    "status": "read",
+    "mentions": [
+      "catha-edulis",
+      "echinopsis-pachanoi",
+      "lophophora-williamsii",
+      "psilocybe-cubensis",
+      "salvia-divinorum"
+    ],
+    "error": null
+  },
+  {
+    "id": "btmg-anlage-2",
+    "title": "Anlage II BtMG – verkehrsfähige, aber nicht verschreibungsfähige Betäubungsmittel",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/btmg_1981/anlage_ii.html",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Betäubungsmittel, die verkehrsfähig, aber nicht verschreibungsfähig sind. Enthält die Cocapflanze Erythroxylum coca.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:05.203Z",
+    "httpStatus": 200,
+    "contentHash": "cb1bd7d67e00dabe80e5dbf0a00807f330912762c2300e5f8cebacae2ec023ac",
+    "charCount": 24612,
+    "status": "read",
+    "mentions": [
+      "erythroxylum-coca"
+    ],
+    "error": null
+  },
+  {
+    "id": "btmg-anlage-3",
+    "title": "Anlage III BtMG – verkehrsfähige und verschreibungsfähige Betäubungsmittel",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/btmg_1981/anlage_iii.html",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Verkehrsfähige und verschreibungsfähige Betäubungsmittel. Enthält Opium aus Papaver somniferum, Cocain und Cathin.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:05.550Z",
+    "httpStatus": 200,
+    "contentHash": "3ec699e455ae1df9cccba1c4fe9d8033a269a62e947b4049fc4774273e9bbb7a",
+    "charCount": 19065,
+    "status": "read",
+    "mentions": [
+      "catha-edulis",
+      "erythroxylum-coca",
+      "papaver-somniferum"
+    ],
+    "error": null
+  },
+  {
+    "id": "bfarm-btm",
+    "title": "Bundesopiumstelle – Betäubungsmittel",
+    "publisher": "Bundesinstitut für Arzneimittel und Medizinprodukte (BfArM)",
+    "url": "https://www.bfarm.de/DE/Bundesopiumstelle/Betaeubungsmittel/_node.html",
+    "kind": "official",
+    "authority": "Behörde",
+    "description": "Behördliche Informationen zu Betäubungsmitteln, Erlaubnissen, Anlagen und Vollzugsfragen in Deutschland.",
+    "license": "Amtliches Werk, Nutzung nach den Bedingungen des BfArM",
+    "retrievedAt": "2026-12-04T08:07:10.596Z",
+    "httpStatus": 200,
+    "contentHash": "145ec8810859913899a1ee1ffce0b223fd53e0bb0a5766c754f088d46d24d772",
+    "charCount": 46897,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa",
+      "papaver-somniferum"
+    ],
+    "error": null
+  },
+  {
+    "id": "kcang",
+    "title": "Konsumcannabisgesetz (KCanG)",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/kcang/",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Regelt den nichtmedizinischen Umgang mit Cannabis, einschließlich erlaubtem Besitz, Eigenanbau und Anbauvereinigungen.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:06.975Z",
+    "httpStatus": 200,
+    "contentHash": "0be431c99e85c97de66da2e27603fe9cb332a0261883b3d1e7a562b1af4223b0",
+    "charCount": 3840,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa"
+    ],
+    "error": null
+  },
+  {
+    "id": "medcang",
+    "title": "Medizinal-Cannabisgesetz (MedCanG)",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/medcang/",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Regelt Verschreibung, Abgabe und Verkehr von Cannabis zu medizinischen und medizinisch-wissenschaftlichen Zwecken.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:06.631Z",
+    "httpStatus": 200,
+    "contentHash": "ce288988473a839a3bfadebbffae91f77f96b7b00d3b2138e11d64b08d93c088",
+    "charCount": 2620,
+    "status": "read",
+    "mentions": [
+      "cannabis-sativa"
+    ],
+    "error": null
+  },
+  {
+    "id": "btmg-paragraf-1",
+    "title": "§ 1 BtMG – Betäubungsmittel",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/btmg_1981/__1.html",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Definiert Betäubungsmittel als die in den Anlagen I bis III aufgeführten Stoffe und Zubereitungen.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:05.891Z",
+    "httpStatus": 200,
+    "contentHash": "97bc2f6997bae57c32aa7ecf906356cf5679dc76f7a309237e086fbce3edcd28",
+    "charCount": 2921,
+    "status": "read",
+    "mentions": [],
+    "error": null
+  },
+  {
+    "id": "btmg-paragraf-2",
+    "title": "§ 2 BtMG – Sonstige Begriffe",
+    "publisher": "Bundesministerium der Justiz",
+    "url": "https://www.gesetze-im-internet.de/btmg_1981/__2.html",
+    "kind": "official",
+    "authority": "Gesetz",
+    "description": "Der Stoffbegriff umfasst ausdrücklich Pflanzen, Pilze, Flechten sowie deren Teile und Bestandteile. Grundlage für die Einordnung mescalin- und psilocybinhaltiger Organismen.",
+    "license": "Amtliches Werk, gemeinfrei nach § 5 UrhG",
+    "retrievedAt": "2026-12-04T08:07:06.288Z",
+    "httpStatus": 200,
+    "contentHash": "e271e2ccb1542b806cd3e425785ec5f1dd22bc5528713302dba33946cefd2c01",
+    "charCount": 1417,
+    "status": "read",
+    "mentions": [
+      "echinopsis-pachanoi",
+      "lophophora-williamsii",
+      "psilocybe-cubensis"
+    ],
+    "error": null
+  }
+]
