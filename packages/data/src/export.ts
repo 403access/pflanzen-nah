@@ -1,7 +1,7 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { closeDatabase, createDatabase, loadDataset, migrateDatabase } from "@pflanzen-nah/db";
-import { datasetSchema } from "@pflanzen-nah/shared";
+import { datasetSchema, SITE } from "@pflanzen-nah/shared";
 
 const OUTPUT_DIR = path.resolve(import.meta.dir, "../../../apps/web/public/data");
 
@@ -9,7 +9,11 @@ async function main(): Promise<void> {
   const handle = createDatabase();
   try {
     migrateDatabase(handle);
-    const dataset = datasetSchema.parse(loadDataset(handle.db));
+    // Keep the export reproducible: the human-facing status is
+    // `lastVerifiedAt`, while generatedAt can be pinned for builds.
+    const generatedAt =
+      process.env.BUILD_TIMESTAMP ?? `${SITE.lastVerifiedAt}T00:00:00.000Z`;
+    const dataset = datasetSchema.parse(loadDataset(handle.db, generatedAt));
 
     const withoutImage = dataset.plants.filter((plant) => !plant.image);
     if (withoutImage.length > 0) {
