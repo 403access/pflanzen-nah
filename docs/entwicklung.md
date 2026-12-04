@@ -47,24 +47,24 @@ docs/       Kanonische Projekt- und Produktdokumentation
 
 ## Skripte
 
-| Befehl                  | Beschreibung                     |
-| ----------------------- | -------------------------------- |
-| `bun run dev`           | Setup + API + Web parallel       |
-| `bun run dev:api`       | Nur API                          |
-| `bun run dev:web`       | Nur Web                          |
-| `bun run dev:docs`      | Docusaurus-Dev-Server            |
-| `bun run db:generate`   | Drizzle-Migration erzeugen       |
-| `bun run db:migrate`    | Migrationen anwenden             |
-| `bun run db:reset`      | Lokale DB löschen                |
-| `bun run data:ingest`   | Amtliche Quellen abrufen         |
-| `bun run data:enrich`   | Bilder und Referenzen anreichern |
-| `bun run data:seed`     | Daten in SQLite schreiben        |
-| `bun run data:export`   | Statischen Datensatz erzeugen    |
-| `bun run data:validate` | Datensatz validieren             |
-| `bun run data:refresh`  | Komplette Pipeline               |
-| `bun run test`          | Alle Tests                       |
-| `bun run check`         | Lint, Typecheck, Tests           |
-| `bun run build`         | Daten, Web und Doku bauen        |
+| Befehl                  | Beschreibung                            |
+| ----------------------- | --------------------------------------- |
+| `bun run dev`           | Setup + API + Web parallel              |
+| `bun run dev:api`       | Nur API                                 |
+| `bun run dev:web`       | Nur Web                                 |
+| `bun run dev:docs`      | Docusaurus-Dev-Server                   |
+| `bun run db:generate`   | Drizzle-Migration erzeugen              |
+| `bun run db:migrate`    | Migrationen anwenden                    |
+| `bun run db:reset`      | Lokale DB löschen                       |
+| `bun run data:ingest`   | Amtliche Quellen abrufen                |
+| `bun run data:enrich`   | Bilder und Referenzen anreichern        |
+| `bun run data:seed`     | Daten in SQLite schreiben               |
+| `bun run data:export`   | Statischen Datensatz erzeugen           |
+| `bun run data:validate` | Datensatz validieren                    |
+| `bun run data:refresh`  | Komplette Pipeline                      |
+| `bun run test`          | Alle Tests                              |
+| `bun run check`         | Lint, Typecheck, Tests                  |
+| `bun run build`         | Daten, statische Web-App und Doku bauen |
 
 ## Konventionen
 

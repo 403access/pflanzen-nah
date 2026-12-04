@@ -37,7 +37,7 @@
     "test:e2e:ui": "bun run --cwd apps/web test:e2e:ui",
     "build": "bun run build:data && bun run build:web && bun run build:docs",
     "build:data": "bun run data:export",
-    "build:web": "bun run --cwd apps/web build",
+    "build:web": "VITE_DATA_MODE=static bun run --cwd apps/web build",
     "build:docs": "bun run docs:sync && bun run --cwd apps/docs build",
     "build:pages": "bun run scripts/build-pages.ts",
     "build:e2e": "bun run data:export && VITE_DATA_MODE=static VITE_BASE_PATH=/ bun run --cwd apps/web build",
