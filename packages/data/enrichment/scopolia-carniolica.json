@@ -1,0 +1,44 @@
+{
+  "slug": "scopolia-carniolica",
+  "scientificName": "Scopolia carniolica",
+  "generatedAt": "2026-12-04T07:58:24.347Z",
+  "wikipedia": {
+    "de": {
+      "title": "Krainer Tollkraut",
+      "url": "https://de.wikipedia.org/wiki/Krainer%20Tollkraut",
+      "extract": "Das Krainer Tollkraut ist eine Pflanzenart aus der Gattung Tollkraut (Scopolia) in der Familie der Nachtschattengewächse (Solanaceae). Das Krainer Tollkraut ist nach der Region Krain im heutigen Slowenien benannt.",
+      "status": 200
+    },
+    "en": {
+      "title": "Scopolia carniolica",
+      "url": "https://en.wikipedia.org/wiki/Scopolia%20carniolica",
+      "extract": "Scopolia carniolica, the European scopolia or henbane bell, is a poisonous plant belonging to tribe Hyoscyameae of the nightshade family Solanaceae. It bears dark brownish-violet nodding flowers on long, slender pedicels. It grows to 60 centimetres (24 in) in height. Its toxicity derives from its high levels of tropane alkaloids, particularly atropine. The concentration of atropine is highest in the roots.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5341850,
+    "scientificName": "Scopolia carniolica Jacq.",
+    "family": "Solanaceae",
+    "genus": "Scopolia",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5341850"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Scopolia+carniolica",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/scopolia-carniolica.webp",
+    "alt": "Krainer Tollkraut (Scopolia carniolica)",
+    "credit": "Flobbadob",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scopolia_carniolica_f._hladnikiana_young_flowering_shoots.jpg",
+    "width": 1200,
+    "height": 1167
+  }
+}

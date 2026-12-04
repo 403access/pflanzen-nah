@@ -1,0 +1,44 @@
+{
+  "slug": "podophyllum-peltatum",
+  "scientificName": "Podophyllum peltatum",
+  "generatedAt": "2026-12-04T07:58:12.220Z",
+  "wikipedia": {
+    "de": {
+      "title": "Schildförmiges Fußblatt",
+      "url": "https://de.wikipedia.org/wiki/Schildf%C3%B6rmiges%20Fu%C3%9Fblatt",
+      "extract": "Das Schildförmige Fußblatt, auch Maiapfel, Entenfuß oder Amerikanischer Maiapfel genannt, ist eine Pflanzenart aus der Gattung Podophyllum in der Familie der Berberitzengewächse (Berberidaceae). Es ist im östlichen Nordamerika beheimatet.",
+      "status": 200
+    },
+    "en": {
+      "title": "Podophyllum peltatum",
+      "url": "https://en.wikipedia.org/wiki/Podophyllum%20peltatum",
+      "extract": "Podophyllum peltatum is a North American herbaceous perennial plant in the family Berberidaceae. Its common names are mayapple, American mandrake, wild mandrake, and ground lemon.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 3033839,
+    "scientificName": "Podophyllum peltatum L.",
+    "family": "Berberidaceae",
+    "genus": "Podophyllum",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/3033839"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Podophyllum+peltatum",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/podophyllum-peltatum.webp",
+    "alt": "Amerikanischer Maiapfel (Podophyllum peltatum)",
+    "credit": "Photo by and (c)2007 Derek Ramsey ( Ram-Man )",
+    "license": "GFDL 1.2",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mayapple_Podophylum_peltatum_Leaf_2150px.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayapple_Podophylum_peltatum_Leaf_2150px.jpg",
+    "width": 1200,
+    "height": 1111
+  }
+}

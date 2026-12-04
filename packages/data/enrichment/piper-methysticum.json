@@ -1,0 +1,44 @@
+{
+  "slug": "piper-methysticum",
+  "scientificName": "Piper methysticum",
+  "generatedAt": "2026-12-04T07:58:01.719Z",
+  "wikipedia": {
+    "de": {
+      "title": "Kava",
+      "url": "https://de.wikipedia.org/wiki/Kava",
+      "extract": "Kava, auch Kava-Kava (Kawa-Kawa) oder Rauschpfeffer genannt, ist eine Pflanzenart aus der Gattung Pfeffer (Piper) in der Familie der Pfeffergewächse (Piperaceae). Aus Pflanzenbestandteilen wird ein traditionelles Getränk des westpazifischen Raumes hergestellt, das vor allem als Zeremonialgetränk bei religiösen und kulturellen Anlässen konsumiert wird.",
+      "status": 200
+    },
+    "en": {
+      "title": "Kava",
+      "url": "https://en.wikipedia.org/wiki/Kava",
+      "extract": "Kava or kava kava is a plant in the pepper family, native to the Pacific Islands. The name kava is from Tongan and Marquesan, meaning 'bitter'. Kava can refer to either the plant or a psychoactive beverage made from its root. The beverage is a traditional ceremonial and recreational drink from Polynesia, Micronesia, and Melanesia. Nakamals and kava bars exist in many countries. Traditional kava is made by grinding fresh or dried kava root, mixing it with water or coconut milk, and straining it into a communal bowl. Outside the South Pacific, kava is typically prepared by soaking dried root powder in water and straining it. It is consumed socially for its psychoactive effects, comparable to those produced by alcohol but without significant cognitive impairment or addiction risk. Kava also produces a numbing sensation in the mouth.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 178926114,
+    "scientificName": "Piper methysticum",
+    "family": "Piperaceae",
+    "genus": "Piper",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 0,
+    "url": "https://www.gbif.org/species/178926114"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Piper+methysticum",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/piper-methysticum.webp",
+    "alt": "Kava (Piper methysticum)",
+    "credit": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1658-Piper_methysticum-habit-Kaeleku-Maui_(24599457479).jpg",
+    "width": 1200,
+    "height": 1600
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "lobelia-inflata",
+  "scientificName": "Lobelia inflata",
+  "generatedAt": "2026-12-04T07:58:04.765Z",
+  "wikipedia": {
+    "de": {
+      "title": "Indianertabak",
+      "url": "https://de.wikipedia.org/wiki/Indianertabak",
+      "extract": "Indianertabak, auch Aufgeblasene Lobelie ist eine Pflanzenart aus der Familie der Glockenblumengewächse (Campanulaceae). Trotz ihres deutschen Trivialnamens hat diese giftige Pflanzenart mit der Gattung Tabak aus Familie der Nachtschattengewächse (Solanaceae), botanisch gesehen nichts zu tun.",
+      "status": 200
+    },
+    "en": {
+      "title": "Lobelia inflata",
+      "url": "https://en.wikipedia.org/wiki/Lobelia%20inflata",
+      "extract": "Lobelia inflata, also known as Indian tobacco or puke weed, is a species of Lobelia native to eastern North America, from southeastern Canada south through the eastern United States to Alabama and west to Kansas.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5408737,
+    "scientificName": "Lobelia inflata L.",
+    "family": "Campanulaceae",
+    "genus": "Lobelia",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5408737"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Lobelia+inflata",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/lobelia-inflata.webp",
+    "alt": "Aufgeblasene Lobelie (Lobelia inflata)",
+    "credit": "Matt Schultz",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobelia_inflata_flower_(14).jpeg",
+    "width": 1200,
+    "height": 1600
+  }
+}

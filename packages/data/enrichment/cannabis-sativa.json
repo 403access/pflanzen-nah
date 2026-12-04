@@ -1,0 +1,44 @@
+{
+  "slug": "cannabis-sativa",
+  "scientificName": "Cannabis sativa",
+  "generatedAt": "2026-12-04T07:58:55.594Z",
+  "wikipedia": {
+    "de": {
+      "title": "Hanf (Art)",
+      "url": "https://de.wikipedia.org/wiki/Hanf%20(Art)",
+      "extract": "Gewöhnlicher Hanf oder Echter Hanf, früher auch indischer Hanf genannt, ist eine Pflanzenart aus der Gattung Hanf (Cannabis), innerhalb der Familie der Hanfgewächse (Cannabaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Cannabis sativa",
+      "url": "https://en.wikipedia.org/wiki/Cannabis%20sativa",
+      "extract": "Cannabis sativa is an annual herbaceous flowering plant. The species was first classified by Carl Linnaeus in 1753. The specific epithet sativa means 'cultivated'. Indigenous to Eastern Asia, the plant is now of cosmopolitan distribution due to widespread cultivation. It has been cultivated throughout recorded history and used as a source of industrial fiber, seed oil, food, and medicine. It is also used as a recreational drug and for religious and spiritual purposes.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5361880,
+    "scientificName": "Cannabis sativa L.",
+    "family": "Cannabaceae",
+    "genus": "Cannabis",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5361880"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Cannabis+sativa",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/cannabis-sativa.webp",
+    "alt": "Gewöhnlicher Hanf (Cannabis sativa)",
+    "credit": "Chmee2",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG",
+    "width": 1200,
+    "height": 800
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "ipomoea-purga",
+  "scientificName": "Ipomoea purga",
+  "generatedAt": "2026-12-04T07:58:45.334Z",
+  "wikipedia": {
+    "de": {
+      "title": "Jalape",
+      "url": "https://de.wikipedia.org/wiki/Jalape",
+      "extract": "Jalape ist eine Pflanzenart aus der Gattung der Prunkwinden (Ipomoea) innerhalb der Familie der Windengewächse (Convolvulaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Ipomoea purga",
+      "url": "https://en.wikipedia.org/wiki/Ipomoea%20purga",
+      "extract": "Ipomoea purga is a species of flowering plant in the genus Ipomoea. It is commonly referred to as jalap and is probably also the source of the John the Conqueror amulet legend.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2928628,
+    "scientificName": "Ipomoea purga (Wender.) Hayne",
+    "family": "Convolvulaceae",
+    "genus": "Ipomoea",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 98,
+    "url": "https://www.gbif.org/species/2928628"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Ipomoea+purga",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/ipomoea-purga.webp",
+    "alt": "Jalape (Ipomoea purga)",
+    "credit": "Botanical Register",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ipomoea_purga_(as_Exogonium_purga)_Bot._Reg._33.49.jpg",
+    "width": 1200,
+    "height": 1958
+  }
+}

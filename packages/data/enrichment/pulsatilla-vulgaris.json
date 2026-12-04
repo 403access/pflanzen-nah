@@ -1,0 +1,44 @@
+{
+  "slug": "pulsatilla-vulgaris",
+  "scientificName": "Pulsatilla vulgaris",
+  "generatedAt": "2026-12-04T07:58:15.302Z",
+  "wikipedia": {
+    "de": {
+      "title": "Gewöhnliche Kuhschelle",
+      "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliche%20Kuhschelle",
+      "extract": "Die Gewöhnliche Kuhschelle, auch Gewöhnliche Küchenschelle genannt, ist eine Pflanzenart in der Familie der Hahnenfußgewächse (Ranunculaceae). Sie ist in West- und Mitteleuropa verbreitet.",
+      "status": 200
+    },
+    "en": {
+      "title": "Pulsatilla vulgaris",
+      "url": "https://en.wikipedia.org/wiki/Pulsatilla%20vulgaris",
+      "extract": "Pulsatilla vulgaris, the pasqueflower, is a species of flowering plant belonging to the buttercup family (Ranunculaceae), found locally on calcareous grassland in Europe, and widely cultivated in gardens. It was considered part of the genus Anemone, to which it is closely related. Several sources still list Anemone pulsatilla as the accepted name, with Pulsatilla vulgaris as a synonym.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 3033621,
+    "scientificName": "Pulsatilla vulgaris Mill.",
+    "family": "Ranunculaceae",
+    "genus": "Pulsatilla",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/3033621"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Pulsatilla+vulgaris",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/pulsatilla-vulgaris.webp",
+    "alt": "Gewöhnliche Küchenschelle (Pulsatilla vulgaris)",
+    "credit": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasque_Flower_(Pulsatilla_vulgaris)_(17022184800).jpg",
+    "width": 1200,
+    "height": 800
+  }
+}

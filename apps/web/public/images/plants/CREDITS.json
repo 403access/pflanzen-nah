@@ -1,0 +1,317 @@
+[
+  {
+    "slug": "aconitum-napellus",
+    "scientificName": "Aconitum napellus",
+    "credit": "Franz van Duns",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bombox_sp._(bumblebee)_feeding_deep_within_aconitum_flower.jpg",
+    "src": "images/plants/aconitum-napellus.webp"
+  },
+  {
+    "slug": "atropa-belladonna",
+    "scientificName": "Atropa belladonna",
+    "credit": "Flobbadob",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atropa_belladonna_L._longipedicellate_flower.jpg",
+    "src": "images/plants/atropa-belladonna.webp"
+  },
+  {
+    "slug": "colchicum-autumnale",
+    "scientificName": "Colchicum autumnale",
+    "credit": "Steffen Bauer ( www.saatpilot.de )",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_(autumn_crocus,_meadow_saffron),_flowers_(SaatPilot).jpg",
+    "src": "images/plants/colchicum-autumnale.webp"
+  },
+  {
+    "slug": "convallaria-majalis",
+    "scientificName": "Convallaria majalis",
+    "credit": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg",
+    "src": "images/plants/convallaria-majalis.webp"
+  },
+  {
+    "slug": "datura-stramonium",
+    "scientificName": "Datura stramonium",
+    "credit": "SunRuikang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datura_stramonium_mature_fruit.jpg",
+    "src": "images/plants/datura-stramonium.webp"
+  },
+  {
+    "slug": "digitalis-purpurea",
+    "scientificName": "Digitalis purpurea",
+    "credit": "Kuebi = Armin Kübelbeck",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_01.jpg",
+    "src": "images/plants/digitalis-purpurea.webp"
+  },
+  {
+    "slug": "digitalis-lanata",
+    "scientificName": "Digitalis lanata",
+    "credit": "User:Haplochromis",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digitalis_lanata_1.JPG",
+    "src": "images/plants/digitalis-lanata.webp"
+  },
+  {
+    "slug": "ephedra-sinica",
+    "scientificName": "Ephedra sinica",
+    "credit": "alexlomas on Flickr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephedra_sinica_alexlomas.jpg",
+    "src": "images/plants/ephedra-sinica.webp"
+  },
+  {
+    "slug": "hyoscyamus-niger",
+    "scientificName": "Hyoscyamus niger",
+    "credit": "Amirh. absnd",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_niger_flower.jpg",
+    "src": "images/plants/hyoscyamus-niger.webp"
+  },
+  {
+    "slug": "hypericum-perforatum",
+    "scientificName": "Hypericum perforatum",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg",
+    "src": "images/plants/hypericum-perforatum.webp"
+  },
+  {
+    "slug": "piper-methysticum",
+    "scientificName": "Piper methysticum",
+    "credit": "Forest and Kim Starr",
+    "license": "CC BY 3.0 us",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Starr-090623-1658-Piper_methysticum-habit-Kaeleku-Maui_(24599457479).jpg",
+    "src": "images/plants/piper-methysticum.webp"
+  },
+  {
+    "slug": "lobelia-inflata",
+    "scientificName": "Lobelia inflata",
+    "credit": "Matt Schultz",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lobelia_inflata_flower_(14).jpeg",
+    "src": "images/plants/lobelia-inflata.webp"
+  },
+  {
+    "slug": "mandragora-officinarum",
+    "scientificName": "Mandragora officinarum",
+    "credit": "Frente",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alraune-Kreta.jpg",
+    "src": "images/plants/mandragora-officinarum.webp"
+  },
+  {
+    "slug": "podophyllum-peltatum",
+    "scientificName": "Podophyllum peltatum",
+    "credit": "Photo by and (c)2007 Derek Ramsey ( Ram-Man )",
+    "license": "GFDL 1.2",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mayapple_Podophylum_peltatum_Leaf_2150px.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mayapple_Podophylum_peltatum_Leaf_2150px.jpg",
+    "src": "images/plants/podophyllum-peltatum.webp"
+  },
+  {
+    "slug": "pulsatilla-vulgaris",
+    "scientificName": "Pulsatilla vulgaris",
+    "credit": "Bernard DUPONT from FRANCE",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasque_Flower_(Pulsatilla_vulgaris)_(17022184800).jpg",
+    "src": "images/plants/pulsatilla-vulgaris.webp"
+  },
+  {
+    "slug": "rauvolfia-serpentina",
+    "scientificName": "Rauvolfia serpentina",
+    "credit": "Nativeplants garden",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauvolfia_serpentina_flower.jpg",
+    "src": "images/plants/rauvolfia-serpentina.webp"
+  },
+  {
+    "slug": "drimia-maritima",
+    "scientificName": "Drimia maritima",
+    "credit": "Someone35",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Drimia_maritima,_near_Ramon_crater,_Israel.jpg",
+    "src": "images/plants/drimia-maritima.webp"
+  },
+  {
+    "slug": "scopolia-carniolica",
+    "scientificName": "Scopolia carniolica",
+    "credit": "Flobbadob",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scopolia_carniolica_f._hladnikiana_young_flowering_shoots.jpg",
+    "src": "images/plants/scopolia-carniolica.webp"
+  },
+  {
+    "slug": "strophanthus-kombe",
+    "scientificName": "Strophanthus kombe",
+    "credit": "Heinrich Gustav Adolf Engler (1844 – 1930)",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strophanthus_kombe00.jpg",
+    "src": "images/plants/strophanthus-kombe.webp"
+  },
+  {
+    "slug": "strychnos-nux-vomica",
+    "scientificName": "Strychnos nux-vomica",
+    "credit": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strychnos_nux-vomica_(6941682288).jpg",
+    "src": "images/plants/strychnos-nux-vomica.webp"
+  },
+  {
+    "slug": "veratrum-album",
+    "scientificName": "Veratrum album",
+    "credit": "Robert Flogaus-Faust",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veratrum_album_RF.jpg",
+    "src": "images/plants/veratrum-album.webp"
+  },
+  {
+    "slug": "hydrastis-canadensis",
+    "scientificName": "Hydrastis canadensis",
+    "credit": "Ryan Hagerty",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldenseal_plant_hydrastis_canadensis.jpg",
+    "src": "images/plants/hydrastis-canadensis.webp"
+  },
+  {
+    "slug": "physostigma-venenosum",
+    "scientificName": "Physostigma venenosum",
+    "credit": "Brandt, Wilhelm; Gürke, M.; Köhler, F. E.; Pabst, G.; Schellenberg, G.; Vogtherr, Max.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_177)_(8231754827).jpg",
+    "src": "images/plants/physostigma-venenosum.webp"
+  },
+  {
+    "slug": "conium-maculatum",
+    "scientificName": "Conium maculatum",
+    "credit": "Steffen Bauer ( www.saatpilot.de )",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conium_maculatum_(poison_hemlock),_flowering_plant_(SaatPilot).jpg",
+    "src": "images/plants/conium-maculatum.webp"
+  },
+  {
+    "slug": "citrullus-colocynthis",
+    "scientificName": "Citrullus colocynthis",
+    "credit": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrullus_colocynthis_kz01.jpg",
+    "src": "images/plants/citrullus-colocynthis.webp"
+  },
+  {
+    "slug": "ipomoea-purga",
+    "scientificName": "Ipomoea purga",
+    "credit": "Botanical Register",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ipomoea_purga_(as_Exogonium_purga)_Bot._Reg._33.49.jpg",
+    "src": "images/plants/ipomoea-purga.webp"
+  },
+  {
+    "slug": "convolvulus-scammonia",
+    "scientificName": "Convolvulus scammonia",
+    "credit": "איתן פרמן",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convolvulus_scammonia.JPG",
+    "src": "images/plants/convolvulus-scammonia.webp"
+  },
+  {
+    "slug": "papaver-somniferum",
+    "scientificName": "Papaver somniferum",
+    "credit": "tanja niggendijker from apeldoorn, the netherlands",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+    "src": "images/plants/papaver-somniferum.webp"
+  },
+  {
+    "slug": "cannabis-sativa",
+    "scientificName": "Cannabis sativa",
+    "credit": "Chmee2",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannabis_sativa_plant_(4).JPG",
+    "src": "images/plants/cannabis-sativa.webp"
+  },
+  {
+    "slug": "erythroxylum-coca",
+    "scientificName": "Erythroxylum coca",
+    "credit": "Danna Guevara",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coca_(Erythroxylum_coca)_en_Meta_(Colombia)_2.jpg",
+    "src": "images/plants/erythroxylum-coca.webp"
+  },
+  {
+    "slug": "salvia-divinorum",
+    "scientificName": "Salvia divinorum",
+    "credit": "Alexander Abair",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salvia_divinorum_flower_1.jpg",
+    "src": "images/plants/salvia-divinorum.webp"
+  },
+  {
+    "slug": "lophophora-williamsii",
+    "scientificName": "Lophophora williamsii",
+    "credit": "No machine-readable author provided. Kauderwelsch assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lophophorawilliamsii.jpg",
+    "src": "images/plants/lophophora-williamsii.webp"
+  },
+  {
+    "slug": "echinopsis-pachanoi",
+    "scientificName": "Echinopsis pachanoi",
+    "credit": "Micah MacAllen from Travel Bums, Latin America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flowering_San_Pedro_cactus.jpg",
+    "src": "images/plants/echinopsis-pachanoi.webp"
+  },
+  {
+    "slug": "psilocybe-cubensis",
+    "scientificName": "Psilocybe cubensis",
+    "credit": "Dr. Brainfish",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Thai.jpg",
+    "src": "images/plants/psilocybe-cubensis.webp"
+  },
+  {
+    "slug": "catha-edulis",
+    "scientificName": "Catha edulis",
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catha_edulis_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg",
+    "src": "images/plants/catha-edulis.webp"
+  }
+]

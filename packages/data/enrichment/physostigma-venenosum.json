@@ -1,0 +1,44 @@
+{
+  "slug": "physostigma-venenosum",
+  "scientificName": "Physostigma venenosum",
+  "generatedAt": "2026-12-04T07:58:37.541Z",
+  "wikipedia": {
+    "de": {
+      "title": "Kalabarbohne",
+      "url": "https://de.wikipedia.org/wiki/Kalabarbohne",
+      "extract": "Die Kalabarbohne, auch Gottesurteilbohne, ist eine Pflanzenart in der Unterfamilie der Schmetterlingsblütler (Faboideae). Sie ist in Westafrika beheimatet und vor allem auf Grund ihrer Giftigkeit bekannt.",
+      "status": 200
+    },
+    "en": {
+      "title": "Physostigma venenosum",
+      "url": "https://en.wikipedia.org/wiki/Physostigma%20venenosum",
+      "extract": "Physostigma venenosum, the Calabar bean or ordeal bean, is a species of leguminous plant in the family Fabaceae, endemic to tropical Africa, with a seed poisonous to humans. It derives the first part of its scientific name from a curious beak-like appendage at the end of the stigma, in the centre of the flower; this appendage, though solid, was originally believed to be hollow.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2946860,
+    "scientificName": "Physostigma venenosum Balf.",
+    "family": "Fabaceae",
+    "genus": "Physostigma",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2946860"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Physostigma+venenosum",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/physostigma-venenosum.webp",
+    "alt": "Kalabarbohne (Physostigma venenosum)",
+    "credit": "Brandt, Wilhelm; Gürke, M.; Köhler, F. E.; Pabst, G.; Schellenberg, G.; Vogtherr, Max.",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:K%C3%B6hler%27s_Medizinal-Pflanzen_in_naturgetreuen_Abbildungen_mit_kurz_erl%C3%A4uterndem_Texte_(Plate_177)_(8231754827).jpg",
+    "width": 1200,
+    "height": 1770
+  }
+}

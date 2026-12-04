@@ -1,0 +1,44 @@
+{
+  "slug": "veratrum-album",
+  "scientificName": "Veratrum album",
+  "generatedAt": "2026-12-04T08:01:48.409Z",
+  "wikipedia": {
+    "de": {
+      "title": "Weißer Germer",
+      "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fer%20Germer",
+      "extract": "Der Weiße Germer, auch Weiß-Germer und Weiße Nieswurz genannt, ist eine giftige Pflanzenart aus der Gattung Germer (Veratrum) innerhalb der Familie der Germergewächse (Melanthiaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Veratrum album",
+      "url": "https://en.wikipedia.org/wiki/Veratrum%20album",
+      "extract": "Veratrum album, the false helleborine, white hellebore, European white hellebore, or white veratrum is a poisonous plant in the family Melanthiaceae. It is native to Europe and parts of western Asia.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2742119,
+    "scientificName": "Veratrum album L.",
+    "family": "Melanthiaceae",
+    "genus": "Veratrum",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 98,
+    "url": "https://www.gbif.org/species/2742119"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Veratrum+album",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/veratrum-album.webp",
+    "alt": "Weißer Germer (Veratrum album)",
+    "credit": "Robert Flogaus-Faust",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Veratrum_album_RF.jpg",
+    "width": 1200,
+    "height": 1661
+  }
+}

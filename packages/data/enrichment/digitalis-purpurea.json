@@ -1,0 +1,44 @@
+{
+  "slug": "digitalis-purpurea",
+  "scientificName": "Digitalis purpurea",
+  "generatedAt": "2026-12-04T07:57:46.542Z",
+  "wikipedia": {
+    "de": {
+      "title": "Roter Fingerhut",
+      "url": "https://de.wikipedia.org/wiki/Roter%20Fingerhut",
+      "extract": "Der Rote Fingerhut, auch Fingerhut, Fingerkraut, Fuchskraut, Schwulstkraut, Unserer-lieben-Frauen-Handschuh, Waldglöckchen, Waldschelle genannt, ist eine Pflanzenart aus der Gattung der Fingerhüte (Digitalis) in der Familie der Wegerichgewächse (Plantaginaceae). Der Gattungsname Digitalis leitet sich vom lateinischen Wort digitus für Finger ab und bezieht sich auf die charakteristische Blütenform.",
+      "status": 200
+    },
+    "en": {
+      "title": "Digitalis purpurea",
+      "url": "https://en.wikipedia.org/wiki/Digitalis%20purpurea",
+      "extract": "Digitalis purpurea, the foxglove or common foxglove, is a toxic species of flowering plant in the plantain family Plantaginaceae, native to and widespread throughout most of temperate Europe. It has also naturalized in parts of North America, as well as some other temperate regions. The plant is a popular garden subject, with many cultivars available. It is the original source of the heart medicine digoxin. This biennial plant grows as a rosette of leaves in the first year after sowing, before flowering and then dying in the second year. It generally produces enough seeds so that new plants will continue to grow in a garden setting. Foxglove was introduced into official medicine by William Withering in 1785.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5414995,
+    "scientificName": "Digitalis purpurea L.",
+    "family": "Plantaginaceae",
+    "genus": "Digitalis",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5414995"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Digitalis+purpurea",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/digitalis-purpurea.webp",
+    "alt": "Roter Fingerhut (Digitalis purpurea)",
+    "credit": "Kuebi = Armin Kübelbeck",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digitalis_purpurea_01.jpg",
+    "width": 1200,
+    "height": 1800
+  }
+}

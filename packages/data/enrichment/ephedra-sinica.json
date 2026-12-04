@@ -1,0 +1,39 @@
+{
+  "slug": "ephedra-sinica",
+  "scientificName": "Ephedra sinica",
+  "generatedAt": "2026-12-04T07:57:53.001Z",
+  "wikipedia": {
+    "de": null,
+    "en": {
+      "title": "Ephedra sinica",
+      "url": "https://en.wikipedia.org/wiki/Ephedra%20sinica",
+      "extract": "Ephedra sinica is a species of Ephedra in the plant family Ephedraceae. Native to Mongolia, northern China, and Russia, it is a shrub found on arid highland slopes, dry river beds, steppes, fields or mountain sides.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2653377,
+    "scientificName": "Ephedra sinica Stapf",
+    "family": "Ephedraceae",
+    "genus": "Ephedra",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2653377"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Ephedra+sinica",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/ephedra-sinica.webp",
+    "alt": "Chinesisches Meerträubel (Ephedra sinica)",
+    "credit": "alexlomas on Flickr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ephedra_sinica_alexlomas.jpg",
+    "width": 1200,
+    "height": 1597
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "lophophora-williamsii",
+  "scientificName": "Lophophora williamsii",
+  "generatedAt": "2026-12-04T07:59:39.041Z",
+  "wikipedia": {
+    "de": {
+      "title": "Lophophora williamsii",
+      "url": "https://de.wikipedia.org/wiki/Lophophora%20williamsii",
+      "extract": "Lophophora williamsii ist eine Pflanzenart in der Gattung Lophophora aus der Familie der Kakteengewächse (Cactaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Peyote",
+      "url": "https://en.wikipedia.org/wiki/Peyote",
+      "extract": "Peyote, also known as Lophophora williamsii, is a small, spineless cactus which contains psychoactive alkaloids, particularly mescaline. Peyote is a Spanish word derived from the Nahuatl peyōtl, meaning \"caterpillar cocoon\", from a root peyōni, \"to glisten\".",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5384220,
+    "scientificName": "Lophophora williamsii (Lem. ex Salm-Dyck) J.M.Coult.",
+    "family": "Cactaceae",
+    "genus": "Lophophora",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5384220"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Lophophora+williamsii",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/lophophora-williamsii.webp",
+    "alt": "Peyote (Lophophora williamsii)",
+    "credit": "No machine-readable author provided. Kauderwelsch assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lophophorawilliamsii.jpg",
+    "width": 1200,
+    "height": 900
+  }
+}

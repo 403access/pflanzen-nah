@@ -1,0 +1,44 @@
+{
+  "slug": "erythroxylum-coca",
+  "scientificName": "Erythroxylum coca",
+  "generatedAt": "2026-12-04T08:01:53.696Z",
+  "wikipedia": {
+    "de": {
+      "title": "Cocastrauch",
+      "url": "https://de.wikipedia.org/wiki/Cocastrauch",
+      "extract": "Der Cocastrauch oder Kokastrauch, genannt auch Kokapflanze, ist eine Pflanzenart, die zur Familie der Rotholzgewächse (Erythroxylaceae) gehört.",
+      "status": 200
+    },
+    "en": {
+      "title": "Erythroxylum coca",
+      "url": "https://en.wikipedia.org/wiki/Erythroxylum%20coca",
+      "extract": "Erythroxylum coca is a species of flowering plant in the family Erythroxylaceae. It is one of the two species of cultivated coca.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2873939,
+    "scientificName": "Erythroxylum coca Lam.",
+    "family": "Erythroxylaceae",
+    "genus": "Erythroxylum",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2873939"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Erythroxylum+coca",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/erythroxylum-coca.webp",
+    "alt": "Cocastrauch (Erythroxylum coca)",
+    "credit": "Danna Guevara",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coca_(Erythroxylum_coca)_en_Meta_(Colombia)_2.jpg",
+    "width": 1200,
+    "height": 798
+  }
+}

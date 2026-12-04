@@ -1,0 +1,44 @@
+{
+  "slug": "hydrastis-canadensis",
+  "scientificName": "Hydrastis canadensis",
+  "generatedAt": "2026-12-04T07:58:35.571Z",
+  "wikipedia": {
+    "de": {
+      "title": "Kanadische Orangenwurzel",
+      "url": "https://de.wikipedia.org/wiki/Kanadische%20Orangenwurzel",
+      "extract": "Die Kanadische Orangenwurzel, auch Goldsiegelwurzel oder Kanadische Gelbwurz genannt, ist die einzige Pflanzenart der Gattung Hydrastis und der Unterfamilie Hydrastidoideae innerhalb der Familie der Hahnenfußgewächse (Ranunculaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Goldenseal",
+      "url": "https://en.wikipedia.org/wiki/Goldenseal",
+      "extract": "Goldenseal, also called orangeroot or yellow puccoon, is a perennial herb in the buttercup family Ranunculaceae, native to North America. It may be distinguished by its thick, yellow knotted rootstock. The stem is purplish and hairy above ground and yellow below ground where it connects to the yellow rhizome. Goldenseal reproduces both clonally through the rhizome and sexually, with clonal division more frequent than asexual reproduction. It takes between 4 and 5 years for a plant to reach sexual maturity, i.e. the point at which it produces flowers. Plants in the first stage, when the seed erupts and cotyledons emerge, can remain in this state one or more years. The second vegetative stage occurs during years two and three and is characterized by the development of a single leaf and absence of a well developed stem. Finally, the third stage is reproductive, at which point flowering and fruiting occurs. This last stage takes between 4 and 5 years to develop.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 3033110,
+    "scientificName": "Hydrastis canadensis L.",
+    "family": "Ranunculaceae",
+    "genus": "Hydrastis",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 98,
+    "url": "https://www.gbif.org/species/3033110"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Hydrastis+canadensis",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/hydrastis-canadensis.webp",
+    "alt": "Kanadische Gelbwurzel (Hydrastis canadensis)",
+    "credit": "Ryan Hagerty",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Goldenseal_plant_hydrastis_canadensis.jpg",
+    "width": 1200,
+    "height": 1729
+  }
+}

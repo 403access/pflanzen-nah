@@ -1,0 +1,44 @@
+{
+  "slug": "strychnos-nux-vomica",
+  "scientificName": "Strychnos nux-vomica",
+  "generatedAt": "2026-12-04T08:01:45.721Z",
+  "wikipedia": {
+    "de": {
+      "title": "Gewöhnliche Brechnuss",
+      "url": "https://de.wikipedia.org/wiki/Gew%C3%B6hnliche%20Brechnuss",
+      "extract": "Die Gewöhnliche Brechnuss, auch kurz Brechnuss oder Krähenaugenbaum, Strychninbaum oder Brechnussbaum genannt, ist eine Baumart aus der Familie der Brechnussgewächse (Loganiaceae), die in Südostasien beheimatet ist.",
+      "status": 200
+    },
+    "en": {
+      "title": "Strychnos nux-vomica",
+      "url": "https://en.wikipedia.org/wiki/Strychnos%20nux-vomica",
+      "extract": "Strychnos nux-vomica, the strychnine tree, also known as nux vomica, poison fruit, semen strychnos, and quaker buttons, is a deciduous tree native to India and to southeast Asia. It is a medium-sized tree in the family Loganiaceae that grows in open habitats. Its leaves are ovate and 5–9 centimetres (2–3.5 in) in size. It is known for being the natural source of the extremely poisonous compound strychnine.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5414399,
+    "scientificName": "Strychnos nux-vomica L.",
+    "family": "Loganiaceae",
+    "genus": "Strychnos",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5414399"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Strychnos+nux-vomica",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/strychnos-nux-vomica.webp",
+    "alt": "Gewöhnliche Brechnuss (Strychnos nux-vomica)",
+    "credit": "Dinesh Valke from Thane, India",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Strychnos_nux-vomica_(6941682288).jpg",
+    "width": 1200,
+    "height": 901
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "rauvolfia-serpentina",
+  "scientificName": "Rauvolfia serpentina",
+  "generatedAt": "2026-12-04T07:58:19.035Z",
+  "wikipedia": {
+    "de": {
+      "title": "Indische Schlangenwurzel",
+      "url": "https://de.wikipedia.org/wiki/Indische%20Schlangenwurzel",
+      "extract": "Die Indische Schlangenwurzel, auch Wahnsinnskraut, Schlangenholz, Indische Schlangenwurz oder Java-Teufelspfeffer genannt, gehört zur Familie der Hundsgiftgewächse (Apocynaceae). Sie ist jedoch nicht identisch mit der als Amerikanische, Schwarze oder Wilde Schlangenwurzel bezeichneten Trauben-Silberkerze. Ebenfalls nicht zu verwechseln ist sie mit der oft auch als Schlangenholz bezeichneten Art Brosimum guianense, einem südamerikanischen Baum.",
+      "status": 200
+    },
+    "en": {
+      "title": "Rauvolfia serpentina",
+      "url": "https://en.wikipedia.org/wiki/Rauvolfia%20serpentina",
+      "extract": "Rauvolfia serpentina, the Indian snakeroot, devil pepper, serpentine wood, Sarpagandha or Chandrika, is a species of flower in the milkweed family Apocynaceae. It is native to the Indian subcontinent and East Asia.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 3169787,
+    "scientificName": "Rauvolfia serpentina (L.) Benth. ex Kurz",
+    "family": "Apocynaceae",
+    "genus": "Rauvolfia",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/3169787"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Rauvolfia+serpentina",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/rauvolfia-serpentina.webp",
+    "alt": "Indische Schlangenwurzel (Rauvolfia serpentina)",
+    "credit": "Nativeplants garden",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rauvolfia_serpentina_flower.jpg",
+    "width": 1200,
+    "height": 2133
+  }
+}

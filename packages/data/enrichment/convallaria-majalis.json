@@ -1,0 +1,44 @@
+{
+  "slug": "convallaria-majalis",
+  "scientificName": "Convallaria majalis",
+  "generatedAt": "2026-12-04T08:01:43.079Z",
+  "wikipedia": {
+    "de": {
+      "title": "Maiglöckchen",
+      "url": "https://de.wikipedia.org/wiki/Maigl%C3%B6ckchen",
+      "extract": "Das Maiglöckchen ist eine Pflanzenart aus der artenarmen Gattung Convallaria in der Familie der Spargelgewächse (Asparagaceae). In der Deutschschweiz wird auch der Trivialname Maieriesli verwendet. Es wurde 2014 zur Giftpflanze des Jahres gewählt.",
+      "status": 200
+    },
+    "en": {
+      "title": "Lily of the valley",
+      "url": "https://en.wikipedia.org/wiki/Lily%20of%20the%20valley",
+      "extract": "Lily-of-the-valley, also written as lily of the valley, is a Eurasian woodland plant. Growing to 15–35 cm (6–14 in) tall, the plant produces sweetly scented racemes of pendulous, bell-shaped white flowers.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 7459480,
+    "scientificName": "Convallaria majalis L.",
+    "family": "Asparagaceae",
+    "genus": "Convallaria",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/7459480"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Convallaria+majalis",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/convallaria-majalis.webp",
+    "alt": "Maiglöckchen (Convallaria majalis)",
+    "credit": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg",
+    "width": 1200,
+    "height": 1800
+  }
+}

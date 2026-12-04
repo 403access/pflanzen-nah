@@ -1,0 +1,44 @@
+{
+  "slug": "catha-edulis",
+  "scientificName": "Catha edulis",
+  "generatedAt": "2026-12-04T08:03:49.702Z",
+  "wikipedia": {
+    "de": {
+      "title": "Kathstrauch",
+      "url": "https://de.wikipedia.org/wiki/Kathstrauch",
+      "extract": "Der Kathstrauch, auch Abessinischer Tee genannt, ist eine Pflanzenart aus der Familie der Spindelbaumgewächse (Celastraceae). Es ist die einzige Art der Gattung Catha. Die Pflanze dient der Herstellung einer berauschenden Droge und wird hauptsächlich in Jemen, Äthiopien, Somalia, Kenia und Oman angebaut.",
+      "status": 200
+    },
+    "en": {
+      "title": "Khat",
+      "url": "https://en.wikipedia.org/wiki/Khat",
+      "extract": "Khat or qat, also known as Bushman's tea in South Africa, is a species of flowering plant in the family Celastraceae, and the sole species in the genus Catha. It is a shrub or tree native to eastern and southern Africa, ranging from Ethiopia and South Sudan to Angola and the Cape Provinces of South Africa. It grows in montane riverine and evergreen forests from 1,100 to 2,400 metres elevation.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 7979745,
+    "scientificName": "Catha edulis Forssk.",
+    "family": "Celastraceae",
+    "genus": "Catha",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 98,
+    "url": "https://www.gbif.org/species/7979745"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Catha+edulis",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/catha-edulis.webp",
+    "alt": "Kathstrauch (Catha edulis)",
+    "credit": "Krzysztof Golik",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catha_edulis_in_Tropengew%C3%A4chsh%C3%A4user_des_Botanischen_Gartens.jpg",
+    "width": 1200,
+    "height": 1800
+  }
+}

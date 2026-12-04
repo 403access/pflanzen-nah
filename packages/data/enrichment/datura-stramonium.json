@@ -1,0 +1,44 @@
+{
+  "slug": "datura-stramonium",
+  "scientificName": "Datura stramonium",
+  "generatedAt": "2026-12-04T07:57:42.923Z",
+  "wikipedia": {
+    "de": {
+      "title": "Gemeiner Stechapfel",
+      "url": "https://de.wikipedia.org/wiki/Gemeiner%20Stechapfel",
+      "extract": "Der Gemeine Stechapfel, auch Weißer Stechapfel genannt, ist eine Pflanzenart aus der Gattung der Stechäpfel (Datura) innerhalb der Familie der Nachtschattengewächse (Solanaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Datura stramonium",
+      "url": "https://en.wikipedia.org/wiki/Datura%20stramonium",
+      "extract": "Datura stramonium, known by the common names thornapple, jimsonweed or stink blade, is a poisonous flowering plant in the Daturae tribe of the nightshade family Solanaceae. Its likely origin was in Central America, and it has been introduced in many world regions. It is an aggressive invasive weed in temperate climates and tropical climates across the world. D. stramonium has frequently been employed in traditional medicine to treat a variety of ailments. It has also been used as a hallucinogen, taken entheogenically to cause intense, sacred or occult visions. It is unlikely to become a major drug of abuse owing to effects upon both mind and body frequently perceived as being highly unpleasant, giving rise to a state of profound and long-lasting disorientation or delirium with a potentially fatal outcome. It contains tropane alkaloids which are responsible for the psychoactive effects, and may be severely toxic.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2928751,
+    "scientificName": "Datura stramonium L.",
+    "family": "Solanaceae",
+    "genus": "Datura",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2928751"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Datura+stramonium",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/datura-stramonium.webp",
+    "alt": "Gemeiner Stechapfel (Datura stramonium)",
+    "credit": "SunRuikang",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Datura_stramonium_mature_fruit.jpg",
+    "width": 1200,
+    "height": 900
+  }
+}

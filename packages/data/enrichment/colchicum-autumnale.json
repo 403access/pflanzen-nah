@@ -1,0 +1,44 @@
+{
+  "slug": "colchicum-autumnale",
+  "scientificName": "Colchicum autumnale",
+  "generatedAt": "2026-12-04T07:57:36.586Z",
+  "wikipedia": {
+    "de": {
+      "title": "Herbstzeitlose",
+      "url": "https://de.wikipedia.org/wiki/Herbstzeitlose",
+      "extract": "Die Herbstzeitlose oder Herbst-Zeitlose ist die in Europa bekannteste Pflanzenart aus der Familie der Zeitlosengewächse (Colchicaceae). Sie gehört zur ca. 100 Arten umfassenden Gattung der Zeitlosen. Die Herbstzeitlose blüht im Spätsommer bis Herbst und ist in Europa weit verbreitet und auch als Zierpflanze bekannt. Sie kann gelegentlich mit herbstblühenden Krokussen verwechselt werden. Die Laub- und Fruchtbildung erfolgt im Frühjahr und Sommer. Wirkstoffe dieser sehr stark giftigen Pflanze werden gelegentlich in Medizin und Pflanzenzucht verwendet. Sie wurde 2010 zur Giftpflanze des Jahres gewählt.",
+      "status": 200
+    },
+    "en": {
+      "title": "Colchicum autumnale",
+      "url": "https://en.wikipedia.org/wiki/Colchicum%20autumnale",
+      "extract": "Colchicum autumnale, commonly known as autumn crocus, meadow saffron, naked boys or naked ladies, is a toxic autumn-blooming flowering plant that resembles the true crocuses, but is a member of the plant family Colchicaceae, unlike the true crocuses, which belong to the family Iridaceae. It is called \"naked boys/ladies\" because the flowers emerge from the ground long before the leaves appear. Despite the vernacular name of \"meadow saffron\", this plant is not the source of saffron, which is obtained from the saffron crocus, Crocus sativus – and that plant, too, is sometimes called \"autumn crocus\".",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2739622,
+    "scientificName": "Colchicum autumnale L.",
+    "family": "Colchicaceae",
+    "genus": "Colchicum",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 98,
+    "url": "https://www.gbif.org/species/2739622"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Colchicum+autumnale",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/colchicum-autumnale.webp",
+    "alt": "Herbstzeitlose (Colchicum autumnale)",
+    "credit": "Steffen Bauer ( www.saatpilot.de )",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colchicum_autumnale_(autumn_crocus,_meadow_saffron),_flowers_(SaatPilot).jpg",
+    "width": 1122,
+    "height": 1402
+  }
+}

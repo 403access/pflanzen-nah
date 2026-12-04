@@ -1,0 +1,44 @@
+{
+  "slug": "hyoscyamus-niger",
+  "scientificName": "Hyoscyamus niger",
+  "generatedAt": "2026-12-04T07:57:56.149Z",
+  "wikipedia": {
+    "de": {
+      "title": "Schwarzes Bilsenkraut",
+      "url": "https://de.wikipedia.org/wiki/Schwarzes%20Bilsenkraut",
+      "extract": "Das Schwarze Bilsenkraut ist eine Pflanzenart aus der Gattung der Bilsenkräuter innerhalb der Familie der Nachtschattengewächse (Solanaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Hyoscyamus niger",
+      "url": "https://en.wikipedia.org/wiki/Hyoscyamus%20niger",
+      "extract": "Henbane is a poisonous plant belonging to tribe Hyoscyameae of the nightshade family Solanaceae. Henbane is native to temperate Europe and Siberia, and naturalised in Great Britain and Ireland.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2928978,
+    "scientificName": "Hyoscyamus niger L.",
+    "family": "Solanaceae",
+    "genus": "Hyoscyamus",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2928978"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Hyoscyamus+niger",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/hyoscyamus-niger.webp",
+    "alt": "Schwarzes Bilsenkraut (Hyoscyamus niger)",
+    "credit": "Amirh. absnd",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hyoscyamus_niger_flower.jpg",
+    "width": 1200,
+    "height": 1456
+  }
+}

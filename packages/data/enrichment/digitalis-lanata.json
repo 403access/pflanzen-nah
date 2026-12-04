@@ -1,0 +1,44 @@
+{
+  "slug": "digitalis-lanata",
+  "scientificName": "Digitalis lanata",
+  "generatedAt": "2026-12-04T07:57:50.522Z",
+  "wikipedia": {
+    "de": {
+      "title": "Wolliger Fingerhut",
+      "url": "https://de.wikipedia.org/wiki/Wolliger%20Fingerhut",
+      "extract": "Der Wollige Fingerhut, auch Woll-Fingerhut, ist eine Pflanzenart aus der Familie der Wegerichgewächse (Plantaginaceae). Neben dem Roten Fingerhut ist sie die bedeutendste Heilpflanze unter den Fingerhüten (Digitalis).",
+      "status": 200
+    },
+    "en": {
+      "title": "Digitalis lanata",
+      "url": "https://en.wikipedia.org/wiki/Digitalis%20lanata",
+      "extract": "Digitalis lanata, vernacularly often called woolly foxglove or Grecian foxglove, is a species of foxglove, a flowering plant in the plantain family Plantaginaceae. It gets its name due to the woolly indumentum of the leaves. D. lanata, like other foxglove species, is toxic in all parts of the plant. Symptoms of digitalis poisoning include nausea, vomiting, severe headache, dilated pupils, problems with eyesight, and convulsions and cardiac arrhythmias at the worst level of toxicity. The plant is also harmful to other animals.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5414989,
+    "scientificName": "Digitalis lanata Ehrh.",
+    "family": "Plantaginaceae",
+    "genus": "Digitalis",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5414989"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Digitalis+lanata",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/digitalis-lanata.webp",
+    "alt": "Wolliger Fingerhut (Digitalis lanata)",
+    "credit": "User:Haplochromis",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digitalis_lanata_1.JPG",
+    "width": 1000,
+    "height": 1500
+  }
+}

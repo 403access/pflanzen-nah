@@ -1,0 +1,44 @@
+{
+  "slug": "convolvulus-scammonia",
+  "scientificName": "Convolvulus scammonia",
+  "generatedAt": "2026-12-04T08:01:52.107Z",
+  "wikipedia": {
+    "de": {
+      "title": "Convolvulus scammonia",
+      "url": "https://de.wikipedia.org/wiki/Convolvulus%20scammonia",
+      "extract": "Convolvulus scammonia ist eine Pflanzenart aus der Gattung der Winden (Convolvulus) in der Familie der Windengewächse (Convolvulaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Convolvulus scammonia",
+      "url": "https://en.wikipedia.org/wiki/Convolvulus%20scammonia",
+      "extract": "Convolvulus scammonia, commonly known as scammony, is a bindweed native to the countries of the eastern part of the Mediterranean basin; it grows in bushy waste places, from Syria in the south to Crimea in the north, its range extending westward to the Greek islands, but not to northern Africa or Italy. It is a twining perennial, bearing flowers like those of Convolvulus arvensis, and having irregularly arrow-shaped leaves and a thick fleshy root.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2928397,
+    "scientificName": "Convolvulus scammonia L.",
+    "family": "Convolvulaceae",
+    "genus": "Convolvulus",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 98,
+    "url": "https://www.gbif.org/species/2928397"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Convolvulus+scammonia",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/convolvulus-scammonia.webp",
+    "alt": "Scammonia (Convolvulus scammonia)",
+    "credit": "איתן פרמן",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convolvulus_scammonia.JPG",
+    "width": 1200,
+    "height": 900
+  }
+}

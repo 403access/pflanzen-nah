@@ -1,0 +1,44 @@
+{
+  "slug": "salvia-divinorum",
+  "scientificName": "Salvia divinorum",
+  "generatedAt": "2026-12-04T07:59:36.480Z",
+  "wikipedia": {
+    "de": {
+      "title": "Azteken-Salbei",
+      "url": "https://de.wikipedia.org/wiki/Azteken-Salbei",
+      "extract": "Der Azteken-Salbei, auch Götter-Salbei oder Wahrsage-Salbei genannt, ist eine Pflanzenart aus der artenreichen Gattung Salbei (Salvia) innerhalb der Familie der Lippenblütler (Lamiaceae). Es handelt sich um eine psychoaktiv wirkende Salbeiart.",
+      "status": 200
+    },
+    "en": {
+      "title": "Salvia divinorum",
+      "url": "https://en.wikipedia.org/wiki/Salvia%20divinorum",
+      "extract": "Salvia divinorum is a species of plant in the sage genus Salvia, known for its transient psychoactive properties when its leaves, or extracts made from the leaves, are administered by smoking, chewing, or drinking. The leaves contain the potent compound salvinorin A and can induce a dissociative state, other effects are: amnesia, delusion, confusion, anxiety and hallucinations.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2927020,
+    "scientificName": "Salvia divinorum Epling & Játiva",
+    "family": "Lamiaceae",
+    "genus": "Salvia",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2927020"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Salvia+divinorum",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/salvia-divinorum.webp",
+    "alt": "Aztekensalbei (Salvia divinorum)",
+    "credit": "Alexander Abair",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salvia_divinorum_flower_1.jpg",
+    "width": 1200,
+    "height": 1600
+  }
+}

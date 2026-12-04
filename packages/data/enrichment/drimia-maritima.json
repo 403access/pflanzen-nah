@@ -1,0 +1,44 @@
+{
+  "slug": "drimia-maritima",
+  "scientificName": "Drimia maritima",
+  "generatedAt": "2026-12-04T07:58:21.548Z",
+  "wikipedia": {
+    "de": {
+      "title": "Weiße Meerzwiebel",
+      "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fe%20Meerzwiebel",
+      "extract": "Die Weiße Meerzwiebel, auch kurz Meerzwiebel genannt, ist eine Pflanzenart aus der Gattung Drimia innerhalb der Familie der Spargelgewächse (Asparagaceae). Sie kommt, wie auch das Artepitheton aussagt, an der Küste vor.",
+      "status": 200
+    },
+    "en": {
+      "title": "Drimia maritima",
+      "url": "https://en.wikipedia.org/wiki/Drimia%20maritima",
+      "extract": "Drimia maritima is a species of flowering plant in the family Asparagaceae, subfamily Scilloideae. This species is known by several common names, including squill, sea squill, sea onion, and maritime squill. It may also be called red squill, particularly a form which produces red-tinged flowers instead of white, though it is likely the red color noted is actually referring to the bulb itself, not the flowers. It is native to southern Europe, western Asia, and northern Africa.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2776790,
+    "scientificName": "Drimia maritima (L.) Stearn",
+    "family": "Asparagaceae",
+    "genus": "Drimia",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2776790"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Drimia+maritima",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/drimia-maritima.webp",
+    "alt": "Weiße Meerzwiebel (Drimia maritima)",
+    "credit": "Someone35",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Young_Drimia_maritima,_near_Ramon_crater,_Israel.jpg",
+    "width": 1200,
+    "height": 1600
+  }
+}

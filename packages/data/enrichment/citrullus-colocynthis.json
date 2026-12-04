@@ -1,0 +1,44 @@
+{
+  "slug": "citrullus-colocynthis",
+  "scientificName": "Citrullus colocynthis",
+  "generatedAt": "2026-12-04T08:01:50.419Z",
+  "wikipedia": {
+    "de": {
+      "title": "Koloquinte",
+      "url": "https://de.wikipedia.org/wiki/Koloquinte",
+      "extract": "Die Koloquinte, auch Koloquintengurke, Pomaquinte, Alhandal, Koloquintenkürbis, Bitterkürbis, Bitterapfel, Bittergurke, Purgiergurke und Teufelsapfel genannt, ist eine giftige Pflanze aus der Familie der Kürbisgewächse (Cucurbitaceae).",
+      "status": 200
+    },
+    "en": {
+      "title": "Citrullus colocynthis",
+      "url": "https://en.wikipedia.org/wiki/Citrullus%20colocynthis",
+      "extract": "Citrullus colocynthis, with many common names including colocynth, coloquintida, bitter apple, bitter cucumber, vine of Sodom, or wild gourd, is a poisonous desert viny plant native to the Mediterranean Basin and West Asia, especially the Levant, Turkey, and Nubia.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2874622,
+    "scientificName": "Citrullus colocynthis (L.) Schrad.",
+    "family": "Cucurbitaceae",
+    "genus": "Citrullus",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2874622"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Citrullus+colocynthis",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/citrullus-colocynthis.webp",
+    "alt": "Koloquinte (Citrullus colocynthis)",
+    "credit": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Citrullus_colocynthis_kz01.jpg",
+    "width": 1200,
+    "height": 900
+  }
+}

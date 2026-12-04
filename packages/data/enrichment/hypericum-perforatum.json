@@ -1,0 +1,44 @@
+{
+  "slug": "hypericum-perforatum",
+  "scientificName": "Hypericum perforatum",
+  "generatedAt": "2026-12-04T07:57:58.809Z",
+  "wikipedia": {
+    "de": {
+      "title": "Echtes Johanniskraut",
+      "url": "https://de.wikipedia.org/wiki/Echtes%20Johanniskraut",
+      "extract": "Das Echte Johanniskraut, auch Echt-Johanniskraut, Gewöhnliches Johanniskraut, Durchlöchertes Johanniskraut, Tüpfel-Johanniskraut oder Tüpfel-Hartheu, meist kurz Johanniskraut oder Johanneskraut genannt, ist eine Pflanzenart aus der Gattung der Johanniskräuter (Hypericum) innerhalb der Familie der Hypericaceae. Es findet seit langer Zeit Anwendung als Heilpflanze, heute vor allem als mildes Antidepressivum.",
+      "status": 200
+    },
+    "en": {
+      "title": "Hypericum perforatum",
+      "url": "https://en.wikipedia.org/wiki/Hypericum%20perforatum",
+      "extract": "Hypericum perforatum, commonly known as St. John's wort, is a flowering plant in the family Hypericaceae. It is a hairless, perennial herb with woody roots, yellow flowers marked by black glands, and leaves that appear perforated due to translucent glands, producing thousands of seeds per plant.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 3189486,
+    "scientificName": "Hypericum perforatum L.",
+    "family": "Hypericaceae",
+    "genus": "Hypericum",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/3189486"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Hypericum+perforatum",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/hypericum-perforatum.webp",
+    "alt": "Echtes Johanniskraut (Hypericum perforatum)",
+    "credit": "Didier Descouens",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(MHNT)_Hypericum_perforatum_flower_and_buttons.jpg",
+    "width": 1200,
+    "height": 1636
+  }
+}

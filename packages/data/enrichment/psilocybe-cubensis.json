@@ -1,0 +1,44 @@
+{
+  "slug": "psilocybe-cubensis",
+  "scientificName": "Psilocybe cubensis",
+  "generatedAt": "2026-12-04T07:59:44.207Z",
+  "wikipedia": {
+    "de": {
+      "title": "Kubanischer Kahlkopf",
+      "url": "https://de.wikipedia.org/wiki/Kubanischer%20Kahlkopf",
+      "extract": "Der Kubanische Kahlkopf ist eine Pilzart aus der Familie der Träuschlingsverwandten. Der Pilz wurde 1906 von Franklin Sumner Earle auf Kuba entdeckt und als Stropharia cubensis beschrieben. Im Jahre 1948 hatte Rolf Singer das Taxon in Psilocybe cubensis umkombiniert.",
+      "status": 200
+    },
+    "en": {
+      "title": "Psilocybe cubensis",
+      "url": "https://en.wikipedia.org/wiki/Psilocybe%20cubensis",
+      "extract": "Psilocybe cubensis, commonly known as the magic mushroom, shroom, golden halo, cube, gold cap, or bluestain smoothcap, is a species of psilocybin mushroom of moderate potency whose principal active compounds are psilocybin and psilocin. It belongs to the fungus family Hymenogastraceae and was previously known as Stropharia cubensis. It is the best-known psilocybin mushroom due to its wide distribution and ease of cultivation.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 5242510,
+    "scientificName": "Psilocybe cubensis (Earle) Singer",
+    "family": "Hymenogastraceae",
+    "genus": "Psilocybe",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/5242510"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Psilocybe+cubensis",
+    "status": 200,
+    "featured": false
+  },
+  "image": {
+    "src": "images/plants/psilocybe-cubensis.webp",
+    "alt": "Kubanischer Kahlkopf (Psilocybe cubensis)",
+    "credit": "Dr. Brainfish",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Psilocybe_Cubensis_Thai.jpg",
+    "width": 1200,
+    "height": 1600
+  }
+}

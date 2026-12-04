@@ -1,0 +1,44 @@
+{
+  "slug": "papaver-somniferum",
+  "scientificName": "Papaver somniferum",
+  "generatedAt": "2026-12-04T07:58:51.831Z",
+  "wikipedia": {
+    "de": {
+      "title": "Schlafmohn",
+      "url": "https://de.wikipedia.org/wiki/Schlafmohn",
+      "extract": "Schlafmohn ist eine Pflanzenart aus der Gattung Mohn (Papaver) innerhalb der Familie der Mohngewächse (Papaveraceae). Sie zählt zu den ältesten Heilpflanzen. Der Samen kann als Nahrungsmittel sowie zur Ölgewinnung verwendet werden. Alle Teile des Schlafmohns enthalten Morphium und andere Alkaloide, in hoher Konzentration vor allem der Milchsaft, der in einem dichten Netz von Milchröhren die ganze Pflanze und insbesondere das Perikarp der Kapselfrucht durchzieht. Dieser aus unreifen, eingeritzten Kapselfrüchten entrinnende Saft kann geerntet werden und bildet in getrockneter Form das Betäubungsmittel Opium. Der Name Opium stammt aus der griechischen Sprache und bedeutet so viel wie „Säftchen“.",
+      "status": 200
+    },
+    "en": {
+      "title": "Papaver somniferum",
+      "url": "https://en.wikipedia.org/wiki/Papaver%20somniferum",
+      "extract": "Papaver somniferum, commonly known as the opium poppy or breadseed poppy, is a species of flowering plant in the family Papaveraceae. It is the species of plant from which both opium and poppy seeds are derived and is also a valuable ornamental plant grown in gardens. Its native range is the western Mediterranean region, but has since been obscured by widespread introduction and cultivation since ancient times to the present day. It is now naturalised across much of the world with temperate climates.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 2888439,
+    "scientificName": "Papaver somniferum L.",
+    "family": "Papaveraceae",
+    "genus": "Papaver",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/2888439"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Papaver+somniferum",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/papaver-somniferum.webp",
+    "alt": "Schlafmohn (Papaver somniferum)",
+    "credit": "tanja niggendijker from apeldoorn, the netherlands",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Papaver_somniferum_flowers.jpg",
+    "width": 1200,
+    "height": 1024
+  }
+}

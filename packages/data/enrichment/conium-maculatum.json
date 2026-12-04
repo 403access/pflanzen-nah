@@ -1,0 +1,44 @@
+{
+  "slug": "conium-maculatum",
+  "scientificName": "Conium maculatum",
+  "generatedAt": "2026-12-04T07:58:40.484Z",
+  "wikipedia": {
+    "de": {
+      "title": "Gefleckter Schierling",
+      "url": "https://de.wikipedia.org/wiki/Gefleckter%20Schierling",
+      "extract": "Der Gefleckte Schierling ist eine Pflanzenart aus der Gattung Schierlinge (Conium) innerhalb der Familie der Doldenblütler (Apiaceae). Er gehört mit dem Wasserschierling und der Hundspetersilie zu den giftigsten Arten der Doldengewächse. Mit einem Schierlingsbecher wurden im Altertum Verurteilte hingerichtet, so zum Beispiel der griechische Philosoph Sokrates.",
+      "status": 200
+    },
+    "en": {
+      "title": "Conium maculatum",
+      "url": "https://en.wikipedia.org/wiki/Conium%20maculatum",
+      "extract": "Conium maculatum, commonly known as hemlock or poison hemlock, is a highly poisonous flowering plant and a nitrophile weed species in the carrot family Apiaceae.",
+      "status": 200
+    }
+  },
+  "gbif": {
+    "usageKey": 3034807,
+    "scientificName": "Conium maculatum L.",
+    "family": "Apiaceae",
+    "genus": "Conium",
+    "rank": "SPECIES",
+    "status": "ACCEPTED",
+    "confidence": 99,
+    "url": "https://www.gbif.org/species/3034807"
+  },
+  "pfaf": {
+    "url": "https://pfaf.org/user/Plant.aspx?LatinName=Conium+maculatum",
+    "status": 200,
+    "featured": true
+  },
+  "image": {
+    "src": "images/plants/conium-maculatum.webp",
+    "alt": "Gefleckter Schierling (Conium maculatum)",
+    "credit": "Steffen Bauer ( www.saatpilot.de )",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Conium_maculatum_(poison_hemlock),_flowering_plant_(SaatPilot).jpg",
+    "width": 1200,
+    "height": 1799
+  }
+}
