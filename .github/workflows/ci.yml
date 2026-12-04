@@ -45,6 +45,7 @@ jobs:
         run: |
           bun run test:shared
           bun run test:data
+          bun run test:db
           bun run test:api
           bun run test:web
 
