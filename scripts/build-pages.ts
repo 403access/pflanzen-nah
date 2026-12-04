@@ -58,14 +58,25 @@ writeShell("quellen");
 writeShell("methodik");
 
 const datasetPath = path.join(WEB_DIST, "data", "dataset.json");
+const routes = ["", "pflanzen", "quellen", "methodik"];
 if (existsSync(datasetPath)) {
   const dataset = JSON.parse(readFileSync(datasetPath, "utf8")) as {
     plants: Array<{ slug: string }>;
   };
   for (const plant of dataset.plants) {
-    writeShell(path.join("pflanzen", plant.slug));
+    const route = path.join("pflanzen", plant.slug);
+    writeShell(route);
+    routes.push(route);
   }
 }
+
+const origin = `https://403access.github.io${BASE_PATH}`;
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${routes.map((route) => `  <url><loc>${origin}${route}${route ? "/" : ""}</loc></url>`).join("\n")}
+</urlset>
+`;
+writeFileSync(path.join(WEB_DIST, "sitemap.xml"), sitemap);
 
 writeFileSync(path.join(WEB_DIST, ".nojekyll"), "");
 
