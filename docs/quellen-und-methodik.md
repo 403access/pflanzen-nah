@@ -54,6 +54,7 @@ erfolgt über GBIF.
 bun run data:ingest    # amtliche Quellen abrufen, hashen, Nennungen erkennen
 bun run data:seed      # kuratierte Daten + Snapshots in SQLite schreiben
 bun run data:enrich    # Wikipedia, GBIF, PFAF, Commons-Bilder
+bun run data:seed      # angereicherte Bilder/Credits erneut einlesen
 bun run data:export    # dataset.json für die Web-App
 bun run data:validate  # Vollständigkeit und Quellen prüfen
 ```
