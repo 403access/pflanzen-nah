@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 6
 title: H6 – Doku und Deployment
 ---
@@ -11,15 +12,15 @@ ausgeliefert.
 
 ## Aufgaben
 
-| ID | Aufgabe | Ergebnis | Commit |
-| --- | --- | --- | --- |
-| H6.1 | Docusaurus initialisieren | Config, Sidebar, Theme | `feat(docs): configure docusaurus documentation site` |
-| H6.2 | Kanonische Docs einbinden | `docs/` als Doku-Quelle | `feat(docs): wire canonical project docs into docusaurus` |
-| H6.3 | Design anpassen | Markenfarben, Typografie, Startseite | `feat(docs): apply brand styling to documentation` |
-| H6.4 | CI-Workflow | Install, DB, Typecheck, Lint, Tests, Build | `ci: add continuous integration workflow` |
-| H6.5 | Pages-Workflow | Build, Merge, Upload, Deploy | `ci: add github pages deployment` |
-| H6.6 | SPA-Fallback | `404.html`, Base-Path | `ci: add spa fallback and base path handling` |
-| H6.7 | Doku-Inhalte | API, Datenmodell, Testing, Deployment | `docs: add development, api and deployment guides` |
+| ID   | Aufgabe                   | Ergebnis                                   | Commit                                                    |
+| ---- | ------------------------- | ------------------------------------------ | --------------------------------------------------------- |
+| H6.1 | Docusaurus initialisieren | Config, Sidebar, Theme                     | `feat(docs): configure docusaurus documentation site`     |
+| H6.2 | Kanonische Docs einbinden | `docs/` als Doku-Quelle                    | `feat(docs): wire canonical project docs into docusaurus` |
+| H6.3 | Design anpassen           | Markenfarben, Typografie, Startseite       | `feat(docs): apply brand styling to documentation`        |
+| H6.4 | CI-Workflow               | Install, DB, Typecheck, Lint, Tests, Build | `ci: add continuous integration workflow`                 |
+| H6.5 | Pages-Workflow            | Build, Merge, Upload, Deploy               | `ci: add github pages deployment`                         |
+| H6.6 | SPA-Fallback              | `404.html`, Base-Path                      | `ci: add spa fallback and base path handling`             |
+| H6.7 | Doku-Inhalte              | API, Datenmodell, Testing, Deployment      | `docs: add development, api and deployment guides`        |
 
 ## Docusaurus-Konfiguration
 
@@ -82,12 +83,12 @@ Berechtigungen: `contents: read`, `pages: write`, `id-token: write`.
 
 ## Risiken
 
-| Risiko | Gegenmaßnahme |
-| --- | --- |
-| Base-Path-Fehler | `import.meta.env.BASE_URL` konsequent nutzen |
-| SPA-404 auf Pages | `404.html`-Kopie und Test |
-| Docusaurus und React-Version | React 18 pinnen, Build in CI prüfen |
-| Workflow-Rechte zu weit | Minimale Permissions, Environment `github-pages` |
+| Risiko                       | Gegenmaßnahme                                    |
+| ---------------------------- | ------------------------------------------------ |
+| Base-Path-Fehler             | `import.meta.env.BASE_URL` konsequent nutzen     |
+| SPA-404 auf Pages            | `404.html`-Kopie und Test                        |
+| Docusaurus und React-Version | React 18 pinnen, Build in CI prüfen              |
+| Workflow-Rechte zu weit      | Minimale Permissions, Environment `github-pages` |
 
 ## Exit-Kriterium
 

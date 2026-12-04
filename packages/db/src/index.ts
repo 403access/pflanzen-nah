@@ -1,15 +1,15 @@
-export * from "./schema";
-export * from "./repository";
 export {
-  REPO_ROOT,
-  DEFAULT_DATABASE_PATH,
-  MIGRATIONS_FOLDER,
-  resolveDatabasePath,
+  type AppDatabase,
+  closeDatabase,
   createDatabase,
   createMemoryDatabase,
-  migrateDatabase,
-  closeDatabase,
-  getDatabase,
-  type AppDatabase,
   type DatabaseHandle,
+  DEFAULT_DATABASE_PATH,
+  getDatabase,
+  MIGRATIONS_FOLDER,
+  migrateDatabase,
+  REPO_ROOT,
+  resolveDatabasePath,
 } from "./client";
+export * from "./repository";
+export * from "./schema";

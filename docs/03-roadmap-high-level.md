@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 4
 title: High-Level-Roadmap
 ---
@@ -6,7 +7,7 @@ title: High-Level-Roadmap
 # High-Level-Roadmap
 
 Die Roadmap ist in acht Phasen gegliedert. Jede Phase hat ein überprüfbares
-Exit-Kriterium und eigene Detail-Roadmaps in [`roadmaps/`](./roadmaps/).
+Exit-Kriterium und eigene Detail-Roadmaps unter [Roadmaps](/category/roadmaps/).
 
 ```mermaid
 gantt
@@ -30,17 +31,17 @@ gantt
 
 ## Phasenübersicht
 
-| Phase | Ziel | Wichtigste Artefakte | Exit-Kriterium |
-| --- | --- | --- | --- |
-| **H0** | Problem, Scope und Definitionen | Projektbeschreibung, Feature-Liste | Scope und Ausschlüsse sind dokumentiert |
-| **H1** | Reproduzierbares Repository | Git, Workspaces, Tooling, Lizenzen | `bun install` und leerer Build funktionieren |
-| **H2** | Datenmodell und Migrationen | Drizzle-Schema, Migration, DB-Client | Tabellen entstehen aus Migration; Seed idempotent |
-| **H3** | Quellen auslesen und anreichern | Quellenregister, Snapshots, Bilder, Credits | Alle 9 amtlichen Quellen haben Status; 35 Pflanzen angereichert |
-| **H4** | API | Hono-App, Endpunkte, Tests | Alle Endpunkte liefern typisierte Daten; 404 korrekt |
-| **H5** | Web-App | Marketing, Explorer, Detail, Quellen, Methodik | Kernflows funktionieren lokal und statisch |
-| **H6** | Doku und Hosting | Docusaurus, GitHub Actions, Pages | App und Doku sind öffentlich erreichbar |
-| **H7** | Tests und Qualität | Unit-, API-, Komponenten-, E2E-Tests | `bun run check` ist grün; ≥ 8 E2E-Szenarien |
-| **H8** | Launch und Übergabe | README, Screenshots, Changelog, finale Prüfung | Alle Erfolgskriterien erfüllt |
+| Phase  | Ziel                            | Wichtigste Artefakte                           | Exit-Kriterium                                                  |
+| ------ | ------------------------------- | ---------------------------------------------- | --------------------------------------------------------------- |
+| **H0** | Problem, Scope und Definitionen | Projektbeschreibung, Feature-Liste             | Scope und Ausschlüsse sind dokumentiert                         |
+| **H1** | Reproduzierbares Repository     | Git, Workspaces, Tooling, Lizenzen             | `bun install` und leerer Build funktionieren                    |
+| **H2** | Datenmodell und Migrationen     | Drizzle-Schema, Migration, DB-Client           | Tabellen entstehen aus Migration; Seed idempotent               |
+| **H3** | Quellen auslesen und anreichern | Quellenregister, Snapshots, Bilder, Credits    | Alle 9 amtlichen Quellen haben Status; 35 Pflanzen angereichert |
+| **H4** | API                             | Hono-App, Endpunkte, Tests                     | Alle Endpunkte liefern typisierte Daten; 404 korrekt            |
+| **H5** | Web-App                         | Marketing, Explorer, Detail, Quellen, Methodik | Kernflows funktionieren lokal und statisch                      |
+| **H6** | Doku und Hosting                | Docusaurus, GitHub Actions, Pages              | App und Doku sind öffentlich erreichbar                         |
+| **H7** | Tests und Qualität              | Unit-, API-, Komponenten-, E2E-Tests           | `bun run check` ist grün; ≥ 8 E2E-Szenarien                     |
+| **H8** | Launch und Übergabe             | README, Screenshots, Changelog, finale Prüfung | Alle Erfolgskriterien erfüllt                                   |
 
 ## H0 – Planung und Scope
 
@@ -48,6 +49,7 @@ gantt
 die Anwendung leistet.
 
 **Deliverables**
+
 - Projektbeschreibung
 - Feature-Beschreibung mit Akzeptanzkriterien
 - Technische Architektur
@@ -69,6 +71,7 @@ aufgenommen oder ausgeschlossen ist.
 **Ziel:** Ein frischer Checkout ist in wenigen Befehlen lauffähig.
 
 **Deliverables**
+
 - Bun-Workspaces, TypeScript-Basiskonfiguration
 - Biome, EditorConfig, Git-Attribute
 - Root-Skripte und `.env.example`
@@ -83,6 +86,7 @@ aufgenommen oder ausgeschlossen ist.
 **Ziel:** Das gesamte fachliche Modell ist typsicher abbildbar.
 
 **Deliverables**
+
 - Drizzle-Schema für 7 Tabellen
 - Migration und Migrationsjournal
 - DB-Client für Datei und `:memory:`
@@ -99,6 +103,7 @@ aufgenommen oder ausgeschlossen ist.
 belastbare Zusatzquellen.
 
 **Deliverables**
+
 - Quellenregister mit 9 amtlichen Quellen
 - Ingest-Skript mit Snapshots, Hash und Extraktion
 - Kuratierte 35 Pflanzenprofile
@@ -117,6 +122,7 @@ Phasen und eine Quellenmatrix.
 verfügbar.
 
 **Deliverables**
+
 - Hono-App mit 6 Endpunkten
 - Fehler- und Cache-Header
 - API-Tests mit temporärer SQLite-DB
@@ -131,6 +137,7 @@ verfügbar.
 **Ziel:** Eine schnelle, barrierearme und gestalterisch eigenständige Anwendung.
 
 **Deliverables**
+
 - Designsystem und Layout
 - Marketing-Startseite
 - Explorer mit Suche und Filtern
@@ -149,6 +156,7 @@ Alt-Texte sind vorhanden.
 **Ziel:** Projektwissen und Anwendung sind öffentlich erreichbar.
 
 **Deliverables**
+
 - Docusaurus-Konfiguration und Sidebar
 - Kanonische Docs in `docs/`
 - GitHub-Actions-CI
@@ -164,6 +172,7 @@ Alt-Texte sind vorhanden.
 **Ziel:** Änderungen sind abgesichert und Regressionen werden früh erkannt.
 
 **Deliverables**
+
 - Unit-Tests für Shared-Logik
 - API-Integrationstests
 - Komponenten-Tests
@@ -180,6 +189,7 @@ Alt-Texte sind vorhanden.
 **Ziel:** Das Projekt ist benutzbar, dokumentiert und wartbar.
 
 **Deliverables**
+
 - Screenshot und Social Preview
 - Changelog und Version
 - Beitrags- und Sicherheitshinweise
@@ -196,16 +206,16 @@ als Einschränkung dokumentiert.
 Für jede Aufgabe bzw. sinnvolle Teilaufgabe wird ein eigener Commit erstellt.
 Format: `typ(scope): beschreibung`.
 
-| Typ | Verwendung |
-| --- | --- |
-| `chore` | Tooling, Konfiguration, Repository |
-| `docs` | Planung, Doku, README |
-| `feat` | Neues Feature |
-| `data` | Quellen, Kuratierung, Snapshots, Bilder |
-| `test` | Tests |
-| `fix` | Fehlerbehebung |
-| `ci` | Workflows |
-| `style` | reine Gestaltung |
+| Typ     | Verwendung                              |
+| ------- | --------------------------------------- |
+| `chore` | Tooling, Konfiguration, Repository      |
+| `docs`  | Planung, Doku, README                   |
+| `feat`  | Neues Feature                           |
+| `data`  | Quellen, Kuratierung, Snapshots, Bilder |
+| `test`  | Tests                                   |
+| `fix`   | Fehlerbehebung                          |
+| `ci`    | Workflows                               |
+| `style` | reine Gestaltung                        |
 
 Geplante Commit-Reihenfolge:
 

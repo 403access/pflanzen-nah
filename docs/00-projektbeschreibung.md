@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 1
 title: Projektbeschreibung
 ---
@@ -35,13 +36,13 @@ PflanzenNah beantwortet vier Fragen in einer Web-App:
 
 ## 3. Zielgruppen
 
-| Zielgruppe | Bedürfnis | Angebot |
-| --- | --- | --- |
-| Interessierte Öffentlichkeit | Verstehen, warum eine Pflanze reguliert ist | Klare Statusbadges, Rechtstexte, Methodik |
-| Botanik- und Garteninteressierte | Botanische und kultivierungsbezogene Daten | Steckbriefe, Klima, Phasen, Ernte |
-| Apotheke / Pharmazie | Schneller quellenbasierter Überblick | Amtliche Fundstellen, Wirkstoffe, Warnhinweise |
-| Journalismus / Forschung | Zitierfähige, nachvollziehbare Daten | Quellenmatrix, Abrufzeitpunkt, Hashes, Export |
-| Entwicklung / Open Source | Reproduzierbare Pipeline | Doku, Tests, Drizzle-Schema, CI/CD |
+| Zielgruppe                       | Bedürfnis                                   | Angebot                                        |
+| -------------------------------- | ------------------------------------------- | ---------------------------------------------- |
+| Interessierte Öffentlichkeit     | Verstehen, warum eine Pflanze reguliert ist | Klare Statusbadges, Rechtstexte, Methodik      |
+| Botanik- und Garteninteressierte | Botanische und kultivierungsbezogene Daten  | Steckbriefe, Klima, Phasen, Ernte              |
+| Apotheke / Pharmazie             | Schneller quellenbasierter Überblick        | Amtliche Fundstellen, Wirkstoffe, Warnhinweise |
+| Journalismus / Forschung         | Zitierfähige, nachvollziehbare Daten        | Quellenmatrix, Abrufzeitpunkt, Hashes, Export  |
+| Entwicklung / Open Source        | Reproduzierbare Pipeline                    | Doku, Tests, Drizzle-Schema, CI/CD             |
 
 ## 4. Begriffsabgrenzung und Scope
 
@@ -55,7 +56,7 @@ Die Anwendung unterscheidet vier verschreibungsbezogene Status:
   bestimmte Zubereitungen, Anwendungsarten oder Indikationen (z. B. Johanniskraut
   bei mittelschweren Depressionen, Ephedra zur oralen Anwendung).
 - **BtM-verschreibungspflichtig:** Ein pflanzlicher Rohstoff ist in BtMG Anlage III
-  genannt (z. B. Opium aus *Papaver somniferum*).
+  genannt (z. B. Opium aus _Papaver somniferum_).
 - **Medizinisch verschreibungspflichtig:** Medizinisches Cannabis nach MedCanG.
 
 ### 4.2 Zusätzlich aufgenommene kontrollierte Pflanzen
@@ -80,7 +81,7 @@ Eine Pflanze wird aufgenommen, wenn mindestens eines zutrifft:
 ### 4.4 Nicht im Scope
 
 - Pflanzen, aus denen verschreibungspflichtige Arzneistoffe isoliert werden, die aber
-  selbst nicht gelistet sind (z. B. *Taxus* → Paclitaxel, *Catharanthus* → Vinca-Alkaloide).
+  selbst nicht gelistet sind (z. B. _Taxus_ → Paclitaxel, _Catharanthus_ → Vinca-Alkaloide).
   Diese Abgrenzung wird in der Methodik erklärt.
 - Dosierungs-, Zubereitungs-, Extraktions- oder Syntheseanleitungen.
 - Medizinische Empfehlungen, Therapieentscheidungen oder Rechtsberatung.
@@ -120,16 +121,16 @@ Eine Pflanze wird aufgenommen, wenn mindestens eines zutrifft:
 
 ## 7. Erfolgskriterien
 
-| Kriterium | Messung |
-| --- | --- |
-| Quellenwahrheit | Jede Pflanze hat mindestens eine amtliche Rechtsquelle und zwei ergänzende Quellen. |
-| Nachvollziehbarkeit | Jede Quelle besitzt URL, Herausgeber, Abrufzeitpunkt, Status und Inhalts-Hash. |
-| Bedienbarkeit | Suche und Filter funktionieren ohne Reload; Detailseiten sind direkt verlinkbar. |
-| Barrierefreiheit | Semantische Struktur, Tastaturbedienung, Fokusindikatoren, Alt-Texte, Kontrast. |
-| Reproduzierbarkeit | `bun install && bun run setup && bun run build` erzeugt die Seite ohne manuelle Schritte. |
-| Qualität | Typecheck, Lint, Unit-/API-Tests und E2E-Tests laufen in CI grün. |
-| Hosting | GitHub Actions veröffentlicht Web-App und Doku auf GitHub Pages. |
-| Historie | Die Git-Historie bildet die Aufgaben und Teilaufgaben nachvollziehbar ab. |
+| Kriterium           | Messung                                                                                   |
+| ------------------- | ----------------------------------------------------------------------------------------- |
+| Quellenwahrheit     | Jede Pflanze hat mindestens eine amtliche Rechtsquelle und zwei ergänzende Quellen.       |
+| Nachvollziehbarkeit | Jede Quelle besitzt URL, Herausgeber, Abrufzeitpunkt, Status und Inhalts-Hash.            |
+| Bedienbarkeit       | Suche und Filter funktionieren ohne Reload; Detailseiten sind direkt verlinkbar.          |
+| Barrierefreiheit    | Semantische Struktur, Tastaturbedienung, Fokusindikatoren, Alt-Texte, Kontrast.           |
+| Reproduzierbarkeit  | `bun install && bun run setup && bun run build` erzeugt die Seite ohne manuelle Schritte. |
+| Qualität            | Typecheck, Lint, Unit-/API-Tests und E2E-Tests laufen in CI grün.                         |
+| Hosting             | GitHub Actions veröffentlicht Web-App und Doku auf GitHub Pages.                          |
+| Historie            | Die Git-Historie bildet die Aufgaben und Teilaufgaben nachvollziehbar ab.                 |
 
 ## 8. Grundsätze
 

@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 1
 title: H1 – Repository und Tooling
 ---
@@ -10,13 +11,13 @@ title: H1 – Repository und Tooling
 
 ## Aufgaben
 
-| ID | Aufgabe | Ergebnis | Commit |
-| --- | --- | --- | --- |
-| H1.1 | Git-Repository initialisieren | `main`, Remote, `.gitignore`, `.gitattributes`, `.editorconfig` | `chore: initialize repository with project conventions` |
-| H1.2 | Bun-Workspaces konfigurieren | Root-`package.json`, Workspace-Pakete, TypeScript-Basis | `chore: configure bun workspaces and tooling` |
-| H1.3 | Qualitätswerkzeuge einrichten | Biome, TypeScript-Configs, Editor-Einstellungen | `chore: add linting, formatting and typecheck setup` |
-| H1.4 | Umgebungsvariablen dokumentieren | `.env.example`, Konfigurationsmodul | `chore: document environment configuration` |
-| H1.5 | Lizenzen und Beitragsregeln | `LICENSE`, `LICENSE-DATA`, `CONTRIBUTING.md` | `docs: add licenses and contribution guidelines` |
+| ID   | Aufgabe                          | Ergebnis                                                        | Commit                                                  |
+| ---- | -------------------------------- | --------------------------------------------------------------- | ------------------------------------------------------- |
+| H1.1 | Git-Repository initialisieren    | `main`, Remote, `.gitignore`, `.gitattributes`, `.editorconfig` | `chore: initialize repository with project conventions` |
+| H1.2 | Bun-Workspaces konfigurieren     | Root-`package.json`, Workspace-Pakete, TypeScript-Basis         | `chore: configure bun workspaces and tooling`           |
+| H1.3 | Qualitätswerkzeuge einrichten    | Biome, TypeScript-Configs, Editor-Einstellungen                 | `chore: add linting, formatting and typecheck setup`    |
+| H1.4 | Umgebungsvariablen dokumentieren | `.env.example`, Konfigurationsmodul                             | `chore: document environment configuration`             |
+| H1.5 | Lizenzen und Beitragsregeln      | `LICENSE`, `LICENSE-DATA`, `CONTRIBUTING.md`                    | `docs: add licenses and contribution guidelines`        |
 
 ## Technische Details
 
@@ -37,11 +38,11 @@ title: H1 – Repository und Tooling
 
 ## Risiken
 
-| Risiko | Gegenmaßnahme |
-| --- | --- |
-| Versionskonflikte React/Docusaurus | React 18.3 in allen Workspaces pinnen |
-| Bun- und Node-Inkompatibilität | DB-Skripte explizit mit `bun` ausführen |
-| Überkonfiguration | Nur notwendige Tools, keine doppelte Linter-Kette |
+| Risiko                             | Gegenmaßnahme                                     |
+| ---------------------------------- | ------------------------------------------------- |
+| Versionskonflikte React/Docusaurus | React 18.3 in allen Workspaces pinnen             |
+| Bun- und Node-Inkompatibilität     | DB-Skripte explizit mit `bun` ausführen           |
+| Überkonfiguration                  | Nur notwendige Tools, keine doppelte Linter-Kette |
 
 ## Exit-Kriterium
 

@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 2
 title: H2 – Datenmodell und Datenbank
 ---
@@ -10,14 +11,14 @@ title: H2 – Datenmodell und Datenbank
 
 ## Aufgaben
 
-| ID | Aufgabe | Ergebnis | Commit |
-| --- | --- | --- | --- |
-| H2.1 | Drizzle-Schema entwerfen | Tabellen, Enums, JSON-Felder, Indizes | `feat(db): add drizzle schema for plants, sources and legal references` |
-| H2.2 | Migration erzeugen | SQL-Migration und Journal | `feat(db): generate initial sqlite migration` |
-| H2.3 | DB-Client bereitstellen | Datei- und `:memory:`-Client | `feat(db): add database client and migrator` |
-| H2.4 | Seed-Gerüst implementieren | Idempotentes Upsert | `feat(db): add idempotent seed foundation` |
-| H2.5 | Shared Types und Mapper | API-/Export-Typen, Domain-Mapper | `feat(shared): add domain types and status logic` |
-| H2.6 | Schema-Tests | Tabellen, Constraints, Seed-Idempotenz | `test(db): cover schema constraints and seed idempotency` |
+| ID   | Aufgabe                    | Ergebnis                               | Commit                                                                  |
+| ---- | -------------------------- | -------------------------------------- | ----------------------------------------------------------------------- |
+| H2.1 | Drizzle-Schema entwerfen   | Tabellen, Enums, JSON-Felder, Indizes  | `feat(db): add drizzle schema for plants, sources and legal references` |
+| H2.2 | Migration erzeugen         | SQL-Migration und Journal              | `feat(db): generate initial sqlite migration`                           |
+| H2.3 | DB-Client bereitstellen    | Datei- und `:memory:`-Client           | `feat(db): add database client and migrator`                            |
+| H2.4 | Seed-Gerüst implementieren | Idempotentes Upsert                    | `feat(db): add idempotent seed foundation`                              |
+| H2.5 | Shared Types und Mapper    | API-/Export-Typen, Domain-Mapper       | `feat(shared): add domain types and status logic`                       |
+| H2.6 | Schema-Tests               | Tabellen, Constraints, Seed-Idempotenz | `test(db): cover schema constraints and seed idempotency`               |
 
 ## Tabellen
 
@@ -37,7 +38,7 @@ title: H2 – Datenmodell und Datenbank
 - Listen und strukturierte Objekte als JSON-Text mit Drizzle `{ mode: 'json' }`.
 - `plant_sources.fields` ist ein JSON-Array von Feldpfaden, z. B. `["image","nativeRange"]`.
 - Rechtsreferenzen sind separat, weil eine Pflanze mehrere Grundlagen haben kann
-  (z. B. *Catha edulis*: Cathinon Anlage I, Cathin Anlage III).
+  (z. B. _Catha edulis_: Cathinon Anlage I, Cathin Anlage III).
 - Löschkaskaden für abhängige Datensätze.
 
 ## Akzeptanzkriterien
@@ -51,11 +52,11 @@ title: H2 – Datenmodell und Datenbank
 
 ## Risiken
 
-| Risiko | Gegenmaßnahme |
-| --- | --- |
-| JSON-Felder ohne Validierung | Zod-Validierung im Seed/Export |
-| Migrationsdrift | Migrationen versionieren, nie manuell ändern |
-| SQLite-Typen weichen ab | Mapper und Tests für Zahlen/Nullwerte |
+| Risiko                       | Gegenmaßnahme                                |
+| ---------------------------- | -------------------------------------------- |
+| JSON-Felder ohne Validierung | Zod-Validierung im Seed/Export               |
+| Migrationsdrift              | Migrationen versionieren, nie manuell ändern |
+| SQLite-Typen weichen ab      | Mapper und Tests für Zahlen/Nullwerte        |
 
 ## Exit-Kriterium
 

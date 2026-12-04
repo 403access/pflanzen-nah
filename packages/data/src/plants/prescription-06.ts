@@ -143,8 +143,7 @@ export const hydrastisCanadensis = definePlant(
       description:
         "Die Kanadische Gelbwurzel bildet ein kriechendes, gelbes Rhizom und zwei handförmig geteilte Blätter. Im Frühjahr erscheint eine einzelne, unscheinbare Blüte, gefolgt von einer roten Beere. Die Art wächst in feuchten, schattigen Laubwäldern Nordamerikas und ist durch Wildsammlung gefährdet.",
       lifeForm: "Mehrjährige rhizombildende Waldstaude",
-      lifecycle:
-        "Austrieb im Frühjahr, Blüte April/Mai, Fruchtreife im Sommer, Rückzug im Herbst.",
+      lifecycle: "Austrieb im Frühjahr, Blüte April/Mai, Fruchtreife im Sommer, Rückzug im Herbst.",
       height: "20–30 cm",
       spread: "20–30 cm",
       growthRate: "Langsam",
@@ -364,8 +363,7 @@ export const physostigmaVenenosum = definePlant(
     ],
     legal: {
       status: "prescription_only",
-      notes:
-        "Calabar semen und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
+      notes: "Calabar semen und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
       references: [
         legalRef(
           "amvv-anlage-1",
@@ -636,8 +634,7 @@ export const citrullusColocynthis = definePlant(
     ],
     legal: {
       status: "prescription_only",
-      notes:
-        "Colocynthidis fructus und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
+      notes: "Colocynthidis fructus und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
       references: [
         legalRef(
           "amvv-anlage-1",
@@ -763,8 +760,7 @@ export const ipomoeaPurga = definePlant(
     ],
     legal: {
       status: "prescription_only",
-      notes:
-        "Jalapae resina et tuber und ihre Zubereitungen sind in AMVV Anlage 1 erfasst.",
+      notes: "Jalapae resina et tuber und ihre Zubereitungen sind in AMVV Anlage 1 erfasst.",
       references: [
         legalRef(
           "amvv-anlage-1",
@@ -796,8 +792,7 @@ export const convolvulusScammonia = definePlant(
       description:
         "Die Scammonia wächst als ausdauernde, windende Pflanze mit pfeilförmigen Blättern und blassgelben Trichterblüten. Der Wurzelstock kann tief in den Boden reichen. Die Art stammt aus dem östlichen Mittelmeerraum und Westasien.",
       lifeForm: "Mehrjährige windende Staude",
-      lifecycle:
-        "Austrieb im Frühjahr, Blüte im Sommer, Samenreife im Herbst, Ruhe im Winter.",
+      lifecycle: "Austrieb im Frühjahr, Blüte im Sommer, Samenreife im Herbst, Ruhe im Winter.",
       height: "100–200 cm (Ranke)",
       spread: "50–100 cm",
       growthRate: "Mittel",
@@ -890,8 +885,7 @@ export const convolvulusScammonia = definePlant(
     ],
     legal: {
       status: "prescription_only",
-      notes:
-        "Scammoniae resina und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
+      notes: "Scammoniae resina und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
       references: [
         legalRef(
           "amvv-anlage-1",
@@ -991,7 +985,8 @@ export const papaverSomniferum = definePlant(
         temperature: "18–28 °C",
         humidity: "Trocken",
         light: "Volle Sonne",
-        notes: "Kapseln reifen; Samen werden als Lebensmittel geerntet. Opiumgewinnung ist BtM-rechtlich reguliert.",
+        notes:
+          "Kapseln reifen; Samen werden als Lebensmittel geerntet. Opiumgewinnung ist BtM-rechtlich reguliert.",
       },
       {
         key: "absterben",

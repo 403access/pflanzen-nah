@@ -13,7 +13,8 @@
     "dev": "bun run setup && concurrently -k -n api,web -c green,cyan \"bun run dev:api\" \"bun run dev:web\"",
     "dev:web": "bun run --cwd apps/web dev",
     "dev:api": "bun run --cwd apps/api dev",
-    "dev:docs": "bun run --cwd apps/docs start",
+    "dev:docs": "bun run docs:sync && bun run --cwd apps/docs start",
+    "docs:sync": "bun run scripts/sync-docs.ts",
     "db:generate": "bun run --cwd packages/db generate",
     "db:migrate": "bun run --cwd packages/db migrate",
     "db:reset": "bun run --cwd packages/db reset",
@@ -37,8 +38,9 @@
     "build": "bun run build:data && bun run build:web && bun run build:docs",
     "build:data": "bun run data:export",
     "build:web": "bun run --cwd apps/web build",
-    "build:docs": "bun run --cwd apps/docs build",
+    "build:docs": "bun run docs:sync && bun run --cwd apps/docs build",
     "build:pages": "bun run scripts/build-pages.ts",
+    "build:e2e": "bun run data:export && VITE_DATA_MODE=static VITE_BASE_PATH=/ bun run --cwd apps/web build",
     "preview": "bun run --cwd apps/web preview",
     "check": "bun run lint && bun run typecheck && bun run test",
     "clean": "rm -rf node_modules apps/*/node_modules packages/*/node_modules apps/web/dist apps/docs/build apps/docs/.docusaurus data/*.db data/*.db-*"
@@ -48,6 +50,9 @@
     "@types/bun": "^1.4.5",
     "concurrently": "^10.1.0",
     "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "webpack": "5.97.1"
   },
   "engines": {
     "bun": ">=1.2.0"

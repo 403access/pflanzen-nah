@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 7
 title: H7 – Tests und Qualität
 ---
@@ -10,17 +11,17 @@ title: H7 – Tests und Qualität
 
 ## Aufgaben
 
-| ID | Aufgabe | Ergebnis | Commit |
-| --- | --- | --- | --- |
-| H7.1 | Shared-Unit-Tests | Status, Filter, Formatierung | `test(shared): cover status mapping and filters` |
-| H7.2 | Datenvalidierung | Zod, Vollständigkeit, Quellen | `test(data): validate curated dataset` |
-| H7.3 | DB-Tests | Migration, Constraints, Idempotenz | `test(db): cover schema and seed behavior` |
-| H7.4 | API-Tests | Endpunkte, Filter, 404 | `test(api): add integration tests for all endpoints` |
-| H7.5 | Komponenten-Tests | StatusBadge, FilterBar, EmptyState | `test(web): add component tests for core ui` |
-| H7.6 | E2E-Grundgerüst | Playwright, Static-Server | `test(e2e): configure playwright against static build` |
-| H7.7 | E2E-Szenarien | 8+ Flows | `test(e2e): cover marketing, explorer and detail flows` |
-| H7.8 | A11y-Smoke | Landmarks, Alt, Fokus | `test(e2e): add accessibility smoke checks` |
-| H7.9 | CI-Gate | `bun run check` | `ci: enforce quality gate` |
+| ID   | Aufgabe           | Ergebnis                           | Commit                                                  |
+| ---- | ----------------- | ---------------------------------- | ------------------------------------------------------- |
+| H7.1 | Shared-Unit-Tests | Status, Filter, Formatierung       | `test(shared): cover status mapping and filters`        |
+| H7.2 | Datenvalidierung  | Zod, Vollständigkeit, Quellen      | `test(data): validate curated dataset`                  |
+| H7.3 | DB-Tests          | Migration, Constraints, Idempotenz | `test(db): cover schema and seed behavior`              |
+| H7.4 | API-Tests         | Endpunkte, Filter, 404             | `test(api): add integration tests for all endpoints`    |
+| H7.5 | Komponenten-Tests | StatusBadge, FilterBar, EmptyState | `test(web): add component tests for core ui`            |
+| H7.6 | E2E-Grundgerüst   | Playwright, Static-Server          | `test(e2e): configure playwright against static build`  |
+| H7.7 | E2E-Szenarien     | 8+ Flows                           | `test(e2e): cover marketing, explorer and detail flows` |
+| H7.8 | A11y-Smoke        | Landmarks, Alt, Fokus              | `test(e2e): add accessibility smoke checks`             |
+| H7.9 | CI-Gate           | `bun run check`                    | `ci: enforce quality gate`                              |
 
 ## Testpyramide
 
@@ -38,7 +39,7 @@ title: H7 – Tests und Qualität
 
 1. **Startseite:** Hero, Kennzahlen, CTA, Footer-Disclaimer.
 2. **Navigation:** Startseite → Explorer → Detail → Zurück.
-3. **Suche:** „Eisenhut“ findet *Aconitum napellus*.
+3. **Suche:** „Eisenhut“ findet _Aconitum napellus_.
 4. **Statusfilter:** „Kontrolliert“ zeigt nur kontrollierte Pflanzen.
 5. **Kombifilter:** Familie + Indoor/Outdoor + Suche.
 6. **Leerzustand:** unsinnige Suche, Filter-Reset.
@@ -69,12 +70,12 @@ title: H7 – Tests und Qualität
 
 ## Risiken
 
-| Risiko | Gegenmaßnahme |
-| --- | --- |
-| Langsame Playwright-Browserinstallation | Cache in CI, nur Chromium |
-| Netzwerkabhängige Tests | Statischer Build + lokale Daten |
-| Selektoren brechen bei Designänderungen | Rollen-/Label-basierte Selektoren |
-| Testdaten driften | Seed aus derselben Quelle wie Produktion |
+| Risiko                                  | Gegenmaßnahme                            |
+| --------------------------------------- | ---------------------------------------- |
+| Langsame Playwright-Browserinstallation | Cache in CI, nur Chromium                |
+| Netzwerkabhängige Tests                 | Statischer Build + lokale Daten          |
+| Selektoren brechen bei Designänderungen | Rollen-/Label-basierte Selektoren        |
+| Testdaten driften                       | Seed aus derselben Quelle wie Produktion |
 
 ## Exit-Kriterium
 

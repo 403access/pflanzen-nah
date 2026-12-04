@@ -84,7 +84,8 @@ export const atropaBelladonna = definePlant(
         temperature: "12–22 °C",
         humidity: "Mäßig feucht",
         light: "Halbschatten",
-        notes: "Beeren reifen von grün nach schwarz; höchste Alkaloidkonzentration in der reifen Frucht.",
+        notes:
+          "Beeren reifen von grün nach schwarz; höchste Alkaloidkonzentration in der reifen Frucht.",
       },
       {
         key: "ruhe",

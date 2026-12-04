@@ -1,16 +1,16 @@
-import { Hono } from "hono";
-import { cors } from "hono/cors";
-import { logger } from "hono/logger";
 import type { AppDatabase } from "@pflanzen-nah/db";
 import { loadDataset } from "@pflanzen-nah/db";
 import {
   DEFAULT_FILTERS,
-  LEGAL_STATUS_META,
   filterPlants,
-  sortPlants,
+  LEGAL_STATUS_META,
   type PlantFilters,
   type StatusFilter,
+  sortPlants,
 } from "@pflanzen-nah/shared";
+import { Hono } from "hono";
+import { cors } from "hono/cors";
+import { logger } from "hono/logger";
 
 export interface AppDependencies {
   db: AppDatabase;

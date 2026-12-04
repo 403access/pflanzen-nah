@@ -491,8 +491,7 @@ export const scopoliaCarniolica = definePlant(
     ],
     legal: {
       status: "prescription_only",
-      notes:
-        "Scopoliawurzelstock und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
+      notes: "Scopoliawurzelstock und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
       references: [
         legalRef(
           "amvv-anlage-1",
@@ -618,8 +617,7 @@ export const strophanthusKombe = definePlant(
     ],
     legal: {
       status: "prescription_only",
-      notes:
-        "Strophanthi semen und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
+      notes: "Strophanthi semen und seine Zubereitungen sind in AMVV Anlage 1 erfasst.",
       references: [
         legalRef(
           "amvv-anlage-1",

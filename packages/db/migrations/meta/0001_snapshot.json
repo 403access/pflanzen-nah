@@ -126,9 +126,7 @@
       "indexes": {
         "legal_references_plant_idx": {
           "name": "legal_references_plant_idx",
-          "columns": [
-            "plant_id"
-          ],
+          "columns": ["plant_id"],
           "isUnique": false
         }
       },
@@ -137,12 +135,8 @@
           "name": "legal_references_plant_id_plants_id_fk",
           "tableFrom": "legal_references",
           "tableTo": "plants",
-          "columnsFrom": [
-            "plant_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["plant_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         },
@@ -150,12 +144,8 @@
           "name": "legal_references_source_id_sources_id_fk",
           "tableFrom": "legal_references",
           "tableTo": "sources",
-          "columnsFrom": [
-            "source_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["source_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         }
@@ -227,16 +217,12 @@
       "indexes": {
         "plant_harvests_plant_id_unique": {
           "name": "plant_harvests_plant_id_unique",
-          "columns": [
-            "plant_id"
-          ],
+          "columns": ["plant_id"],
           "isUnique": true
         },
         "plant_harvests_plant_idx": {
           "name": "plant_harvests_plant_idx",
-          "columns": [
-            "plant_id"
-          ],
+          "columns": ["plant_id"],
           "isUnique": false
         }
       },
@@ -245,12 +231,8 @@
           "name": "plant_harvests_plant_id_plants_id_fk",
           "tableFrom": "plant_harvests",
           "tableTo": "plants",
-          "columnsFrom": [
-            "plant_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["plant_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         }
@@ -336,17 +318,12 @@
       "indexes": {
         "plant_phases_plant_key_idx": {
           "name": "plant_phases_plant_key_idx",
-          "columns": [
-            "plant_id",
-            "key"
-          ],
+          "columns": ["plant_id", "key"],
           "isUnique": true
         },
         "plant_phases_plant_idx": {
           "name": "plant_phases_plant_idx",
-          "columns": [
-            "plant_id"
-          ],
+          "columns": ["plant_id"],
           "isUnique": false
         }
       },
@@ -355,12 +332,8 @@
           "name": "plant_phases_plant_id_plants_id_fk",
           "tableFrom": "plant_phases",
           "tableTo": "plants",
-          "columnsFrom": [
-            "plant_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["plant_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         }
@@ -404,9 +377,7 @@
       "indexes": {
         "plant_sources_source_idx": {
           "name": "plant_sources_source_idx",
-          "columns": [
-            "source_id"
-          ],
+          "columns": ["source_id"],
           "isUnique": false
         }
       },
@@ -415,12 +386,8 @@
           "name": "plant_sources_plant_id_plants_id_fk",
           "tableFrom": "plant_sources",
           "tableTo": "plants",
-          "columnsFrom": [
-            "plant_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["plant_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         },
@@ -428,22 +395,15 @@
           "name": "plant_sources_source_id_sources_id_fk",
           "tableFrom": "plant_sources",
           "tableTo": "sources",
-          "columnsFrom": [
-            "source_id"
-          ],
-          "columnsTo": [
-            "id"
-          ],
+          "columnsFrom": ["source_id"],
+          "columnsTo": ["id"],
           "onDelete": "cascade",
           "onUpdate": "no action"
         }
       },
       "compositePrimaryKeys": {
         "plant_sources_plant_id_source_id_pk": {
-          "columns": [
-            "plant_id",
-            "source_id"
-          ],
+          "columns": ["plant_id", "source_id"],
           "name": "plant_sources_plant_id_source_id_pk"
         }
       },
@@ -842,30 +802,22 @@
       "indexes": {
         "plants_slug_unique": {
           "name": "plants_slug_unique",
-          "columns": [
-            "slug"
-          ],
+          "columns": ["slug"],
           "isUnique": true
         },
         "plants_family_idx": {
           "name": "plants_family_idx",
-          "columns": [
-            "family"
-          ],
+          "columns": ["family"],
           "isUnique": false
         },
         "plants_status_idx": {
           "name": "plants_status_idx",
-          "columns": [
-            "legal_status"
-          ],
+          "columns": ["legal_status"],
           "isUnique": false
         },
         "plants_name_idx": {
           "name": "plants_name_idx",
-          "columns": [
-            "common_name_de"
-          ],
+          "columns": ["common_name_de"],
           "isUnique": false
         }
       },
@@ -986,16 +938,12 @@
       "indexes": {
         "sources_kind_idx": {
           "name": "sources_kind_idx",
-          "columns": [
-            "kind"
-          ],
+          "columns": ["kind"],
           "isUnique": false
         },
         "sources_status_idx": {
           "name": "sources_status_idx",
-          "columns": [
-            "status"
-          ],
+          "columns": ["status"],
           "isUnique": false
         }
       },

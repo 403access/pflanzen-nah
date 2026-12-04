@@ -9,6 +9,7 @@ build/
 apps/web/dist/
 apps/docs/build/
 apps/docs/.docusaurus/
+apps/docs/docs/
 apps/docs/.cache-loader/
 
 # Data / databases

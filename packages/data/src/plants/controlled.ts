@@ -228,7 +228,8 @@ export const erythroxylumCoca = definePlant(
         temperature: "17–23 °C",
         humidity: "70–90 %",
         light: "Sonne bis Halbschatten",
-        notes: "Traditionell werden Blätter gepflückt; in Deutschland ist der Umgang BtM-rechtlich kontrolliert.",
+        notes:
+          "Traditionell werden Blätter gepflückt; in Deutschland ist der Umgang BtM-rechtlich kontrolliert.",
       },
     ],
     harvest: {

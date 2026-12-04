@@ -226,7 +226,8 @@ export const lobeliaInflata = definePlant(
     harvest: {
       parts: "Kraut – ausschließlich für pharmazeutische Fachzwecke",
       time: "Zur Blüte im Juli/August",
-      method: "Nur durch Fachpersonal; Lobelin ist ein Atemstimulans mit enger therapeutischer Breite.",
+      method:
+        "Nur durch Fachpersonal; Lobelin ist ein Atemstimulans mit enger therapeutischer Breite.",
       yield: "Keine Gartenertragsangabe",
       drying: "Nur in kontrollierten Prozessen",
       storage: "Als Arzneipflanze kennzeichnen",

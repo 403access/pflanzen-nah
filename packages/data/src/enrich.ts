@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
-import sharp from "sharp";
 import type { PlantImage } from "@pflanzen-nah/shared";
+import sharp from "sharp";
 import { curatedPlants } from "./curated";
 
 const DATA_ROOT = path.resolve(import.meta.dir, "..");
@@ -197,9 +197,7 @@ async function fetchGbif(scientificName: string): Promise<EnrichmentRecord["gbif
   }
 }
 
-async function fetchPfaf(
-  scientificName: string,
-): Promise<EnrichmentRecord["pfaf"]> {
+async function fetchPfaf(scientificName: string): Promise<EnrichmentRecord["pfaf"]> {
   const url = `https://pfaf.org/user/Plant.aspx?LatinName=${encodeURIComponent(
     scientificName,
   ).replace(/%20/g, "+")}`;
@@ -340,9 +338,7 @@ async function buildImage(
   }
 }
 
-async function findImage(
-  plant: (typeof curatedPlants)[number],
-): Promise<PlantImage | null> {
+async function findImage(plant: (typeof curatedPlants)[number]): Promise<PlantImage | null> {
   const preferredTitle = PREFERRED_IMAGES[plant.slug];
   if (preferredTitle) {
     const preferred = await commonsByTitle(preferredTitle);
@@ -392,12 +388,7 @@ async function findImage(
     .sort((a, b) => scoreCommonsImage(b) - scoreCommonsImage(a));
 
   for (const candidate of usable.slice(0, 5)) {
-    const image = await buildImage(
-      plant.slug,
-      plant.scientificName,
-      plant.commonNameDe,
-      candidate,
-    );
+    const image = await buildImage(plant.slug, plant.scientificName, plant.commonNameDe, candidate);
     if (image) return image;
   }
   return null;
@@ -415,7 +406,12 @@ async function main(): Promise<void> {
   const forceAll = process.argv.includes("--force");
   const onlyArg = process.argv.find((arg) => arg.startsWith("--only="));
   const only = onlyArg
-    ? new Set(onlyArg.replace("--only=", "").split(",").map((value) => value.trim()))
+    ? new Set(
+        onlyArg
+          .replace("--only=", "")
+          .split(",")
+          .map((value) => value.trim()),
+      )
     : null;
   await mkdir(ENRICHMENT_DIR, { recursive: true });
   await mkdir(WEB_IMAGES_DIR, { recursive: true });

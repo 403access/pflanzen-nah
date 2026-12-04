@@ -1,5 +1,13 @@
 import { relations } from "drizzle-orm";
-import { index, integer, primaryKey, real, sqliteTable, text, uniqueIndex } from "drizzle-orm/sqlite-core";
+import {
+  index,
+  integer,
+  primaryKey,
+  real,
+  sqliteTable,
+  text,
+  uniqueIndex,
+} from "drizzle-orm/sqlite-core";
 
 const jsonText = <T>() => text({ mode: "json" }).$type<T>();
 
@@ -139,7 +147,10 @@ export const sources = sqliteTable(
     mentions: jsonText<string[]>().notNull(),
     error: text("error"),
   },
-  (table) => [index("sources_kind_idx").on(table.kind), index("sources_status_idx").on(table.status)],
+  (table) => [
+    index("sources_kind_idx").on(table.kind),
+    index("sources_status_idx").on(table.status),
+  ],
 );
 
 export const plantSources = sqliteTable(

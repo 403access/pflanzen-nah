@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 2
 title: Feature-Beschreibung
 ---
@@ -49,7 +50,7 @@ beantwortet und wie belastbar die Daten sind.
 **Akzeptanzkriterien**
 
 - [ ] Suche reagiert ohne Seitenreload.
-- [ ] „Eisenhut“ findet *Aconitum napellus*.
+- [ ] „Eisenhut“ findet _Aconitum napellus_.
 - [ ] Der Status-Tab „Verschreibungspflichtig“ zeigt ausschließlich die Gruppe „prescription“.
 - [ ] Filterkombinationen sind additiv und rücksetzbar.
 - [ ] Bei 0 Treffern erscheint ein erklärender Leerzustand.
@@ -125,7 +126,7 @@ beantwortet und wie belastbar die Daten sind.
 
 **Akzeptanzkriterien**
 
-- [ ] Die Seite erklärt, warum z. B. *Taxus* nicht in der Liste ist.
+- [ ] Die Seite erklärt, warum z. B. _Taxus_ nicht in der Liste ist.
 - [ ] Die Statusgruppen sind voneinander abgegrenzt.
 - [ ] Es gibt einen sichtbaren Stand (`Zuletzt geprüft`).
 

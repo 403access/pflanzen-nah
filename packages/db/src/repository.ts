@@ -1,4 +1,3 @@
-import { asc } from "drizzle-orm";
 import type {
   Dataset,
   DatasetMeta,
@@ -10,6 +9,7 @@ import type {
   SourceStatus,
 } from "@pflanzen-nah/shared";
 import { SITE } from "@pflanzen-nah/shared";
+import { asc } from "drizzle-orm";
 import type { AppDatabase } from "./client";
 import * as schema from "./schema";
 
@@ -50,15 +50,8 @@ function toSource(row: typeof schema.sources.$inferSelect): Source {
   };
 }
 
-export function loadDataset(
-  db: AppDatabase,
-  generatedAt = new Date().toISOString(),
-): Dataset {
-  const plantRows = db
-    .select()
-    .from(schema.plants)
-    .orderBy(asc(schema.plants.commonNameDe))
-    .all();
+export function loadDataset(db: AppDatabase, generatedAt = new Date().toISOString()): Dataset {
+  const plantRows = db.select().from(schema.plants).orderBy(asc(schema.plants.commonNameDe)).all();
   const phaseRows = db
     .select()
     .from(schema.plantPhases)

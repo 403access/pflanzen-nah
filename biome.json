@@ -7,7 +7,15 @@
   },
   "files": {
     "ignoreUnknown": true,
-    "includes": ["**", "!**/dist/**", "!**/build/**", "!**/.docusaurus/**", "!**/public/data/**", "!**/public/images/**", "!**/snapshots/**"]
+    "includes": [
+      "**",
+      "!**/dist",
+      "!**/build",
+      "!**/.docusaurus",
+      "!**/public/data",
+      "!**/public/images",
+      "!**/snapshots"
+    ]
   },
   "formatter": {
     "enabled": true,
@@ -18,12 +26,16 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
       "suspicious": {
         "noExplicitAny": "warn"
       },
       "style": {
-        "noNonNullAssertion": "warn"
+        "noNonNullAssertion": "warn",
+        "noDescendingSpecificity": "off"
+      },
+      "complexity": {
+        "noImportantStyles": "off"
       }
     }
   },

@@ -148,10 +148,7 @@ export function validateDataset(input: unknown): ValidationIssue[] {
 async function main(): Promise<void> {
   const { readFile } = await import("node:fs/promises");
   const path = await import("node:path");
-  const datasetPath = path.resolve(
-    import.meta.dir,
-    "../../../apps/web/public/data/dataset.json",
-  );
+  const datasetPath = path.resolve(import.meta.dir, "../../../apps/web/public/data/dataset.json");
   const dataset = JSON.parse(await readFile(datasetPath, "utf8"));
   const issues = validateDataset(dataset);
   const errors = issues.filter((issue) => issue.severity === "error");

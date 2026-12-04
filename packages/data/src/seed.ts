@@ -1,15 +1,15 @@
 import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
-import { eq, notInArray } from "drizzle-orm";
 import {
   closeDatabase,
   createDatabase,
-  migrateDatabase,
   type DatabaseHandle,
+  migrateDatabase,
 } from "@pflanzen-nah/db";
 import * as schema from "@pflanzen-nah/db/schema";
-import { SITE, plantSchema, sourceSchema, type Plant, type Source } from "@pflanzen-nah/shared";
+import { type Plant, plantSchema, type Source, sourceSchema } from "@pflanzen-nah/shared";
+import { eq, notInArray } from "drizzle-orm";
 import { curatedPlants } from "./curated";
 import type { EnrichmentRecord } from "./enrich";
 import { OFFICIAL_SOURCES } from "./official-sources";
@@ -314,9 +314,7 @@ export async function seedDatabase(handle: DatabaseHandle): Promise<{
       tx.delete(schema.plantPhases).where(eq(schema.plantPhases.plantId, plantId)).run();
       tx.delete(schema.plantHarvests).where(eq(schema.plantHarvests.plantId, plantId)).run();
       tx.delete(schema.plantSources).where(eq(schema.plantSources.plantId, plantId)).run();
-      tx.delete(schema.legalReferences)
-        .where(eq(schema.legalReferences.plantId, plantId))
-        .run();
+      tx.delete(schema.legalReferences).where(eq(schema.legalReferences.plantId, plantId)).run();
 
       plant.phases.forEach((phase, index) => {
         tx.insert(schema.plantPhases)

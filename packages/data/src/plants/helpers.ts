@@ -1,9 +1,9 @@
 import {
-  SITE,
   type LegalStatus,
   type Plant,
   type PlantImage,
   type PlantSourceLink,
+  SITE,
 } from "@pflanzen-nah/shared";
 
 export interface SourceOptions {
@@ -100,12 +100,7 @@ export function definePlant(input: CuratedPlantInput, options: SourceOptions = {
     );
   }
 
-  mergeSource(
-    sources,
-    `commons:${input.slug}`,
-    ["image"],
-    "Bildnachweis und Lizenz",
-  );
+  mergeSource(sources, `commons:${input.slug}`, ["image"], "Bildnachweis und Lizenz");
 
   return {
     ...input,

@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 3
 title: Technische Architektur
 ---
@@ -146,15 +147,15 @@ erDiagram
   INGEST_RUNS ||--o{ SOURCES : reads
 ```
 
-| Tabelle | Zweck |
-| --- | --- |
-| `plants` | Stammdaten, Botanik, Anbau, Klima, Bild, Status |
-| `plant_phases` | Entwicklungsphasen mit Dauer, Temperatur, Licht, Feuchte |
-| `plant_harvests` | Ernte, Trocknung, Lagerung |
-| `sources` | Amtliche und ergänzende Quellen inkl. Abrufmetadaten |
-| `plant_sources` | Feldbezogene Quellenzuordnung |
-| `legal_references` | Mehrere Rechtsgrundlagen pro Pflanze mit Originalzitat |
-| `ingest_runs` | Protokoll der Pipeline-Läufe |
+| Tabelle            | Zweck                                                    |
+| ------------------ | -------------------------------------------------------- |
+| `plants`           | Stammdaten, Botanik, Anbau, Klima, Bild, Status          |
+| `plant_phases`     | Entwicklungsphasen mit Dauer, Temperatur, Licht, Feuchte |
+| `plant_harvests`   | Ernte, Trocknung, Lagerung                               |
+| `sources`          | Amtliche und ergänzende Quellen inkl. Abrufmetadaten     |
+| `plant_sources`    | Feldbezogene Quellenzuordnung                            |
+| `legal_references` | Mehrere Rechtsgrundlagen pro Pflanze mit Originalzitat   |
+| `ingest_runs`      | Protokoll der Pipeline-Läufe                             |
 
 Details: [Datenmodell](./datenmodell.md).
 
@@ -217,14 +218,14 @@ Docusaurus liefert Suche, Sidebar, Versionierung und Dark Mode.
 
 Basis: `/api`.
 
-| Methode | Pfad | Antwort |
-| --- | --- | --- |
-| GET | `/health` | `{ status, version, timestamp }` |
-| GET | `/meta` | Kennzahlen und Datenstand |
-| GET | `/plants?q=&status=&family=` | Liste (optional gefiltert) |
-| GET | `/plants/:slug` | Pflanze inkl. Phasen, Ernte, Quellen, Recht |
-| GET | `/sources` | Quellenregister |
-| GET | `/dataset` | Vollständiger Export |
+| Methode | Pfad                         | Antwort                                     |
+| ------- | ---------------------------- | ------------------------------------------- |
+| GET     | `/health`                    | `{ status, version, timestamp }`            |
+| GET     | `/meta`                      | Kennzahlen und Datenstand                   |
+| GET     | `/plants?q=&status=&family=` | Liste (optional gefiltert)                  |
+| GET     | `/plants/:slug`              | Pflanze inkl. Phasen, Ernte, Quellen, Recht |
+| GET     | `/sources`                   | Quellenregister                             |
+| GET     | `/dataset`                   | Vollständiger Export                        |
 
 Fehlerformat:
 
@@ -267,13 +268,13 @@ Fehlerformat:
 
 ## 11. Testing-Strategie
 
-| Ebene | Werkzeug | Fokus |
-| --- | --- | --- |
-| Unit | bun:test | Statuslogik, Filter, Formatierung, Datenvalidierung |
-| Integration | bun:test + Hono | API-Routen gegen `:memory:`-SQLite |
-| Komponente | Vitest + Testing Library | FilterBar, StatusBadge, EmptyState |
-| E2E | Playwright | Startseite, Explorer, Suche, Filter, Detail, Quellen, Mobile |
-| Statisch | Build-Smoke-Test | Export enthält alle Pflanzen und Quellen |
+| Ebene       | Werkzeug                 | Fokus                                                        |
+| ----------- | ------------------------ | ------------------------------------------------------------ |
+| Unit        | bun:test                 | Statuslogik, Filter, Formatierung, Datenvalidierung          |
+| Integration | bun:test + Hono          | API-Routen gegen `:memory:`-SQLite                           |
+| Komponente  | Vitest + Testing Library | FilterBar, StatusBadge, EmptyState                           |
+| E2E         | Playwright               | Startseite, Explorer, Suche, Filter, Detail, Quellen, Mobile |
+| Statisch    | Build-Smoke-Test         | Export enthält alle Pflanzen und Quellen                     |
 
 ## 12. Deployment
 
@@ -287,11 +288,11 @@ Fehlerformat:
 
 ## 13. Risiken und Gegenmaßnahmen
 
-| Risiko | Auswirkung | Gegenmaßnahme |
-| --- | --- | --- |
-| Gesetzesänderung | Veraltete Statusangaben | Abrufdatum, Quellenlink, klare Disclaimer, manueller Refresh |
-| Quellseite ändert HTML | Parser schlägt fehl | Robuste Text-Extraktion, Status „partial/error“, Build blockiert nicht |
-| Bildlizenz unklar | Rechtliches Risiko | Nur Commons-Metadaten mit Lizenz; Credit sichtbar |
-| Falsche botanische Angabe | Vertrauensverlust | Kuratierung, Quellen pro Feld, bekannte Lücken markieren |
-| Scope-Ausweitung | Unübersichtlichkeit | Harte Aufnahmekriterien und dokumentierte Ausschlüsse |
-| Statischer Datensatz zu groß | Langsame Ladezeit | 35 Pflanzen, ein JSON, WebP, Code-Splitting |
+| Risiko                       | Auswirkung              | Gegenmaßnahme                                                          |
+| ---------------------------- | ----------------------- | ---------------------------------------------------------------------- |
+| Gesetzesänderung             | Veraltete Statusangaben | Abrufdatum, Quellenlink, klare Disclaimer, manueller Refresh           |
+| Quellseite ändert HTML       | Parser schlägt fehl     | Robuste Text-Extraktion, Status „partial/error“, Build blockiert nicht |
+| Bildlizenz unklar            | Rechtliches Risiko      | Nur Commons-Metadaten mit Lizenz; Credit sichtbar                      |
+| Falsche botanische Angabe    | Vertrauensverlust       | Kuratierung, Quellen pro Feld, bekannte Lücken markieren               |
+| Scope-Ausweitung             | Unübersichtlichkeit     | Harte Aufnahmekriterien und dokumentierte Ausschlüsse                  |
+| Statischer Datensatz zu groß | Langsame Ladezeit       | 35 Pflanzen, ein JSON, WebP, Code-Splitting                            |

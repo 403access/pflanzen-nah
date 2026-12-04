@@ -2,12 +2,12 @@ import { createHash } from "node:crypto";
 import {
   closeDatabase,
   createDatabase,
-  migrateDatabase,
   type DatabaseHandle,
+  migrateDatabase,
 } from "@pflanzen-nah/db";
 import * as schema from "@pflanzen-nah/db/schema";
 import { OFFICIAL_SOURCES } from "./official-sources";
-import { writeSourceSnapshot, type SourceSnapshot } from "./source-snapshot";
+import { type SourceSnapshot, writeSourceSnapshot } from "./source-snapshot";
 
 const UA =
   process.env.INGEST_USER_AGENT ??

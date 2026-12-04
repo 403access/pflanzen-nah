@@ -1,4 +1,5 @@
 ---
+
 sidebar_position: 4
 title: H4 – API
 ---
@@ -10,13 +11,13 @@ title: H4 – API
 
 ## Aufgaben
 
-| ID | Aufgabe | Ergebnis | Commit |
-| --- | --- | --- | --- |
-| H4.1 | Hono-App anlegen | App-Factory, Middleware, CORS | `feat(api): scaffold hono application` |
-| H4.2 | Datenzugriff implementieren | Drizzle-Queries und Mapper | `feat(api): add plant and source queries` |
-| H4.3 | Endpunkte | Health, Meta, Plants, Detail, Sources, Dataset | `feat(api): expose plants, sources and dataset endpoints` |
-| H4.4 | Fehlerbehandlung | Einheitliches Fehlerformat, 404 | `feat(api): add consistent error handling` |
-| H4.5 | Tests | 200/404/Filter-Tests mit `:memory:` | `test(api): add integration tests for all endpoints` |
+| ID   | Aufgabe                     | Ergebnis                                       | Commit                                                    |
+| ---- | --------------------------- | ---------------------------------------------- | --------------------------------------------------------- |
+| H4.1 | Hono-App anlegen            | App-Factory, Middleware, CORS                  | `feat(api): scaffold hono application`                    |
+| H4.2 | Datenzugriff implementieren | Drizzle-Queries und Mapper                     | `feat(api): add plant and source queries`                 |
+| H4.3 | Endpunkte                   | Health, Meta, Plants, Detail, Sources, Dataset | `feat(api): expose plants, sources and dataset endpoints` |
+| H4.4 | Fehlerbehandlung            | Einheitliches Fehlerformat, 404                | `feat(api): add consistent error handling`                |
+| H4.5 | Tests                       | 200/404/Filter-Tests mit `:memory:`            | `test(api): add integration tests for all endpoints`      |
 
 ## Endpunkte
 
@@ -55,7 +56,7 @@ GET /api/dataset
 - [ ] `GET /api/health` liefert `status: "ok"`.
 - [ ] `GET /api/plants` liefert standardmäßig alle Pflanzen.
 - [ ] `?status=prescription` filtert korrekt.
-- [ ] `?q=eisenhut` findet *Aconitum napellus*.
+- [ ] `?q=eisenhut` findet _Aconitum napellus_.
 - [ ] `GET /api/plants/atropa-belladonna` enthält Phasen, Ernte, Quellen und Recht.
 - [ ] Unbekannter Slug liefert 404 mit `PLANT_NOT_FOUND`.
 - [ ] `GET /api/dataset` ist identisch zum statischen Export.
@@ -63,11 +64,11 @@ GET /api/dataset
 
 ## Risiken
 
-| Risiko | Gegenmaßnahme |
-| --- | --- |
-| API und Export driften auseinander | Beide nutzen denselben Mapper |
-| N+1-Abfragen | Explizite Joins bzw. Batch-Abfragen |
-| SQLite-Sperren bei parallelen Tests | `:memory:` pro Testsuite |
+| Risiko                              | Gegenmaßnahme                       |
+| ----------------------------------- | ----------------------------------- |
+| API und Export driften auseinander  | Beide nutzen denselben Mapper       |
+| N+1-Abfragen                        | Explizite Joins bzw. Batch-Abfragen |
+| SQLite-Sperren bei parallelen Tests | `:memory:` pro Testsuite            |
 
 ## Exit-Kriterium
 

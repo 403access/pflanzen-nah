@@ -1,11 +1,11 @@
 import { afterAll, beforeAll, describe, expect, it } from "bun:test";
+import { seedDatabase } from "@pflanzen-nah/data";
 import {
   closeDatabase,
   createMemoryDatabase,
-  migrateDatabase,
   type DatabaseHandle,
+  migrateDatabase,
 } from "@pflanzen-nah/db";
-import { seedDatabase } from "@pflanzen-nah/data";
 import { createApp } from "./app";
 
 let handle: DatabaseHandle;
@@ -36,9 +36,9 @@ describe("PflanzenNah API", () => {
     expect(response.status).toBe(200);
     const body = await response.json();
     expect(body.plants).toHaveLength(35);
-    expect(body.sources.filter((source: { kind: string }) => source.kind === "official")).toHaveLength(
-      9,
-    );
+    expect(
+      body.sources.filter((source: { kind: string }) => source.kind === "official"),
+    ).toHaveLength(9);
     expect(body.meta.prescriptionCount).toBe(29);
     expect(body.meta.controlledCount).toBe(6);
     expect(body.meta.imageCount).toBe(35);
@@ -87,9 +87,7 @@ describe("PflanzenNah API", () => {
     expect(response.status).toBe(200);
     const body = await response.json();
     expect(body.count).toBeGreaterThan(100);
-    const official = body.sources.filter(
-      (source: { kind: string }) => source.kind === "official",
-    );
+    const official = body.sources.filter((source: { kind: string }) => source.kind === "official");
     expect(official).toHaveLength(9);
     expect(official.every((source: { status: string }) => source.status === "read")).toBe(true);
     expect(official.every((source: { contentHash: string }) => Boolean(source.contentHash))).toBe(

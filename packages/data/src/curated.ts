@@ -96,6 +96,14 @@ export const curatedBySlug = new Map(curatedPlants.map((plant) => [plant.slug, p
 
 export const curatedCounts = {
   total: curatedPlants.length,
-  prescription: curatedPlants.filter((plant) => plant.legal.status !== "controlled_prohibited" && plant.legal.status !== "controlled_tradeable").length,
-  controlled: curatedPlants.filter((plant) => plant.legal.status === "controlled_prohibited" || plant.legal.status === "controlled_tradeable").length,
+  prescription: curatedPlants.filter(
+    (plant) =>
+      plant.legal.status !== "controlled_prohibited" &&
+      plant.legal.status !== "controlled_tradeable",
+  ).length,
+  controlled: curatedPlants.filter(
+    (plant) =>
+      plant.legal.status === "controlled_prohibited" ||
+      plant.legal.status === "controlled_tradeable",
+  ).length,
 };

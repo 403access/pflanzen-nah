@@ -1,0 +1,11 @@
+{
+  "label": "Roadmaps",
+  "position": 5,
+  "collapsible": true,
+  "collapsed": false,
+  "link": {
+    "type": "generated-index",
+    "title": "Detaillierte Roadmaps",
+    "description": "Aufgaben, Akzeptanzkriterien und Commit-Planung für jede High-Level-Phase."
+  }
+}
