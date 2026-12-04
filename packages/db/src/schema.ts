@@ -176,14 +176,7 @@ export const legalReferences = sqliteTable(
     note: text("note").notNull(),
     status: text("status"),
   },
-  (table) => [
-    uniqueIndex("legal_references_plant_provision_idx").on(
-      table.plantId,
-      table.sourceId,
-      table.provision,
-    ),
-    index("legal_references_plant_idx").on(table.plantId),
-  ],
+  (table) => [index("legal_references_plant_idx").on(table.plantId)],
 );
 
 export const ingestRuns = sqliteTable("ingest_runs", {

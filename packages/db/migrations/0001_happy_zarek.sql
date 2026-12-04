@@ -1,0 +1,1 @@
+DROP INDEX `legal_references_plant_provision_idx`;
