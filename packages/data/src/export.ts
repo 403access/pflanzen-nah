@@ -11,8 +11,7 @@ async function main(): Promise<void> {
     migrateDatabase(handle);
     // Keep the export reproducible: the human-facing status is
     // `lastVerifiedAt`, while generatedAt can be pinned for builds.
-    const generatedAt =
-      process.env.BUILD_TIMESTAMP ?? `${SITE.lastVerifiedAt}T00:00:00.000Z`;
+    const generatedAt = process.env.BUILD_TIMESTAMP ?? `${SITE.lastVerifiedAt}T00:00:00.000Z`;
     const dataset = datasetSchema.parse(loadDataset(handle.db, generatedAt));
 
     const withoutImage = dataset.plants.filter((plant) => !plant.image);
