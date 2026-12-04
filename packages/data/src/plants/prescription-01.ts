@@ -1,0 +1,138 @@
+import { definePlant, legalRef } from "./helpers";
+
+export const aconitumNapellus = definePlant(
+  {
+    slug: "aconitum-napellus",
+    scientificName: "Aconitum napellus",
+    commonNameDe: "Blauer Eisenhut",
+    commonNameEn: "Monkshood",
+    family: "Ranunculaceae",
+    genus: "Aconitum",
+    author: "L.",
+    synonyms: ["Aconitum anglicum", "Aconitum napellus subsp. napellus"],
+    summary:
+      "Staude mit helmförmigen, blauvioletten Blüten und einem der stärksten pflanzlichen Neurotoxine. Alle Pflanzenteile sind hochgiftig.",
+    botany: {
+      description:
+        "Der Blaue Eisenhut bildet fingerförmig geteilte, dunkelgrüne Blätter und aufrechte Trauben aus helmförmigen Blüten. Die Wurzel besteht aus rübenartigen Knollen. Die Art ist in Europa in feuchten Bergwäldern, an Ufern und in Schluchten verbreitet und wird zugleich als Zierpflanze kultiviert.",
+      lifeForm: "Mehrjährige krautige Staude (Geophyt)",
+      lifecycle:
+        "Frühjahrsaustrieb, Blüte im Hochsommer, Samenreife im Herbst, Rückzug der oberirdischen Teile im Winter.",
+      height: "80–150 cm",
+      spread: "30–50 cm",
+      growthRate: "Mittel",
+      nativeRange: "Europa von Großbritannien bis Nordwestasien und zum Himalaya",
+      habitat: "Feuchte Bergwälder, Ufer, Schluchten und nährstoffreiche Gebüsche",
+      hardinessZone: "USDA 5–8 (ca. −25 °C)",
+      climateZone: "Gemäßigt bis subalpin",
+    },
+    cultivation: {
+      light: "Halbschatten bis Sonne; der Boden muss auch im Sommer feucht bleiben",
+      temperature: {
+        minC: -25,
+        optimalMinC: 12,
+        optimalMaxC: 22,
+        maxC: 28,
+        note: "Kühle bis gemäßigte Sommer; Hitze wird nur bei gleichmäßiger Bodenfeuchte toleriert.",
+      },
+      humidity: "60–80 %, gleichmäßig",
+      soil: "Nährstoffreicher, humoser Lehm, gerne kalkhaltig",
+      soilPh: "5,0–7,5",
+      water: "Gleichmäßig feucht, staunässeempfindlich",
+      nutrients: "Mäßig; Kompost im Frühjahr genügt",
+      indoorOutdoor: "outdoor",
+      propagation: "Saat und Teilung im Frühjahr",
+      sowing: "Kaltkeimer; Aussaat im Herbst oder Februar–April bei 5–15 °C",
+      planting: "Frühjahr oder Herbst, 40–50 cm Abstand",
+      care: "Mulchen hält die Feuchtigkeit; Welke und Staunässe vermeiden.",
+      pruning: "Verblühtes entfernen, Rückschnitt nach dem Einziehen im Herbst",
+      pests: "Schnecken und Blattläuse",
+      diseases: "Mehltau, Wurzelfäule bei Staunässe",
+    },
+    phases: [
+      {
+        key: "keimung",
+        label: "Keimung",
+        duration: "4–8 Wochen",
+        temperature: "5–15 °C",
+        humidity: "Feucht",
+        light: "Dunkelkeimer, ab Keimung hell",
+        notes: "Kaltkeimer; natürliche Stratifikation über den Winter ist am zuverlässigsten.",
+      },
+      {
+        key: "vegetativ",
+        label: "Vegetatives Wachstum",
+        duration: "März–Juni",
+        temperature: "10–22 °C",
+        humidity: "60–80 %",
+        light: "Halbschatten bis Sonne",
+        notes: "Blätter und Wurzelknollen wachsen; Boden gleichmäßig feucht halten.",
+      },
+      {
+        key: "bluete",
+        label: "Blüte",
+        duration: "Juli–August",
+        temperature: "15–24 °C",
+        humidity: "60–80 %",
+        light: "Halbschatten bis Sonne",
+        notes: "Die helmförmigen Blüten werden vor allem von Bienen besucht.",
+      },
+      {
+        key: "frucht",
+        label: "Frucht und Samenreife",
+        duration: "August–Oktober",
+        temperature: "12–22 °C",
+        humidity: "Mäßig feucht",
+        light: "Sonne bis Halbschatten",
+        notes: "Balgfrüchte reifen; Samen sind ebenfalls hochgiftig.",
+      },
+      {
+        key: "ruhe",
+        label: "Winterruhe",
+        duration: "November–Februar",
+        temperature: "−25 bis 5 °C",
+        humidity: "Bodengleichgewicht",
+        light: "Nicht relevant",
+        notes: "Oberirdische Teile ziehen ein; Wurzelknollen überwintern im Boden.",
+      },
+    ],
+    harvest: {
+      parts: "Wurzelknollen und Kraut – ausschließlich für pharmazeutische Fachzwecke",
+      time: "Wurzel im Herbst nach der Samenreife",
+      method:
+        "Nur durch pharmazeutisches Fachpersonal mit Schutzausrüstung; keine Ernte für den Hausgebrauch.",
+      yield: "Keine relevante Gartenertragsangabe; Wirkstoffgehalt schwankt stark",
+      drying: "Nur in zugelassenen Prozessen; keine Selbsttrocknung",
+      storage: "Als Gefahrstoff kennzeichnen und sicher verschließen",
+    },
+    activeCompounds: ["Aconitin", "Mesaconitin", "Hypaconitin"],
+    toxicity:
+      "Alle Pflanzenteile hochgiftig. Bereits Hautkontakt kann Taubheit und Kribbeln auslösen; die Aufnahme führt zu Herzrhythmusstörungen, Lähmungen und kann tödlich enden. Keine Selbstanwendung.",
+    warnings: [
+      "Nicht in Gärten mit Kindern oder frei laufenden Tieren pflanzen.",
+      "Bei der Pflege Handschuhe tragen und Pflanzenteile nicht in den Mund nehmen.",
+      "Bei Verdacht auf Aufnahme sofort den Notruf wählen und Pflanzenteile für die Diagnose aufbewahren.",
+    ],
+    interestingFacts: [
+      "Der Name „Eisenhut“ bezieht sich auf die helmförmige Gestalt der Blüte.",
+      "Aconitin zählt zu den stärksten pflanzlichen Neurotoxinen.",
+      "In der Antike und in der Jagdgeschichte wurde Eisenhut als Pfeilgift verwendet.",
+    ],
+    legal: {
+      status: "prescription_only",
+      notes:
+        "Die Gattung Aconitum ist in AMVV Anlage 1 erfasst. Salben zur äußeren Anwendung und bestimmte homöopathische Zubereitungen sind ausgenommen; die Pflanze bleibt unabhängig davon hochgiftig.",
+      references: [
+        legalRef(
+          "amvv-anlage-1",
+          "AMVV",
+          "Anlage 1",
+          "Aconitum: Arten der Gattung Aconitum, deren Pflanzenteile und Zubereitungen daraus sowie Aconitum-Alkaloide und deren Derivate – ausgenommen zum äußeren Gebrauch in Salben – ausgenommen in homöopathischen Zubereitungen zur oralen Anwendung, die nach den Herstellungsvorschriften 25 und 26 des Homöopathischen Arzneibuches hergestellt sind –",
+          "Verschreibungspflicht für Pflanzenteile und Zubereitungen; Ausnahmen für Salben und bestimmte homöopathische Zubereitungen.",
+          "prescription_only",
+        ),
+      ],
+    },
+  },
+  { pfaf: true },
+);
