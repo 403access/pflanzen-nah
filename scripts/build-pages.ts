@@ -1,5 +1,5 @@
 import { execSync } from "node:child_process";
-import { cpSync, existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 const ROOT = path.resolve(import.meta.dir, "..");
@@ -42,7 +42,31 @@ cpSync(DOCS_DIST, docsTarget, { recursive: true });
 
 // GitHub Pages serves 404.html for unknown deep links. The SPA handles routing
 // after the fallback page loads.
+const shell = readFileSync(path.join(WEB_DIST, "index.html"), "utf8");
 cpSync(path.join(WEB_DIST, "index.html"), path.join(WEB_DIST, "404.html"));
+
+function writeShell(route: string): void {
+  const directory = path.join(WEB_DIST, route);
+  mkdirSync(directory, { recursive: true });
+  writeFileSync(path.join(directory, "index.html"), shell);
+}
+
+// Pre-render route shells so known deep links return HTTP 200 on Pages instead
+// of the 404 fallback. React still hydrates the route on the client.
+writeShell("pflanzen");
+writeShell("quellen");
+writeShell("methodik");
+
+const datasetPath = path.join(WEB_DIST, "data", "dataset.json");
+if (existsSync(datasetPath)) {
+  const dataset = JSON.parse(readFileSync(datasetPath, "utf8")) as {
+    plants: Array<{ slug: string }>;
+  };
+  for (const plant of dataset.plants) {
+    writeShell(path.join("pflanzen", plant.slug));
+  }
+}
+
 writeFileSync(path.join(WEB_DIST, ".nojekyll"), "");
 
 const pagesUrl = `https://403access.github.io${BASE_PATH}`;
