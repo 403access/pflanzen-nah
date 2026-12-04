@@ -1,4 +1,5 @@
 export * from "./schema";
+export * from "./repository";
 export {
   REPO_ROOT,
   DEFAULT_DATABASE_PATH,
