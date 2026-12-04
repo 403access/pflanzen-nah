@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.bun/
+.pnpm-store/
+
+# Builds
+dist/
+build/
+apps/web/dist/
+apps/docs/build/
+apps/docs/.docusaurus/
+apps/docs/.cache-loader/
+
+# Data / databases
+data/*.db
+data/*.db-*
+data/*.sqlite
+data/*.sqlite-*
+packages/data/.cache/
+*.log
+
+# Tests
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.playwright/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Temporary
+tmp/
+.tmp/
